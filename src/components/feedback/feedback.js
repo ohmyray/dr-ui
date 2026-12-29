@@ -4,13 +4,33 @@
 import React, { useState, useEffect } from 'react';
 import PropTypes from 'prop-types';
 import BookImage from '../book-image/book-image';
-import Button from '@mapbox/mr-ui/button';
-import IconText from '@mapbox/mr-ui/icon-text';
+import Button from '@israyyo/mr-ui/button';
+import IconText from '@israyyo/mr-ui/icon-text';
 import { sendToSegment } from './segment';
 import { sendToSentry } from './sentry';
 import OptionsList from './components/options-list';
-import { v4 as uuidv4 } from 'uuid';
 import { ThumbsUpIcon, ThumbsDownIcon } from './components/icons';
+
+function createAnonymousId() {
+  if (typeof crypto !== 'undefined' && typeof crypto.randomUUID === 'function') {
+    return crypto.randomUUID();
+  }
+  if (typeof crypto !== 'undefined' && crypto.getRandomValues) {
+    const bytes = crypto.getRandomValues(new Uint8Array(16));
+    bytes[6] = (bytes[6] & 0x0f) | 0x40;
+    bytes[8] = (bytes[8] & 0x3f) | 0x80;
+    const hex = Array.from(bytes, (byte) =>
+      byte.toString(16).padStart(2, '0')
+    ).join('');
+    return `${hex.slice(0, 8)}-${hex.slice(8, 12)}-${hex.slice(12, 16)}-${hex.slice(16, 20)}-${hex.slice(20)}`;
+  }
+  // Fallback for browsers without the Web Crypto API.
+  return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, (char) => {
+    const random = (Math.random() * 16) | 0;
+    const value = char === 'x' ? random : (random & 0x3) | 0x8;
+    return value.toString(16);
+  });
+}
 
 const FeedbackWrapper = ({ children }) => {
   return (
@@ -37,8 +57,6 @@ const Feedback = (props) => {
   const [sentFeedback, setSentFeedback] = useState(false);
   const [helpful, setHelpful] = useState(undefined);
   const [feedback, setFeedback] = useState();
-
-  const anAnonymousId = uuidv4();
 
   function openYesFeedback() {
     setHelpful(true);
@@ -83,8 +101,9 @@ const Feedback = (props) => {
       });
     }
 
-    setAnonymousId(anAnonymousId);
-    setSessionId(`${Date.now()}-${anAnonymousId}`);
+    const nextAnonymousId = createAnonymousId();
+    setAnonymousId(nextAnonymousId);
+    setSessionId(`${Date.now()}-${nextAnonymousId}`);
     setIsOpen(true);
   }
 

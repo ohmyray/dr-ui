@@ -1,6 +1,6 @@
 import React from 'react';
 import PropTypes from 'prop-types';
-import ChevronousText from '@mapbox/mr-ui/chevronous-text';
+import ChevronousText from '@israyyo/mr-ui/chevronous-text';
 import MapWrapper from '../map-wrapper/map-wrapper';
 
 export default class DemoIframe extends React.PureComponent {

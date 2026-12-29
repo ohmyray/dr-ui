@@ -31,13 +31,12 @@ function compileComponents() {
       '--out-dir',
       outputDir,
       '--ignore',
-      '"**/examples","**/__tests__"',
+      '**/examples/**,**/__tests__/**',
       '--config-file',
       `${rootDir}/babel.config.json`
     ],
     {
-      shell: true,
-      cwd: srcDir,
+      cwd: rootDir,
       stdio: 'inherit'
     }
   );
@@ -51,13 +50,12 @@ function compileHelpers() {
       '--out-dir',
       `${outputDir}/helpers`,
       '--ignore',
-      '"${rootDir}/src/helpers/**/__tests__"',
+      '**/__tests__/**',
       '--config-file',
       `${rootDir}/babel.config.json`
     ],
     {
-      shell: true,
-      cwd: srcDir,
+      cwd: rootDir,
       stdio: 'inherit'
     }
   );
@@ -74,8 +72,7 @@ function compilePlugins() {
       `${rootDir}/babel.config.json`
     ],
     {
-      shell: true,
-      cwd: srcDir,
+      cwd: rootDir,
       stdio: 'inherit'
     }
   );

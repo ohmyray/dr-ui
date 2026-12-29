@@ -1,5 +1,5 @@
 import React from 'react';
-import Icon from '@mapbox/mr-ui/icon';
+import Icon from '@israyyo/mr-ui/icon';
 
 export default class DiscordCTA extends React.PureComponent {
   render() {

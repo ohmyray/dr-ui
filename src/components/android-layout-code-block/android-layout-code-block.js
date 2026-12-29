@@ -1,6 +1,6 @@
 import React from 'react';
 import PropTypes from 'prop-types';
-import CodeSnippet from '@mapbox/mr-ui/code-snippet';
+import CodeSnippet from '../code-snippet/ssr-safe-code-snippet';
 import CodeSnippetTitle from '../code-snippet-title/code-snippet-title';
 import onCopy from '../code-snippet/on-copy';
 import { highlightXml } from '../highlight/xml';

@@ -1,6 +1,6 @@
 import React from 'react';
 import PropTypes from 'prop-types';
-import { SearchInput, SearchButton } from './search-box';
+import { SearchInput, SearchButton } from './search-controls';
 
 export class SearchFacade extends React.PureComponent {
   render() {

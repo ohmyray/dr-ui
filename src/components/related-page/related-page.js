@@ -1,6 +1,6 @@
 import React from 'react';
 import PropTypes from 'prop-types';
-import Icon from '@mapbox/mr-ui/icon';
+import Icon from '@israyyo/mr-ui/icon';
 import TroubleshootImage from '../troubleshoot-image/troubleshoot-image';
 import BookletImage from '../booklet-image/booklet-image';
 import BookImage from '../book-image/book-image';

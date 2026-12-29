@@ -2,7 +2,7 @@ import React from 'react';
 import PropTypes from 'prop-types';
 import LevelIndicator from '../level-indicator/level-indicator';
 import ReactHtmlParser from 'react-html-parser';
-import Icon from '@mapbox/mr-ui/icon';
+import Icon from '@israyyo/mr-ui/icon';
 import { titleGenerator } from './title-generator';
 
 class SearchResult extends React.PureComponent {

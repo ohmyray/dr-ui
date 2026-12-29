@@ -1,7 +1,6 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 import { SearchFacade } from './search-facade';
-import SiteSearchAPIConnector from '@elastic/search-ui-site-search-connector';
 import debounce from 'debounce';
 import classnames from 'classnames';
 
@@ -85,7 +84,7 @@ Search.propTypes = {
   /** Add current site filter toggle */
   site: PropTypes.string,
   /** Option to connect to a custom search engine */
-  connector: PropTypes.instanceOf(SiteSearchAPIConnector),
+  connector: PropTypes.object,
   /** If true, only show results from search */
   resultsOnly: PropTypes.bool,
   /** If `resultsOnly: true` set `overrideSearchTerm` to set the search term */
@@ -102,20 +101,6 @@ Search.defaultProps = {
   background: 'light',
   placeholder: 'Search',
   inputId: 'docs-search',
-  connector: new SiteSearchAPIConnector({
-    engineKey: 'zpAwGSb8YMXtF9yDeS5K', // public engine key
-    engineName: 'docs',
-    documentType: ['page'],
-    beforeSearchCall: (
-      // if no results, retry with spelling suggestion
-      existingSearchOptions,
-      next
-    ) =>
-      next({
-        ...existingSearchOptions,
-        spelling: 'retry'
-      })
-  }),
   resultsOnly: false,
   segmentTrackEvent: 'Searched docs',
   themeCompact: false,

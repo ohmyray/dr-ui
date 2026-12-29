@@ -1,6 +1,6 @@
 import React from 'react';
 import PropTypes from 'prop-types';
-import ControlTextarea from '@mapbox/mr-ui/control-textarea';
+import ControlTextarea from '@israyyo/mr-ui/control-textarea';
 import classnames from 'classnames';
 
 // character limit for the feedback textarea

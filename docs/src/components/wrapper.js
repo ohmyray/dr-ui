@@ -2,7 +2,7 @@ import React from 'react';
 import { Helmet } from 'react-helmet';
 
 import PropTypes from 'prop-types';
-import pageLoadingIndicator from '@mapbox/mr-ui/page-loading-indicator';
+import pageLoadingIndicator from '@israyyo/mr-ui/page-loading-indicator';
 import {
   addRouteChangeStartListener,
   addRouteChangeEndListener

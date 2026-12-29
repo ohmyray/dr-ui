@@ -1,5 +1,12 @@
 # Changelog
 
+## 6.7.2
+
+- Publish the fork as `@israyyo/dr-ui` using `@israyyo/mr-ui` and updated Elastic Search UI dependencies.
+- Fix code-snippet copy button SSR hydration mismatch and disable Prism auto-highlighting on the client.
+- Lazy-load the Search UI, default search connector, and Sentry to reduce initial page JavaScript.
+- Cache CodeSnippet highlighting results and generate feedback anonymous IDs without the `uuid` dependency.
+
 ## 6.7.1
 
 - Bump version to fix improperly published code (root instead of `/pkg`) to npm

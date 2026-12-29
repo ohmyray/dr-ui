@@ -1,6 +1,6 @@
 import React from 'react';
 import PropTypes from 'prop-types';
-import Modal from '@mapbox/mr-ui/modal';
+import Modal from '@israyyo/mr-ui/modal';
 
 export default class VideoModal extends React.PureComponent {
   render() {

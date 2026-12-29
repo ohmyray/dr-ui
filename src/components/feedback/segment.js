@@ -1,12 +1,19 @@
 import forwardEvent from './forward-event';
-import * as Sentry from '@sentry/browser';
 import env from '../analytics-shell/env';
 
 // Send the event to Segment with forward event
 export function sendToSegment({ state, props }) {
   const event = createSegmentEvent({ state, props });
   forwardEvent(event, props.webhook, (err) => {
-    if (err) Sentry.captureException(err);
+    if (!err) return;
+    import(/* webpackChunkName: "sentry" */ '@sentry/browser')
+      .then((sentryModule) => {
+        const Sentry = sentryModule.default || sentryModule;
+        Sentry.captureException(err);
+      })
+      .catch(() => {
+        // Reporting failures must not break feedback submission.
+      });
   });
 }
 

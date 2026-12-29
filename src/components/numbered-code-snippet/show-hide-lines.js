@@ -1,6 +1,6 @@
 import React from 'react';
 import PropTypes from 'prop-types';
-import Icon from '@mapbox/mr-ui/icon';
+import Icon from '@israyyo/mr-ui/icon';
 
 const containerClasses =
   'w-full bg-blue-faint color-blue-dark color-blue-on-hover pl12 py6 cursor-pointer txt-s';

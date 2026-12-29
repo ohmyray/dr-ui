@@ -1,7 +1,7 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 import classnames from 'classnames';
-import Icon from '@mapbox/mr-ui/icon';
+import Icon from '@israyyo/mr-ui/icon';
 import Tag from '../tag/tag';
 
 export default class NavigationAccordion extends React.Component {

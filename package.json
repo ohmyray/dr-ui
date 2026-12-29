@@ -1,6 +1,6 @@
 {
-  "name": "@mapbox/dr-ui",
-  "version": "6.7.1",
+  "name": "@israyyo/dr-ui",
+  "version": "6.7.2",
   "description": "Mapbox frontend tools for documentation websites.",
   "main": "index.js",
   "scripts": {
@@ -79,11 +79,10 @@
     "unist-util-visit": "^2.0.3"
   },
   "dependencies": {
-    "@elastic/react-search-ui": "1.7.0",
-    "@elastic/react-search-ui-views": "1.7.0",
-    "@elastic/search-ui-site-search-connector": "1.7.0",
+    "@elastic/react-search-ui": "^1.24.2",
+    "@elastic/react-search-ui-views": "^1.24.2",
+    "@elastic/search-ui-site-search-connector": "^1.24.2",
     "@mapbox/mapbox-gl-supported": "^2.0.1",
-    "@mapbox/mr-ui": "^2.7.0",
     "@sentry/browser": "^6.13.3",
     "@sentry/tracing": "^6.13.3",
     "classnames": "^2.3.1",
@@ -104,12 +103,12 @@
     "slugg": "^1.2.1",
     "slugify": "^1.6.0",
     "unified": "^9.2.2",
-    "uuid": "^9.0.0"
+    "@israyyo/mr-ui": "^2.25.0"
   },
   "peerDependencies": {
-    "@mapbox/mbx-assembly-docs": "^0.5.0",
-    "react": "^16.14.0",
-    "react-dom": "^16.14.0"
+    "react": "^16.14.0 || ^18.0.0 || ^19.0.0",
+    "react-dom": "^16.14.0 || ^18.0.0 || ^19.0.0",
+    "@mapbox/mbx-assembly-docs": "^0.5.0"
   },
   "jest": {
     "testRegex": ".*\\.test\\.js$",
@@ -135,5 +134,13 @@
   "engines": {
     "node": ">=18",
     "npm": "^9"
+  },
+  "peerDependenciesMeta": {
+    "@mapbox/mbx-assembly-docs": {
+      "optional": true
+    }
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

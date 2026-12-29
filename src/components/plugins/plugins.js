@@ -4,7 +4,7 @@ import slug from 'slugg';
 import { prefixUrl } from '@mapbox/batfish/modules/prefix-url';
 import md from '../md';
 import entries from 'object.entries';
-import IconText from '@mapbox/mr-ui/icon-text';
+import IconText from '@israyyo/mr-ui/icon-text';
 
 export default class Plugins extends React.PureComponent {
   render() {

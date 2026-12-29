@@ -1,6 +1,6 @@
 import React from 'react';
 import PropTypes from 'prop-types';
-import IconText from '@mapbox/mr-ui/icon-text';
+import IconText from '@israyyo/mr-ui/icon-text';
 import RightArrow from '../icons/icons';
 
 import LevelIndicator from '../level-indicator/level-indicator';

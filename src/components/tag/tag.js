@@ -1,7 +1,7 @@
 import React from 'react';
 import PropTypes from 'prop-types';
-import Tooltip from '@mapbox/mr-ui/tooltip';
-import Icon from '@mapbox/mr-ui/icon';
+import Tooltip from '@israyyo/mr-ui/tooltip';
+import Icon from '@israyyo/mr-ui/icon';
 import classnames from 'classnames';
 import themes from '../themes';
 

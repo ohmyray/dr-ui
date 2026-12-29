@@ -1,6 +1,6 @@
 import React from 'react';
 import PropTypes from 'prop-types';
-import Icon from '@mapbox/mr-ui/icon';
+import Icon from '@israyyo/mr-ui/icon';
 
 export function findSubItems(pickedHeadings, index) {
   const h2Indices = pickedHeadings.reduce((a, item, i) => {

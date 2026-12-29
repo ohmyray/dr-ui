@@ -3,7 +3,7 @@ Basic.
 */
 import React, { useState } from 'react';
 import VideoModal from '../index.js';
-import Button from '@mapbox/mr-ui/button';
+import Button from '@israyyo/mr-ui/button';
 
 export default function Example() {
   const [modal, setModal] = useState(false);

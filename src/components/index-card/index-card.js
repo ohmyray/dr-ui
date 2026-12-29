@@ -1,7 +1,7 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 import classnames from 'classnames';
-import Button from '@mapbox/mr-ui/button';
+import Button from '@israyyo/mr-ui/button';
 
 export const cardBoxShadow = '0px 2px 5px 0px #5F7E9B59';
 

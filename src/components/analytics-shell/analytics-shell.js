@@ -1,8 +1,6 @@
 import React from 'react';
 import { Helmet } from 'react-helmet';
 import PropTypes from 'prop-types';
-import * as Sentry from '@sentry/browser';
-import { Integrations as TracingIntegrations } from '@sentry/tracing';
 import env from './env';
 
 export default class AnalyticsShell extends React.PureComponent {
@@ -11,8 +9,6 @@ export default class AnalyticsShell extends React.PureComponent {
       disableWebAnalytics,
       disableSentry,
       webAnalytics,
-      sentry,
-      sentryPerformance,
       mbxMetadata
     } = this.props;
     // set mapbox metadata before initializing analytics
@@ -23,21 +19,50 @@ export default class AnalyticsShell extends React.PureComponent {
         ...webAnalytics
       });
     }
-    // initialize Sentry
+    // initialize Sentry lazily so its bundle does not block initial hydration
     if (!disableSentry) {
-      Sentry.init({
-        ...sentry,
-        environment: env(),
-        ...sentryPerformance
-      });
+      this.initSentry();
     }
   }
 
   componentWillUnmount() {
+    this.isUnmounted = true;
     // remove mapbox metadata when the component unmounts
     // this helps prevent unwanted data from being pushed to Segment
     // if the component doesn't mount properly
     if (window.mbxMetadata) window.mbxMetadata = undefined;
+  }
+
+  initSentry() {
+    Promise.all([
+      import(/* webpackChunkName: "sentry" */ '@sentry/browser'),
+      import(/* webpackChunkName: "sentry-tracing" */ '@sentry/tracing')
+    ])
+      .then(([sentryModule, tracingModule]) => {
+        if (this.isUnmounted) return;
+        const Sentry = sentryModule.default || sentryModule;
+        const TracingIntegrations =
+          tracingModule.Integrations ||
+          (tracingModule.default && tracingModule.default.Integrations);
+        const { sentry, sentryPerformance } = this.props;
+        const performance =
+          sentryPerformance === undefined
+            ? {
+                integrations: TracingIntegrations
+                  ? [new TracingIntegrations.BrowserTracing()]
+                  : [],
+                tracesSampleRate: 0.05
+              }
+            : sentryPerformance;
+        Sentry.init({
+          ...sentry,
+          environment: env(),
+          ...performance
+        });
+      })
+      .catch(() => {
+        // Analytics must never break the documentation page.
+      });
   }
 
   render() {
@@ -61,12 +86,6 @@ AnalyticsShell.defaultProps = {
   // default Sentry options, docs-subdomain project
   sentry: {
     dsn: 'https://6ba8cfeeedad4fb7acb8576f0fd6e266@sentry.io/1384508'
-  },
-  sentryPerformance: {
-    // This enables automatic instrumentation (highly recommended)
-    integrations: [new TracingIntegrations.BrowserTracing()],
-    // To set a uniform sample rate
-    tracesSampleRate: 0.05
   },
   // do not disable web-analytics by default
   disableWebAnalytics: false,

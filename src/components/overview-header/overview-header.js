@@ -1,7 +1,7 @@
 import React from 'react';
 import PropTypes from 'prop-types';
-import Icon from '@mapbox/mr-ui/icon';
-import IconText from '@mapbox/mr-ui/icon-text';
+import Icon from '@israyyo/mr-ui/icon';
+import IconText from '@israyyo/mr-ui/icon-text';
 import classnames from 'classnames';
 
 import Tag from '../tag/tag';

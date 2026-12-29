@@ -2,7 +2,6 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 import { VideoPlayImage } from '../related-page/video';
-import * as Sentry from '@sentry/browser';
 
 /*
  * The state defines the user's preferences for the video settings (autoplay and loop).
@@ -64,7 +63,16 @@ export default class Video extends React.PureComponent {
     if (playPromise !== undefined) {
       playPromise
         .then(() => this.setState({ isPlaying: true }))
-        .catch((error) => Sentry.captureException(error));
+        .catch((error) => {
+          import(/* webpackChunkName: "sentry" */ '@sentry/browser')
+            .then((sentryModule) => {
+              const Sentry = sentryModule.default || sentryModule;
+              Sentry.captureException(error);
+            })
+            .catch(() => {
+              // Reporting failures must not affect video playback.
+            });
+        });
     }
   };
 

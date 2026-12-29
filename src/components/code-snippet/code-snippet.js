@@ -2,12 +2,31 @@
 
 import React from 'react';
 import PropTypes from 'prop-types';
-import MrCodeSnippet from '@mapbox/mr-ui/code-snippet';
+import MrCodeSnippet from './ssr-safe-code-snippet';
 import CodeSnippetTitle from '../code-snippet-title';
 import Edit from '../edit';
 import { highlightThemeCss } from '../highlight/theme-css.js';
 import classnames from 'classnames';
 import onCopy from './on-copy';
+
+const highlightCache = new WeakMap();
+const MAX_HIGHLIGHT_CACHE_ENTRIES = 50;
+
+function getHighlightedCode(highlighter, code) {
+  if (!highlighter || !code) return '';
+  let cache = highlightCache.get(highlighter);
+  if (!cache) {
+    cache = new Map();
+    highlightCache.set(highlighter, cache);
+  }
+  if (cache.has(code)) return cache.get(code);
+  const highlightedCode = highlighter(code);
+  if (cache.size >= MAX_HIGHLIGHT_CACHE_ENTRIES) {
+    cache.delete(cache.keys().next().value);
+  }
+  cache.set(code, highlightedCode);
+  return highlightedCode;
+}
 
 class CodeSnippet extends React.PureComponent {
   editButtons = () => {
@@ -46,9 +65,9 @@ class CodeSnippet extends React.PureComponent {
 
   render() {
     const { code, maxHeight, highlighter } = this.props;
-    const highlightedCode = highlighter(code);
     // only load the component if we have `code` and `highlighter`
-    if (!highlighter && !code) return;
+    if (!highlighter || !code) return null;
+    const highlightedCode = getHighlightedCode(highlighter, code);
     // wrap the component in appcontext so we can get the user's token
     return (
       <div data-swiftype-index="false">

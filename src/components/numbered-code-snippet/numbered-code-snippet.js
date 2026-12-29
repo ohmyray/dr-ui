@@ -2,7 +2,7 @@ import React from 'react';
 import PropTypes from 'prop-types';
 import debounce from 'debounce';
 import classnames from 'classnames';
-import CopyButton from '@mapbox/mr-ui/copy-button';
+import CopyButton from '@israyyo/mr-ui/copy-button';
 import { HideLines, ShowLines } from './show-hide-lines';
 import onCopy from '../code-snippet/on-copy';
 

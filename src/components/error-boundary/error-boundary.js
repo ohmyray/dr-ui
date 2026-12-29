@@ -1,7 +1,6 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 import Note from '../note/note';
-import * as Sentry from '@sentry/browser';
 
 export default class ErrorBoundary extends React.Component {
   constructor(props) {
@@ -16,21 +15,28 @@ export default class ErrorBoundary extends React.Component {
   componentDidCatch(error, errorInfo) {
     const { setExtra } = this.props;
     this.setState({ error });
-    Sentry.withScope((scope) => {
-      // set tag to allow us to filter this event in Sentry
-      scope.setTag('alertType', 'ErrorBoundary');
-      // set extra error info
-      scope.setExtra('errorInfo', errorInfo);
-      // if available, include additional details
-      if (setExtra) {
-        // push each key/value from setExtraObject as an extra scope
-        Object.keys(setExtra).forEach((key) => {
-          const value = setExtra[key];
-          if (key && value) scope.setExtra(key, value);
+    import(/* webpackChunkName: "sentry" */ '@sentry/browser')
+      .then((sentryModule) => {
+        const Sentry = sentryModule.default || sentryModule;
+        Sentry.withScope((scope) => {
+          // set tag to allow us to filter this event in Sentry
+          scope.setTag('alertType', 'ErrorBoundary');
+          // set extra error info
+          scope.setExtra('errorInfo', errorInfo);
+          // if available, include additional details
+          if (setExtra) {
+            // push each key/value from setExtraObject as an extra scope
+            Object.keys(setExtra).forEach((key) => {
+              const value = setExtra[key];
+              if (key && value) scope.setExtra(key, value);
+            });
+          }
+          Sentry.captureException(error);
         });
-      }
-      Sentry.captureException(error);
-    });
+      })
+      .catch(() => {
+        // Reporting failures must not break the error boundary.
+      });
   }
 
   render() {

@@ -1,6 +1,6 @@
 import React from 'react';
-import Icon from '@mapbox/mr-ui/icon';
-import Tooltip from '@mapbox/mr-ui/tooltip';
+import Icon from '@israyyo/mr-ui/icon';
+import Tooltip from '@israyyo/mr-ui/tooltip';
 
 export default class BackToTopButton extends React.PureComponent {
   getPopoverContent = (<div className="txt-s">Back to top!</div>);

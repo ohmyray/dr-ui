@@ -1,7 +1,7 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 import { FeedbackButton, feedbackMinimum, feedbackLimit } from './forms.js';
-import ControlRadioSet from '@mapbox/mr-ui/control-radio-set';
+import ControlRadioSet from '@israyyo/mr-ui/control-radio-set';
 import { getOptionsData } from '../get-options-data.js';
 
 const OptionsList = ({

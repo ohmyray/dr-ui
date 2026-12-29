@@ -5,9 +5,9 @@ import { AsideHeading } from '../../on-this-page/helpers';
 import Card from '../../card/card';
 import { levels } from '../../level-indicator/level-indicator';
 import classnames from 'classnames';
-import ControlSwitch from '@mapbox/mr-ui/control-switch';
-import ControlSelect from '@mapbox/mr-ui/control-select';
-import ControlText from '@mapbox/mr-ui/control-text';
+import ControlSwitch from '@israyyo/mr-ui/control-switch';
+import ControlSelect from '@israyyo/mr-ui/control-select';
+import ControlText from '@israyyo/mr-ui/control-text';
 import { ContentWrapper } from './content';
 
 // options of frontMatter.showFilters

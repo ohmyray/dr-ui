@@ -1,7 +1,24 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 import { SearchProvider, WithSearch } from '@elastic/react-search-ui';
+import SiteSearchAPIConnector from '@elastic/search-ui-site-search-connector';
 import { SearchBox } from './search-box';
+
+// Created only after the search UI chunk is loaded, never in the initial page bundle.
+const defaultConnector = new SiteSearchAPIConnector({
+  engineKey: 'zpAwGSb8YMXtF9yDeS5K', // public engine key
+  engineName: 'docs',
+  documentType: ['page'],
+  beforeSearchCall: (
+    // if no results, retry with spelling suggestion
+    existingSearchOptions,
+    next
+  ) =>
+    next({
+      ...existingSearchOptions,
+      spelling: 'retry'
+    })
+});
 
 class Search extends React.PureComponent {
   constructor(props) {
@@ -11,15 +28,18 @@ class Search extends React.PureComponent {
     };
   }
 
-  componentWillReceiveProps() {
-    this.setState({
-      firstRender: false
-    });
+  componentDidUpdate() {
+    if (this.state.firstRender) {
+      this.setState({
+        firstRender: false
+      });
+    }
   }
 
   render() {
-    const { connector, resultsOnly, useModal } = this.props;
+    const { resultsOnly, useModal } = this.props;
     const { firstRender } = this.state;
+    const connector = this.props.connector || defaultConnector;
 
     function handleMapContext({
       isLoading,

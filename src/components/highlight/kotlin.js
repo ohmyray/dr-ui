@@ -1,4 +1,4 @@
-import Prism from 'prismjs';
+import Prism from './prism';
 import 'prismjs/components/prism-kotlin';
 
 function highlightKotlin(rawCode) {
