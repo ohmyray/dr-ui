@@ -1,5 +1,5 @@
 import React from 'react';
-import renderer from 'react-test-renderer';
+import { render } from '@testing-library/react';
 import { testCases, noRenderCases } from './demo-iframe-test-cases.js';
 
 describe('demo-iframe', () => {
@@ -10,8 +10,8 @@ describe('demo-iframe', () => {
 
     beforeEach(() => {
       testCase = testCases.basic;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -26,10 +26,10 @@ describe('demo-iframe', () => {
 
     beforeEach(() => {
       testCase = noRenderCases.token;
-      wrapper = renderer.create(
+      wrapper = render(
         React.createElement(testCase.component, testCase.props)
       );
-      tree = wrapper.toJSON();
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -44,14 +44,14 @@ describe('demo-iframe', () => {
 
     beforeEach(() => {
       testCase = testCases.missing;
-      wrapper = renderer.create(
+      wrapper = render(
         React.createElement(testCase.component, testCase.props)
       );
-      tree = wrapper.toJSON();
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
-      expect(tree).toBe(null);
+      expect(tree.children.length).toBe(0);
       expect(tree).toMatchSnapshot();
     });
   });
@@ -63,14 +63,14 @@ describe('demo-iframe', () => {
 
     beforeEach(() => {
       testCase = testCases.nogl;
-      wrapper = renderer.create(
+      wrapper = render(
         React.createElement(testCase.component, testCase.props)
       );
-      tree = wrapper.toJSON();
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
-      expect(tree.children[0].type).toBe('iframe');
+      expect(tree.querySelector('iframe')).not.toBeNull();
       expect(tree).toMatchSnapshot();
     });
   });

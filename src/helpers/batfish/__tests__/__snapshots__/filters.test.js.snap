@@ -1,230 +1,230 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`buildFilters multi structure 1`] = `
-Object {
-  "/docs-starter-kit/beta/navigation/examples/": Object {
-    "languages": Array [
+{
+  "/docs-starter-kit/beta/navigation/examples/": {
+    "languages": [
       "JavaScript",
     ],
-    "levels": Array [],
-    "pages": Array [
-      Object {
+    "levels": [],
+    "pages": [
+      {
         "contentType": "example",
         "description": "Replace me.",
-        "language": Array [
+        "language": [
           "JavaScript",
         ],
         "layout": "example",
         "path": "/docs-starter-kit/beta/navigation/examples/example-1/",
         "thumbnail": "header-image",
         "title": "Example 1",
-        "topics": Array [
+        "topics": [
           "Cool",
         ],
       },
-      Object {
+      {
         "contentType": "example",
         "description": "Replace me.",
-        "language": Array [
+        "language": [
           "JavaScript",
         ],
         "layout": "example",
         "path": "/docs-starter-kit/beta/navigation/examples/example-2/",
         "thumbnail": "header-image",
         "title": "Example 2",
-        "topics": Array [
+        "topics": [
           "Cool",
         ],
       },
-      Object {
+      {
         "contentType": "example",
         "description": "Replace me.",
-        "language": Array [
+        "language": [
           "JavaScript",
         ],
         "layout": "example",
         "path": "/docs-starter-kit/beta/navigation/examples/example-3/",
         "thumbnail": "header-image",
         "title": "Example 3",
-        "topics": Array [
+        "topics": [
           "Cool",
           "Awesome",
         ],
       },
     ],
-    "products": Array [],
-    "topics": Array [
+    "products": [],
+    "topics": [
       "Awesome",
       "Cool",
     ],
     "videos": false,
   },
-  "/docs-starter-kit/maps/examples/": Object {
-    "languages": Array [
+  "/docs-starter-kit/maps/examples/": {
+    "languages": [
       "JavaScript",
     ],
-    "levels": Array [],
-    "pages": Array [
-      Object {
+    "levels": [],
+    "pages": [
+      {
         "contentType": "example",
         "description": "Replace me.",
-        "language": Array [
+        "language": [
           "JavaScript",
         ],
         "layout": "example",
         "path": "/docs-starter-kit/maps/examples/example-1/",
         "thumbnail": "header-image",
         "title": "Example 1",
-        "topics": Array [
+        "topics": [
           "Cool",
         ],
       },
-      Object {
+      {
         "contentType": "example",
         "description": "Replace me.",
-        "language": Array [
+        "language": [
           "JavaScript",
         ],
         "layout": "example",
         "path": "/docs-starter-kit/maps/examples/example-2/",
         "thumbnail": "header-image",
         "title": "Example 2",
-        "topics": Array [
+        "topics": [
           "Cool",
         ],
       },
-      Object {
+      {
         "contentType": "example",
         "description": "Replace me.",
-        "language": Array [
+        "language": [
           "JavaScript",
         ],
         "layout": "example",
         "path": "/docs-starter-kit/maps/examples/example-3/",
         "thumbnail": "header-image",
         "title": "Example 3",
-        "topics": Array [
+        "topics": [
           "Cool",
           "Awesome",
         ],
       },
     ],
-    "products": Array [],
-    "topics": Array [
+    "products": [],
+    "topics": [
       "Awesome",
       "Cool",
     ],
     "videos": false,
   },
-  "/docs-starter-kit/navigation/examples/": Object {
-    "languages": Array [
+  "/docs-starter-kit/navigation/examples/": {
+    "languages": [
       "JavaScript",
     ],
-    "levels": Array [],
-    "pages": Array [
-      Object {
+    "levels": [],
+    "pages": [
+      {
         "contentType": "example",
         "description": "Replace me.",
-        "language": Array [
+        "language": [
           "JavaScript",
         ],
         "layout": "example",
         "path": "/docs-starter-kit/navigation/examples/example-1/",
         "thumbnail": "header-image",
         "title": "Example 1",
-        "topics": Array [
+        "topics": [
           "Cool",
         ],
       },
-      Object {
+      {
         "contentType": "example",
         "description": "Replace me.",
-        "language": Array [
+        "language": [
           "JavaScript",
         ],
         "layout": "example",
         "path": "/docs-starter-kit/navigation/examples/example-2/",
         "thumbnail": "header-image",
         "title": "Example 2",
-        "topics": Array [
+        "topics": [
           "Cool",
         ],
       },
-      Object {
+      {
         "contentType": "example",
         "description": "Replace me.",
-        "language": Array [
+        "language": [
           "JavaScript",
         ],
         "layout": "example",
         "path": "/docs-starter-kit/navigation/examples/example-3/",
         "thumbnail": "header-image",
         "title": "Example 3",
-        "topics": Array [
+        "topics": [
           "Cool",
           "Awesome",
         ],
       },
     ],
-    "products": Array [],
-    "topics": Array [
+    "products": [],
+    "topics": [
       "Awesome",
       "Cool",
     ],
     "videos": false,
   },
-  "/docs-starter-kit/vision/examples/": Object {
-    "languages": Array [
+  "/docs-starter-kit/vision/examples/": {
+    "languages": [
       "JavaScript",
     ],
-    "levels": Array [],
-    "pages": Array [
-      Object {
+    "levels": [],
+    "pages": [
+      {
         "contentType": "example",
         "description": "Replace me.",
-        "language": Array [
+        "language": [
           "JavaScript",
         ],
         "layout": "example",
         "path": "/docs-starter-kit/vision/examples/example-1/",
         "thumbnail": "header-image",
         "title": "Example 1",
-        "topics": Array [
+        "topics": [
           "Cool",
         ],
       },
-      Object {
+      {
         "contentType": "example",
         "description": "Replace me.",
-        "language": Array [
+        "language": [
           "JavaScript",
         ],
         "layout": "example",
         "path": "/docs-starter-kit/vision/examples/example-2/",
         "thumbnail": "header-image",
         "title": "Example 2",
-        "topics": Array [
+        "topics": [
           "Cool",
         ],
       },
-      Object {
+      {
         "contentType": "example",
         "description": "Replace me.",
-        "language": Array [
+        "language": [
           "JavaScript",
         ],
         "layout": "example",
         "path": "/docs-starter-kit/vision/examples/example-3/",
         "thumbnail": "header-image",
         "title": "Example 3",
-        "topics": Array [
+        "topics": [
           "Cool",
           "Awesome",
         ],
       },
     ],
-    "products": Array [],
-    "topics": Array [
+    "products": [],
+    "topics": [
       "Awesome",
       "Cool",
     ],
@@ -234,120 +234,120 @@ Object {
 `;
 
 exports[`buildFilters single structure 1`] = `
-Object {
-  "/dr-ui/examples/": Object {
-    "languages": Array [
+{
+  "/dr-ui/examples/": {
+    "languages": [
       "JavaScript",
       "Kotlin",
       "Swift",
     ],
-    "levels": Array [
+    "levels": [
       1,
       2,
       3,
     ],
-    "pages": Array [
-      Object {
+    "pages": [
+      {
         "contentType": "example",
         "description": "Get started with this example.",
-        "language": Array [
+        "language": [
           "JavaScript",
           "Kotlin",
         ],
         "layout": "example",
         "path": "/dr-ui/examples/example-4/",
-        "products": Array [
+        "products": [
           "Documentation",
           "Mapbox Tiling Service",
         ],
         "thumbnail": "header-image",
         "title": "Quickstart",
-        "topics": Array [
+        "topics": [
           "Getting started",
         ],
       },
-      Object {
+      {
         "contentType": "example",
         "description": "This is example 1.",
-        "language": Array [
+        "language": [
           "JavaScript",
           "Kotlin",
         ],
         "layout": "example",
         "level": 1,
         "path": "/dr-ui/examples/example-1/",
-        "products": Array [
+        "products": [
           "Documentation",
           "Mapbox Tiling Service",
         ],
         "thumbnail": "header-image",
         "title": "Example 1",
-        "topics": Array [
+        "topics": [
           "Navigation",
         ],
         "video": true,
       },
-      Object {
+      {
         "contentType": "example",
         "description": "This is example 2.",
-        "language": Array [
+        "language": [
           "JavaScript",
         ],
         "layout": "example",
         "level": 2,
         "path": "/dr-ui/examples/example-2/",
-        "products": Array [
+        "products": [
           "Documentation",
         ],
         "thumbnail": "header-image",
         "title": "Example 2",
-        "topics": Array [
+        "topics": [
           "Navigation",
         ],
       },
-      Object {
+      {
         "contentType": "example",
         "description": "This is example 3.",
-        "language": Array [
+        "language": [
           "Swift",
         ],
         "layout": "example",
         "level": 3,
         "path": "/dr-ui/examples/example-3/",
-        "products": Array [
+        "products": [
           "Documentation",
         ],
         "thumbnail": "header-image",
         "title": "Example 3",
-        "topics": Array [
+        "topics": [
           "Navigation",
           "Geocoding",
         ],
       },
-      Object {
+      {
         "contentType": "example",
         "description": "This is another example.",
-        "language": Array [
+        "language": [
           "JavaScript",
         ],
         "layout": "example",
         "path": "/dr-ui/examples/example-5/",
-        "products": Array [
+        "products": [
           "Documentation",
           "Mapbox Tiling Service",
         ],
         "thumbnail": "header-image",
         "title": "Another example",
-        "topics": Array [
+        "topics": [
           "Navigation",
         ],
       },
     ],
-    "products": Array [
+    "products": [
       "Documentation",
       "Mapbox Tiling Service",
     ],
-    "topics": Array [
+    "topics": [
       "Getting started",
       "Geocoding",
       "Navigation",

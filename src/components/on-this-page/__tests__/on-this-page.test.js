@@ -1,4 +1,4 @@
-import renderer from 'react-test-renderer';
+import { render } from '@testing-library/react';
 import { testCases } from './on-this-page-test-cases.js';
 
 describe('OnThisPage', () => {
@@ -9,8 +9,8 @@ describe('OnThisPage', () => {
 
     beforeEach(() => {
       testCase = testCases.basic;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {

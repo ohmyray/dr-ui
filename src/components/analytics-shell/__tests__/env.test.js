@@ -1,4 +1,4 @@
-import env from '../env';
+import env, { envForHost } from '../env';
 
 describe('AnalyticsShell, env()', () => {
   test('staging', () => {
@@ -7,13 +7,7 @@ describe('AnalyticsShell, env()', () => {
   });
 
   test('production', () => {
-    global.window = Object.create(window);
-    Object.defineProperty(window, 'location', {
-      value: {
-        host: 'docs.mapbox.com'
-      }
-    });
-    expect(env()).toEqual('production');
-    expect(window.location.host).toEqual('docs.mapbox.com');
+    expect(envForHost('docs.mapbox.com')).toEqual('production');
+    expect(envForHost('api.mapbox.com')).toEqual('production');
   });
 });

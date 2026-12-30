@@ -1,1321 +1,1153 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`note A note to display an error with steps or links on how to troubleshoot. renders as expected 1`] = `
-<div
-  className="dr-ui--note py18 px18 round flex mb18 bg-red-faint color-red-dark"
->
+<div>
   <div
-    className="mr18 none block-mm pt3"
+    class="dr-ui--note py18 px18 round flex mb18 bg-red-faint color-red-dark"
   >
     <div
-      className="bg-red-lighter round-full color-red flex flex--center-main flex--center-cross"
-      style={
-        Object {
-          "height": 50,
-          "width": 50,
-        }
-      }
+      class="mr18 none block-mm pt3"
     >
-      <svg
-        aria-hidden="true"
-        className="events-none icon"
-        data-testid="icon-alert"
-        focusable="false"
-        style={
-          Object {
-            "height": 40,
-            "width": 40,
-          }
-        }
+      <div
+        class="bg-red-lighter round-full color-red flex flex--center-main flex--center-cross"
+        style="width: 50px; height: 50px;"
       >
-        <use
-          xlinkHref="#icon-alert"
-          xmlnsXlink="http://www.w3.org/1999/xlink"
-        />
-      </svg>
-      <span
-        style={
-          Object {
-            "border": 0,
-            "clip": "rect(0, 0, 0, 0)",
-            "height": 1,
-            "margin": -1,
-            "overflow": "hidden",
-            "padding": 0,
-            "position": "absolute",
-            "whiteSpace": "nowrap",
-            "width": 1,
-            "wordWrap": "normal",
-          }
-        }
-      >
-        alert
-      </span>
+        <svg
+          aria-hidden="true"
+          class="events-none icon"
+          data-testid="icon-alert"
+          focusable="false"
+          style="width: 40px; height: 40px;"
+        >
+          <use
+            xlink:href="#icon-alert"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+          />
+        </svg>
+        <span
+          style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+        >
+          alert
+        </span>
+      </div>
     </div>
-  </div>
-  <div
-    className="w-full prose wmin0"
-  >
     <div
-      className="txt-bold mb6"
+      class="w-full prose wmin0"
     >
-      ERROR
-    </div>
-    <div>
-      <p>
-        You can create custom styles with
-         
-        <a
-          href="https://studio.mapbox.com"
-        >
-          Mapbox Studio
-        </a>
-         and then add them to your app. To programmatically add one of your custom styles to your
-         
-        <code>
-          mapboxMap
-        </code>
-        , head to your
-         
-        <a
-          href="https://studio.mapbox.com/styles/"
-        >
-          styles page
-        </a>
-        , copy your style's 
-        <a
-          href="/help/glossary/style-url/"
-        >
-          style URL
-        </a>
-        , and then add it to your 
-        <code>
-          mapboxMap
-        </code>
-         object with
-         
-        <code>
-          setStyleUrl();
-        </code>
-        :
-      </p>
-      <pre
-        className=" language-java"
+      <div
+        class="txt-bold mb6"
       >
-        <code
-          className=" language-java"
-        >
-          mapboxMap
-          <span
-            className="token punctuation"
-          >
-            .
-          </span>
-          <span
-            className="token function"
-          >
-            setStyle
-          </span>
-          <span
-            className="token punctuation"
-          >
-            (
-          </span>
-          <span
-            className="token keyword"
-          >
-            new
-          </span>
+        ERROR
+      </div>
+      <div>
+        <p>
+          You can create custom styles with
            
-          <span
-            className="token class-name"
+          <a
+            href="https://studio.mapbox.com"
           >
-            Style
-          </span>
-          <span
-            className="token punctuation"
+            Mapbox Studio
+          </a>
+           and then add them to your app. To programmatically add one of your custom styles to your
+           
+          <code>
+            mapboxMap
+          </code>
+          , head to your
+           
+          <a
+            href="https://studio.mapbox.com/styles/"
           >
-            .
-          </span>
-          <span
-            className="token class-name"
+            styles page
+          </a>
+          , copy your style's 
+          <a
+            href="/help/glossary/style-url/"
           >
-            Builder
-          </span>
-          <span
-            className="token punctuation"
+            style URL
+          </a>
+          , and then add it to your 
+          <code>
+            mapboxMap
+          </code>
+           object with
+           
+          <code>
+            setStyleUrl();
+          </code>
+          :
+        </p>
+        <pre
+          class=" language-java"
+        >
+          <code
+            class=" language-java"
           >
-            (
-          </span>
-          <span
-            className="token punctuation"
-          >
-            )
-          </span>
-          <span
-            className="token punctuation"
-          >
-            .
-          </span>
-          <span
-            className="token function"
-          >
-            fromUri
-          </span>
-          <span
-            className="token punctuation"
-          >
-            (
-          </span>
-          <span
-            className="token string"
-          >
-            "mapbox://styles/your-mapbox-username/your-style-ID"
-          </span>
-        </code>
-      </pre>
+            mapboxMap
+            <span
+              class="token punctuation"
+            >
+              .
+            </span>
+            <span
+              class="token function"
+            >
+              setStyle
+            </span>
+            <span
+              class="token punctuation"
+            >
+              (
+            </span>
+            <span
+              class="token keyword"
+            >
+              new
+            </span>
+             
+            <span
+              class="token class-name"
+            >
+              Style
+            </span>
+            <span
+              class="token punctuation"
+            >
+              .
+            </span>
+            <span
+              class="token class-name"
+            >
+              Builder
+            </span>
+            <span
+              class="token punctuation"
+            >
+              (
+            </span>
+            <span
+              class="token punctuation"
+            >
+              )
+            </span>
+            <span
+              class="token punctuation"
+            >
+              .
+            </span>
+            <span
+              class="token function"
+            >
+              fromUri
+            </span>
+            <span
+              class="token punctuation"
+            >
+              (
+            </span>
+            <span
+              class="token string"
+            >
+              "mapbox://styles/your-mapbox-username/your-style-ID"
+            </span>
+          </code>
+        </pre>
+      </div>
     </div>
   </div>
 </div>
 `;
 
 exports[`note A note to display with a message about new products or features. renders as expected 1`] = `
-<div
-  className="dr-ui--note py18 px18 round flex mb18 bg-green-faint color-green-dark"
->
+<div>
   <div
-    className="mr18 none block-mm pt3"
+    class="dr-ui--note py18 px18 round flex mb18 bg-green-faint color-green-dark"
   >
     <div
-      className="bg-green-lighter round-full color-green flex flex--center-main flex--center-cross"
-      style={
-        Object {
-          "height": 50,
-          "width": 50,
-        }
-      }
+      class="mr18 none block-mm pt3"
     >
-      <svg
-        aria-hidden="true"
-        className="events-none icon"
-        data-testid="icon-plus"
-        focusable="false"
-        style={
-          Object {
-            "height": 40,
-            "width": 40,
-          }
-        }
+      <div
+        class="bg-green-lighter round-full color-green flex flex--center-main flex--center-cross"
+        style="width: 50px; height: 50px;"
       >
-        <use
-          xlinkHref="#icon-plus"
-          xmlnsXlink="http://www.w3.org/1999/xlink"
-        />
-      </svg>
-      <span
-        style={
-          Object {
-            "border": 0,
-            "clip": "rect(0, 0, 0, 0)",
-            "height": 1,
-            "margin": -1,
-            "overflow": "hidden",
-            "padding": 0,
-            "position": "absolute",
-            "whiteSpace": "nowrap",
-            "width": 1,
-            "wordWrap": "normal",
-          }
-        }
-      >
-        plus
-      </span>
+        <svg
+          aria-hidden="true"
+          class="events-none icon"
+          data-testid="icon-plus"
+          focusable="false"
+          style="width: 40px; height: 40px;"
+        >
+          <use
+            xlink:href="#icon-plus"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+          />
+        </svg>
+        <span
+          style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+        >
+          plus
+        </span>
+      </div>
     </div>
-  </div>
-  <div
-    className="w-full prose wmin0"
-  >
     <div
-      className="txt-bold mb6"
+      class="w-full prose wmin0"
     >
-      NEW
-    </div>
-    <div>
-      <p>
-        You can create custom styles with
-         
-        <a
-          href="https://studio.mapbox.com"
-        >
-          Mapbox Studio
-        </a>
-         and then add them to your app. To programmatically add one of your custom styles to your
-         
-        <code>
-          mapboxMap
-        </code>
-        , head to your
-         
-        <a
-          href="https://studio.mapbox.com/styles/"
-        >
-          styles page
-        </a>
-        , copy your style's 
-        <a
-          href="/help/glossary/style-url/"
-        >
-          style URL
-        </a>
-        , and then add it to your 
-        <code>
-          mapboxMap
-        </code>
-         object with
-         
-        <code>
-          setStyleUrl();
-        </code>
-        :
-      </p>
-      <pre
-        className=" language-java"
+      <div
+        class="txt-bold mb6"
       >
-        <code
-          className=" language-java"
-        >
-          mapboxMap
-          <span
-            className="token punctuation"
-          >
-            .
-          </span>
-          <span
-            className="token function"
-          >
-            setStyle
-          </span>
-          <span
-            className="token punctuation"
-          >
-            (
-          </span>
-          <span
-            className="token keyword"
-          >
-            new
-          </span>
+        NEW
+      </div>
+      <div>
+        <p>
+          You can create custom styles with
            
-          <span
-            className="token class-name"
+          <a
+            href="https://studio.mapbox.com"
           >
-            Style
-          </span>
-          <span
-            className="token punctuation"
+            Mapbox Studio
+          </a>
+           and then add them to your app. To programmatically add one of your custom styles to your
+           
+          <code>
+            mapboxMap
+          </code>
+          , head to your
+           
+          <a
+            href="https://studio.mapbox.com/styles/"
           >
-            .
-          </span>
-          <span
-            className="token class-name"
+            styles page
+          </a>
+          , copy your style's 
+          <a
+            href="/help/glossary/style-url/"
           >
-            Builder
-          </span>
-          <span
-            className="token punctuation"
+            style URL
+          </a>
+          , and then add it to your 
+          <code>
+            mapboxMap
+          </code>
+           object with
+           
+          <code>
+            setStyleUrl();
+          </code>
+          :
+        </p>
+        <pre
+          class=" language-java"
+        >
+          <code
+            class=" language-java"
           >
-            (
-          </span>
-          <span
-            className="token punctuation"
-          >
-            )
-          </span>
-          <span
-            className="token punctuation"
-          >
-            .
-          </span>
-          <span
-            className="token function"
-          >
-            fromUri
-          </span>
-          <span
-            className="token punctuation"
-          >
-            (
-          </span>
-          <span
-            className="token string"
-          >
-            "mapbox://styles/your-mapbox-username/your-style-ID"
-          </span>
-        </code>
-      </pre>
+            mapboxMap
+            <span
+              class="token punctuation"
+            >
+              .
+            </span>
+            <span
+              class="token function"
+            >
+              setStyle
+            </span>
+            <span
+              class="token punctuation"
+            >
+              (
+            </span>
+            <span
+              class="token keyword"
+            >
+              new
+            </span>
+             
+            <span
+              class="token class-name"
+            >
+              Style
+            </span>
+            <span
+              class="token punctuation"
+            >
+              .
+            </span>
+            <span
+              class="token class-name"
+            >
+              Builder
+            </span>
+            <span
+              class="token punctuation"
+            >
+              (
+            </span>
+            <span
+              class="token punctuation"
+            >
+              )
+            </span>
+            <span
+              class="token punctuation"
+            >
+              .
+            </span>
+            <span
+              class="token function"
+            >
+              fromUri
+            </span>
+            <span
+              class="token punctuation"
+            >
+              (
+            </span>
+            <span
+              class="token string"
+            >
+              "mapbox://styles/your-mapbox-username/your-style-ID"
+            </span>
+          </code>
+        </pre>
+      </div>
     </div>
   </div>
 </div>
 `;
 
 exports[`note A note to flag information about a beta release/product renders as expected 1`] = `
-<div
-  className="dr-ui--note py18 px18 round flex mb18 bg-blue-faint color-blue-dark"
->
+<div>
   <div
-    className="mr18 none block-mm pt3"
+    class="dr-ui--note py18 px18 round flex mb18 bg-blue-faint color-blue-dark"
   >
     <div
-      className="bg-blue-lighter round-full color-blue flex flex--center-main flex--center-cross"
-      style={
-        Object {
-          "height": 50,
-          "width": 50,
-        }
-      }
+      class="mr18 none block-mm pt3"
     >
-      <svg
-        aria-hidden="true"
-        className="events-none icon"
-        data-testid="icon-lightning"
-        focusable="false"
-        style={
-          Object {
-            "height": 40,
-            "width": 40,
-          }
-        }
+      <div
+        class="bg-blue-lighter round-full color-blue flex flex--center-main flex--center-cross"
+        style="width: 50px; height: 50px;"
       >
-        <use
-          xlinkHref="#icon-lightning"
-          xmlnsXlink="http://www.w3.org/1999/xlink"
-        />
-      </svg>
-      <span
-        style={
-          Object {
-            "border": 0,
-            "clip": "rect(0, 0, 0, 0)",
-            "height": 1,
-            "margin": -1,
-            "overflow": "hidden",
-            "padding": 0,
-            "position": "absolute",
-            "whiteSpace": "nowrap",
-            "width": 1,
-            "wordWrap": "normal",
-          }
-        }
-      >
-        lightning
-      </span>
+        <svg
+          aria-hidden="true"
+          class="events-none icon"
+          data-testid="icon-lightning"
+          focusable="false"
+          style="width: 40px; height: 40px;"
+        >
+          <use
+            xlink:href="#icon-lightning"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+          />
+        </svg>
+        <span
+          style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+        >
+          lightning
+        </span>
+      </div>
     </div>
-  </div>
-  <div
-    className="w-full prose wmin0"
-  >
     <div
-      className="txt-bold mb6"
+      class="w-full prose wmin0"
     >
-      BETA
-    </div>
-    <div>
-      <p>
-        You can create custom styles with
-         
-        <a
-          href="https://studio.mapbox.com"
-        >
-          Mapbox Studio
-        </a>
-         and then add them to your app. To programmatically add one of your custom styles to your
-         
-        <code>
-          mapboxMap
-        </code>
-        , head to your
-         
-        <a
-          href="https://studio.mapbox.com/styles/"
-        >
-          styles page
-        </a>
-        , copy your style's 
-        <a
-          href="/help/glossary/style-url/"
-        >
-          style URL
-        </a>
-        , and then add it to your 
-        <code>
-          mapboxMap
-        </code>
-         object with
-         
-        <code>
-          setStyleUrl();
-        </code>
-        :
-      </p>
-      <pre
-        className=" language-java"
+      <div
+        class="txt-bold mb6"
       >
-        <code
-          className=" language-java"
-        >
-          mapboxMap
-          <span
-            className="token punctuation"
-          >
-            .
-          </span>
-          <span
-            className="token function"
-          >
-            setStyle
-          </span>
-          <span
-            className="token punctuation"
-          >
-            (
-          </span>
-          <span
-            className="token keyword"
-          >
-            new
-          </span>
+        BETA
+      </div>
+      <div>
+        <p>
+          You can create custom styles with
            
-          <span
-            className="token class-name"
+          <a
+            href="https://studio.mapbox.com"
           >
-            Style
-          </span>
-          <span
-            className="token punctuation"
+            Mapbox Studio
+          </a>
+           and then add them to your app. To programmatically add one of your custom styles to your
+           
+          <code>
+            mapboxMap
+          </code>
+          , head to your
+           
+          <a
+            href="https://studio.mapbox.com/styles/"
           >
-            .
-          </span>
-          <span
-            className="token class-name"
+            styles page
+          </a>
+          , copy your style's 
+          <a
+            href="/help/glossary/style-url/"
           >
-            Builder
-          </span>
-          <span
-            className="token punctuation"
+            style URL
+          </a>
+          , and then add it to your 
+          <code>
+            mapboxMap
+          </code>
+           object with
+           
+          <code>
+            setStyleUrl();
+          </code>
+          :
+        </p>
+        <pre
+          class=" language-java"
+        >
+          <code
+            class=" language-java"
           >
-            (
-          </span>
-          <span
-            className="token punctuation"
-          >
-            )
-          </span>
-          <span
-            className="token punctuation"
-          >
-            .
-          </span>
-          <span
-            className="token function"
-          >
-            fromUri
-          </span>
-          <span
-            className="token punctuation"
-          >
-            (
-          </span>
-          <span
-            className="token string"
-          >
-            "mapbox://styles/your-mapbox-username/your-style-ID"
-          </span>
-        </code>
-      </pre>
+            mapboxMap
+            <span
+              class="token punctuation"
+            >
+              .
+            </span>
+            <span
+              class="token function"
+            >
+              setStyle
+            </span>
+            <span
+              class="token punctuation"
+            >
+              (
+            </span>
+            <span
+              class="token keyword"
+            >
+              new
+            </span>
+             
+            <span
+              class="token class-name"
+            >
+              Style
+            </span>
+            <span
+              class="token punctuation"
+            >
+              .
+            </span>
+            <span
+              class="token class-name"
+            >
+              Builder
+            </span>
+            <span
+              class="token punctuation"
+            >
+              (
+            </span>
+            <span
+              class="token punctuation"
+            >
+              )
+            </span>
+            <span
+              class="token punctuation"
+            >
+              .
+            </span>
+            <span
+              class="token function"
+            >
+              fromUri
+            </span>
+            <span
+              class="token punctuation"
+            >
+              (
+            </span>
+            <span
+              class="token string"
+            >
+              "mapbox://styles/your-mapbox-username/your-style-ID"
+            </span>
+          </code>
+        </pre>
+      </div>
     </div>
   </div>
 </div>
 `;
 
 exports[`note A note to flag information about legacy products renders as expected 1`] = `
-<div
-  className="dr-ui--note py18 px18 round flex mb18 bg-orange-faint color-orange-dark"
->
+<div>
   <div
-    className="mr18 none block-mm pt3"
+    class="dr-ui--note py18 px18 round flex mb18 bg-orange-faint color-orange-dark"
   >
     <div
-      className="bg-orange-lighter round-full color-orange flex flex--center-main flex--center-cross"
-      style={
-        Object {
-          "height": 50,
-          "width": 50,
-        }
-      }
+      class="mr18 none block-mm pt3"
     >
-      <svg
-        aria-hidden="true"
-        className="events-none icon"
-        data-testid="icon-alert"
-        focusable="false"
-        style={
-          Object {
-            "height": 40,
-            "width": 40,
-          }
-        }
+      <div
+        class="bg-orange-lighter round-full color-orange flex flex--center-main flex--center-cross"
+        style="width: 50px; height: 50px;"
       >
-        <use
-          xlinkHref="#icon-alert"
-          xmlnsXlink="http://www.w3.org/1999/xlink"
-        />
-      </svg>
-      <span
-        style={
-          Object {
-            "border": 0,
-            "clip": "rect(0, 0, 0, 0)",
-            "height": 1,
-            "margin": -1,
-            "overflow": "hidden",
-            "padding": 0,
-            "position": "absolute",
-            "whiteSpace": "nowrap",
-            "width": 1,
-            "wordWrap": "normal",
-          }
-        }
-      >
-        alert
-      </span>
+        <svg
+          aria-hidden="true"
+          class="events-none icon"
+          data-testid="icon-alert"
+          focusable="false"
+          style="width: 40px; height: 40px;"
+        >
+          <use
+            xlink:href="#icon-alert"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+          />
+        </svg>
+        <span
+          style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+        >
+          alert
+        </span>
+      </div>
     </div>
-  </div>
-  <div
-    className="w-full prose wmin0"
-  >
     <div
-      className="txt-bold mb6"
+      class="w-full prose wmin0"
     >
-      LEGACY
-    </div>
-    <div>
-      <p>
-        You can create custom styles with
-         
-        <a
-          href="https://studio.mapbox.com"
-        >
-          Mapbox Studio
-        </a>
-         and then add them to your app. To programmatically add one of your custom styles to your
-         
-        <code>
-          mapboxMap
-        </code>
-        , head to your
-         
-        <a
-          href="https://studio.mapbox.com/styles/"
-        >
-          styles page
-        </a>
-        , copy your style's 
-        <a
-          href="/help/glossary/style-url/"
-        >
-          style URL
-        </a>
-        , and then add it to your 
-        <code>
-          mapboxMap
-        </code>
-         object with
-         
-        <code>
-          setStyleUrl();
-        </code>
-        :
-      </p>
-      <pre
-        className=" language-java"
+      <div
+        class="txt-bold mb6"
       >
-        <code
-          className=" language-java"
-        >
-          mapboxMap
-          <span
-            className="token punctuation"
-          >
-            .
-          </span>
-          <span
-            className="token function"
-          >
-            setStyle
-          </span>
-          <span
-            className="token punctuation"
-          >
-            (
-          </span>
-          <span
-            className="token keyword"
-          >
-            new
-          </span>
+        LEGACY
+      </div>
+      <div>
+        <p>
+          You can create custom styles with
            
-          <span
-            className="token class-name"
+          <a
+            href="https://studio.mapbox.com"
           >
-            Style
-          </span>
-          <span
-            className="token punctuation"
+            Mapbox Studio
+          </a>
+           and then add them to your app. To programmatically add one of your custom styles to your
+           
+          <code>
+            mapboxMap
+          </code>
+          , head to your
+           
+          <a
+            href="https://studio.mapbox.com/styles/"
           >
-            .
-          </span>
-          <span
-            className="token class-name"
+            styles page
+          </a>
+          , copy your style's 
+          <a
+            href="/help/glossary/style-url/"
           >
-            Builder
-          </span>
-          <span
-            className="token punctuation"
+            style URL
+          </a>
+          , and then add it to your 
+          <code>
+            mapboxMap
+          </code>
+           object with
+           
+          <code>
+            setStyleUrl();
+          </code>
+          :
+        </p>
+        <pre
+          class=" language-java"
+        >
+          <code
+            class=" language-java"
           >
-            (
-          </span>
-          <span
-            className="token punctuation"
-          >
-            )
-          </span>
-          <span
-            className="token punctuation"
-          >
-            .
-          </span>
-          <span
-            className="token function"
-          >
-            fromUri
-          </span>
-          <span
-            className="token punctuation"
-          >
-            (
-          </span>
-          <span
-            className="token string"
-          >
-            "mapbox://styles/your-mapbox-username/your-style-ID"
-          </span>
-        </code>
-      </pre>
+            mapboxMap
+            <span
+              class="token punctuation"
+            >
+              .
+            </span>
+            <span
+              class="token function"
+            >
+              setStyle
+            </span>
+            <span
+              class="token punctuation"
+            >
+              (
+            </span>
+            <span
+              class="token keyword"
+            >
+              new
+            </span>
+             
+            <span
+              class="token class-name"
+            >
+              Style
+            </span>
+            <span
+              class="token punctuation"
+            >
+              .
+            </span>
+            <span
+              class="token class-name"
+            >
+              Builder
+            </span>
+            <span
+              class="token punctuation"
+            >
+              (
+            </span>
+            <span
+              class="token punctuation"
+            >
+              )
+            </span>
+            <span
+              class="token punctuation"
+            >
+              .
+            </span>
+            <span
+              class="token function"
+            >
+              fromUri
+            </span>
+            <span
+              class="token punctuation"
+            >
+              (
+            </span>
+            <span
+              class="token string"
+            >
+              "mapbox://styles/your-mapbox-username/your-style-ID"
+            </span>
+          </code>
+        </pre>
+      </div>
     </div>
   </div>
 </div>
 `;
 
 exports[`note A warning note to let the user know something has changed or will change. renders as expected 1`] = `
-<div
-  className="dr-ui--note py18 px18 round flex mb18 bg-orange-faint color-orange-dark"
->
+<div>
   <div
-    className="mr18 none block-mm pt3"
+    class="dr-ui--note py18 px18 round flex mb18 bg-orange-faint color-orange-dark"
   >
     <div
-      className="bg-orange-lighter round-full color-orange flex flex--center-main flex--center-cross"
-      style={
-        Object {
-          "height": 50,
-          "width": 50,
-        }
-      }
+      class="mr18 none block-mm pt3"
     >
-      <svg
-        aria-hidden="true"
-        className="events-none icon"
-        data-testid="icon-alert"
-        focusable="false"
-        style={
-          Object {
-            "height": 40,
-            "width": 40,
-          }
-        }
+      <div
+        class="bg-orange-lighter round-full color-orange flex flex--center-main flex--center-cross"
+        style="width: 50px; height: 50px;"
       >
-        <use
-          xlinkHref="#icon-alert"
-          xmlnsXlink="http://www.w3.org/1999/xlink"
-        />
-      </svg>
-      <span
-        style={
-          Object {
-            "border": 0,
-            "clip": "rect(0, 0, 0, 0)",
-            "height": 1,
-            "margin": -1,
-            "overflow": "hidden",
-            "padding": 0,
-            "position": "absolute",
-            "whiteSpace": "nowrap",
-            "width": 1,
-            "wordWrap": "normal",
-          }
-        }
-      >
-        alert
-      </span>
+        <svg
+          aria-hidden="true"
+          class="events-none icon"
+          data-testid="icon-alert"
+          focusable="false"
+          style="width: 40px; height: 40px;"
+        >
+          <use
+            xlink:href="#icon-alert"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+          />
+        </svg>
+        <span
+          style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+        >
+          alert
+        </span>
+      </div>
     </div>
-  </div>
-  <div
-    className="w-full prose wmin0"
-  >
     <div
-      className="txt-bold mb6"
+      class="w-full prose wmin0"
     >
-      Be careful
-    </div>
-    <div>
-      <p>
-        You can create custom styles with
-         
-        <a
-          href="https://studio.mapbox.com"
-        >
-          Mapbox Studio
-        </a>
-         and then add them to your app. To programmatically add one of your custom styles to your
-         
-        <code>
-          mapboxMap
-        </code>
-        , head to your
-         
-        <a
-          href="https://studio.mapbox.com/styles/"
-        >
-          styles page
-        </a>
-        , copy your style's 
-        <a
-          href="/help/glossary/style-url/"
-        >
-          style URL
-        </a>
-        , and then add it to your 
-        <code>
-          mapboxMap
-        </code>
-         object with
-         
-        <code>
-          setStyleUrl();
-        </code>
-        :
-      </p>
-      <pre
-        className=" language-java"
+      <div
+        class="txt-bold mb6"
       >
-        <code
-          className=" language-java"
-        >
-          mapboxMap
-          <span
-            className="token punctuation"
-          >
-            .
-          </span>
-          <span
-            className="token function"
-          >
-            setStyle
-          </span>
-          <span
-            className="token punctuation"
-          >
-            (
-          </span>
-          <span
-            className="token keyword"
-          >
-            new
-          </span>
+        Be careful
+      </div>
+      <div>
+        <p>
+          You can create custom styles with
            
-          <span
-            className="token class-name"
+          <a
+            href="https://studio.mapbox.com"
           >
-            Style
-          </span>
-          <span
-            className="token punctuation"
+            Mapbox Studio
+          </a>
+           and then add them to your app. To programmatically add one of your custom styles to your
+           
+          <code>
+            mapboxMap
+          </code>
+          , head to your
+           
+          <a
+            href="https://studio.mapbox.com/styles/"
           >
-            .
-          </span>
-          <span
-            className="token class-name"
+            styles page
+          </a>
+          , copy your style's 
+          <a
+            href="/help/glossary/style-url/"
           >
-            Builder
-          </span>
-          <span
-            className="token punctuation"
+            style URL
+          </a>
+          , and then add it to your 
+          <code>
+            mapboxMap
+          </code>
+           object with
+           
+          <code>
+            setStyleUrl();
+          </code>
+          :
+        </p>
+        <pre
+          class=" language-java"
+        >
+          <code
+            class=" language-java"
           >
-            (
-          </span>
-          <span
-            className="token punctuation"
-          >
-            )
-          </span>
-          <span
-            className="token punctuation"
-          >
-            .
-          </span>
-          <span
-            className="token function"
-          >
-            fromUri
-          </span>
-          <span
-            className="token punctuation"
-          >
-            (
-          </span>
-          <span
-            className="token string"
-          >
-            "mapbox://styles/your-mapbox-username/your-style-ID"
-          </span>
-        </code>
-      </pre>
+            mapboxMap
+            <span
+              class="token punctuation"
+            >
+              .
+            </span>
+            <span
+              class="token function"
+            >
+              setStyle
+            </span>
+            <span
+              class="token punctuation"
+            >
+              (
+            </span>
+            <span
+              class="token keyword"
+            >
+              new
+            </span>
+             
+            <span
+              class="token class-name"
+            >
+              Style
+            </span>
+            <span
+              class="token punctuation"
+            >
+              .
+            </span>
+            <span
+              class="token class-name"
+            >
+              Builder
+            </span>
+            <span
+              class="token punctuation"
+            >
+              (
+            </span>
+            <span
+              class="token punctuation"
+            >
+              )
+            </span>
+            <span
+              class="token punctuation"
+            >
+              .
+            </span>
+            <span
+              class="token function"
+            >
+              fromUri
+            </span>
+            <span
+              class="token punctuation"
+            >
+              (
+            </span>
+            <span
+              class="token string"
+            >
+              "mapbox://styles/your-mapbox-username/your-style-ID"
+            </span>
+          </code>
+        </pre>
+      </div>
     </div>
   </div>
 </div>
 `;
 
 exports[`note Default note renders as expected 1`] = `
-<div
-  className="dr-ui--note py18 px18 round flex mb18 bg-gray-faint color-text"
->
+<div>
   <div
-    className="mr18 none block-mm pt3"
+    class="dr-ui--note py18 px18 round flex mb18 bg-gray-faint color-text"
   >
     <div
-      className="bg-gray-lighter round-full color-gray flex flex--center-main flex--center-cross"
-      style={
-        Object {
-          "height": 50,
-          "width": 50,
-        }
-      }
+      class="mr18 none block-mm pt3"
     >
-      <svg
-        aria-hidden="true"
-        className="events-none icon"
-        data-testid="icon-book"
-        focusable="false"
-        style={
-          Object {
-            "height": 40,
-            "width": 40,
-          }
-        }
+      <div
+        class="bg-gray-lighter round-full color-gray flex flex--center-main flex--center-cross"
+        style="width: 50px; height: 50px;"
       >
-        <use
-          xlinkHref="#icon-book"
-          xmlnsXlink="http://www.w3.org/1999/xlink"
-        />
-      </svg>
-      <span
-        style={
-          Object {
-            "border": 0,
-            "clip": "rect(0, 0, 0, 0)",
-            "height": 1,
-            "margin": -1,
-            "overflow": "hidden",
-            "padding": 0,
-            "position": "absolute",
-            "whiteSpace": "nowrap",
-            "width": 1,
-            "wordWrap": "normal",
-          }
-        }
-      >
-        book
-      </span>
+        <svg
+          aria-hidden="true"
+          class="events-none icon"
+          data-testid="icon-book"
+          focusable="false"
+          style="width: 40px; height: 40px;"
+        >
+          <use
+            xlink:href="#icon-book"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+          />
+        </svg>
+        <span
+          style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+        >
+          book
+        </span>
+      </div>
     </div>
-  </div>
-  <div
-    className="w-full prose wmin0"
-  >
     <div
-      className="txt-bold mb6"
+      class="w-full prose wmin0"
     >
-      NOTE
+      <div
+        class="txt-bold mb6"
+      >
+        NOTE
+      </div>
+      <p>
+        Here is a little thing to note.
+      </p>
     </div>
-    <p>
-      Here is a little thing to note.
-    </p>
   </div>
 </div>
 `;
 
 exports[`note Note with custom title. renders as expected 1`] = `
-<div
-  className="dr-ui--note py18 px18 round flex mb18 bg-gray-faint color-text"
->
+<div>
   <div
-    className="mr18 none block-mm pt3"
+    class="dr-ui--note py18 px18 round flex mb18 bg-gray-faint color-text"
   >
     <div
-      className="bg-gray-lighter round-full color-gray flex flex--center-main flex--center-cross"
-      style={
-        Object {
-          "height": 50,
-          "width": 50,
-        }
-      }
+      class="mr18 none block-mm pt3"
     >
-      <svg
-        aria-hidden="true"
-        className="events-none icon"
-        data-testid="icon-book"
-        focusable="false"
-        style={
-          Object {
-            "height": 40,
-            "width": 40,
-          }
-        }
+      <div
+        class="bg-gray-lighter round-full color-gray flex flex--center-main flex--center-cross"
+        style="width: 50px; height: 50px;"
       >
-        <use
-          xlinkHref="#icon-book"
-          xmlnsXlink="http://www.w3.org/1999/xlink"
-        />
-      </svg>
-      <span
-        style={
-          Object {
-            "border": 0,
-            "clip": "rect(0, 0, 0, 0)",
-            "height": 1,
-            "margin": -1,
-            "overflow": "hidden",
-            "padding": 0,
-            "position": "absolute",
-            "whiteSpace": "nowrap",
-            "width": 1,
-            "wordWrap": "normal",
-          }
-        }
-      >
-        book
-      </span>
+        <svg
+          aria-hidden="true"
+          class="events-none icon"
+          data-testid="icon-book"
+          focusable="false"
+          style="width: 40px; height: 40px;"
+        >
+          <use
+            xlink:href="#icon-book"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+          />
+        </svg>
+        <span
+          style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+        >
+          book
+        </span>
+      </div>
     </div>
-  </div>
-  <div
-    className="w-full prose wmin0"
-  >
     <div
-      className="txt-bold mb6"
+      class="w-full prose wmin0"
     >
-      A very important note
-    </div>
-    <div>
-      <p>
-        You can create custom styles with
-         
-        <a
-          href="https://studio.mapbox.com"
-        >
-          Mapbox Studio
-        </a>
-         and then add them to your app. To programmatically add one of your custom styles to your
-         
-        <code>
-          mapboxMap
-        </code>
-        , head to your
-         
-        <a
-          href="https://studio.mapbox.com/styles/"
-        >
-          styles page
-        </a>
-        , copy your style's 
-        <a
-          href="/help/glossary/style-url/"
-        >
-          style URL
-        </a>
-        , and then add it to your 
-        <code>
-          mapboxMap
-        </code>
-         object with
-         
-        <code>
-          setStyleUrl();
-        </code>
-        :
-      </p>
-      <pre
-        className=" language-java"
+      <div
+        class="txt-bold mb6"
       >
-        <code
-          className=" language-java"
-        >
-          mapboxMap
-          <span
-            className="token punctuation"
-          >
-            .
-          </span>
-          <span
-            className="token function"
-          >
-            setStyle
-          </span>
-          <span
-            className="token punctuation"
-          >
-            (
-          </span>
-          <span
-            className="token keyword"
-          >
-            new
-          </span>
+        A very important note
+      </div>
+      <div>
+        <p>
+          You can create custom styles with
            
-          <span
-            className="token class-name"
+          <a
+            href="https://studio.mapbox.com"
           >
-            Style
-          </span>
-          <span
-            className="token punctuation"
+            Mapbox Studio
+          </a>
+           and then add them to your app. To programmatically add one of your custom styles to your
+           
+          <code>
+            mapboxMap
+          </code>
+          , head to your
+           
+          <a
+            href="https://studio.mapbox.com/styles/"
           >
-            .
-          </span>
-          <span
-            className="token class-name"
+            styles page
+          </a>
+          , copy your style's 
+          <a
+            href="/help/glossary/style-url/"
           >
-            Builder
-          </span>
-          <span
-            className="token punctuation"
+            style URL
+          </a>
+          , and then add it to your 
+          <code>
+            mapboxMap
+          </code>
+           object with
+           
+          <code>
+            setStyleUrl();
+          </code>
+          :
+        </p>
+        <pre
+          class=" language-java"
+        >
+          <code
+            class=" language-java"
           >
-            (
-          </span>
-          <span
-            className="token punctuation"
-          >
-            )
-          </span>
-          <span
-            className="token punctuation"
-          >
-            .
-          </span>
-          <span
-            className="token function"
-          >
-            fromUri
-          </span>
-          <span
-            className="token punctuation"
-          >
-            (
-          </span>
-          <span
-            className="token string"
-          >
-            "mapbox://styles/your-mapbox-username/your-style-ID"
-          </span>
-        </code>
-      </pre>
+            mapboxMap
+            <span
+              class="token punctuation"
+            >
+              .
+            </span>
+            <span
+              class="token function"
+            >
+              setStyle
+            </span>
+            <span
+              class="token punctuation"
+            >
+              (
+            </span>
+            <span
+              class="token keyword"
+            >
+              new
+            </span>
+             
+            <span
+              class="token class-name"
+            >
+              Style
+            </span>
+            <span
+              class="token punctuation"
+            >
+              .
+            </span>
+            <span
+              class="token class-name"
+            >
+              Builder
+            </span>
+            <span
+              class="token punctuation"
+            >
+              (
+            </span>
+            <span
+              class="token punctuation"
+            >
+              )
+            </span>
+            <span
+              class="token punctuation"
+            >
+              .
+            </span>
+            <span
+              class="token function"
+            >
+              fromUri
+            </span>
+            <span
+              class="token punctuation"
+            >
+              (
+            </span>
+            <span
+              class="token string"
+            >
+              "mapbox://styles/your-mapbox-username/your-style-ID"
+            </span>
+          </code>
+        </pre>
+      </div>
     </div>
   </div>
 </div>
 `;
 
 exports[`note download renders as expected 1`] = `
-<div
-  className="dr-ui--note py18 px18 round flex mb18 bg-purple-faint color-purple-dark"
->
+<div>
   <div
-    className="mr18 none block-mm pt3"
+    class="dr-ui--note py18 px18 round flex mb18 bg-purple-faint color-purple-dark"
   >
     <div
-      className="bg-purple-lighter round-full color-purple flex flex--center-main flex--center-cross"
-      style={
-        Object {
-          "height": 50,
-          "width": 50,
-        }
-      }
+      class="mr18 none block-mm pt3"
     >
-      <svg
-        aria-hidden="true"
-        className="events-none icon"
-        data-testid="icon-arrow-down"
-        focusable="false"
-        style={
-          Object {
-            "height": 40,
-            "width": 40,
-          }
-        }
+      <div
+        class="bg-purple-lighter round-full color-purple flex flex--center-main flex--center-cross"
+        style="width: 50px; height: 50px;"
       >
-        <use
-          xlinkHref="#icon-arrow-down"
-          xmlnsXlink="http://www.w3.org/1999/xlink"
-        />
-      </svg>
-      <span
-        style={
-          Object {
-            "border": 0,
-            "clip": "rect(0, 0, 0, 0)",
-            "height": 1,
-            "margin": -1,
-            "overflow": "hidden",
-            "padding": 0,
-            "position": "absolute",
-            "whiteSpace": "nowrap",
-            "width": 1,
-            "wordWrap": "normal",
-          }
-        }
-      >
-        arrow-down
-      </span>
+        <svg
+          aria-hidden="true"
+          class="events-none icon"
+          data-testid="icon-arrow-down"
+          focusable="false"
+          style="width: 40px; height: 40px;"
+        >
+          <use
+            xlink:href="#icon-arrow-down"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+          />
+        </svg>
+        <span
+          style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+        >
+          arrow-down
+        </span>
+      </div>
     </div>
-  </div>
-  <div
-    className="w-full prose wmin0"
-  >
     <div
-      className="txt-bold mb6"
+      class="w-full prose wmin0"
     >
-      Download from vision.mapbox.com/install
-    </div>
-    <div>
-      <p>
-        You can create custom styles with
-         
-        <a
-          href="https://studio.mapbox.com"
-        >
-          Mapbox Studio
-        </a>
-         and then add them to your app. To programmatically add one of your custom styles to your
-         
-        <code>
-          mapboxMap
-        </code>
-        , head to your
-         
-        <a
-          href="https://studio.mapbox.com/styles/"
-        >
-          styles page
-        </a>
-        , copy your style's 
-        <a
-          href="/help/glossary/style-url/"
-        >
-          style URL
-        </a>
-        , and then add it to your 
-        <code>
-          mapboxMap
-        </code>
-         object with
-         
-        <code>
-          setStyleUrl();
-        </code>
-        :
-      </p>
-      <pre
-        className=" language-java"
+      <div
+        class="txt-bold mb6"
       >
-        <code
-          className=" language-java"
-        >
-          mapboxMap
-          <span
-            className="token punctuation"
-          >
-            .
-          </span>
-          <span
-            className="token function"
-          >
-            setStyle
-          </span>
-          <span
-            className="token punctuation"
-          >
-            (
-          </span>
-          <span
-            className="token keyword"
-          >
-            new
-          </span>
+        Download from vision.mapbox.com/install
+      </div>
+      <div>
+        <p>
+          You can create custom styles with
            
-          <span
-            className="token class-name"
+          <a
+            href="https://studio.mapbox.com"
           >
-            Style
-          </span>
-          <span
-            className="token punctuation"
+            Mapbox Studio
+          </a>
+           and then add them to your app. To programmatically add one of your custom styles to your
+           
+          <code>
+            mapboxMap
+          </code>
+          , head to your
+           
+          <a
+            href="https://studio.mapbox.com/styles/"
           >
-            .
-          </span>
-          <span
-            className="token class-name"
+            styles page
+          </a>
+          , copy your style's 
+          <a
+            href="/help/glossary/style-url/"
           >
-            Builder
-          </span>
-          <span
-            className="token punctuation"
+            style URL
+          </a>
+          , and then add it to your 
+          <code>
+            mapboxMap
+          </code>
+           object with
+           
+          <code>
+            setStyleUrl();
+          </code>
+          :
+        </p>
+        <pre
+          class=" language-java"
+        >
+          <code
+            class=" language-java"
           >
-            (
-          </span>
-          <span
-            className="token punctuation"
-          >
-            )
-          </span>
-          <span
-            className="token punctuation"
-          >
-            .
-          </span>
-          <span
-            className="token function"
-          >
-            fromUri
-          </span>
-          <span
-            className="token punctuation"
-          >
-            (
-          </span>
-          <span
-            className="token string"
-          >
-            "mapbox://styles/your-mapbox-username/your-style-ID"
-          </span>
-        </code>
-      </pre>
+            mapboxMap
+            <span
+              class="token punctuation"
+            >
+              .
+            </span>
+            <span
+              class="token function"
+            >
+              setStyle
+            </span>
+            <span
+              class="token punctuation"
+            >
+              (
+            </span>
+            <span
+              class="token keyword"
+            >
+              new
+            </span>
+             
+            <span
+              class="token class-name"
+            >
+              Style
+            </span>
+            <span
+              class="token punctuation"
+            >
+              .
+            </span>
+            <span
+              class="token class-name"
+            >
+              Builder
+            </span>
+            <span
+              class="token punctuation"
+            >
+              (
+            </span>
+            <span
+              class="token punctuation"
+            >
+              )
+            </span>
+            <span
+              class="token punctuation"
+            >
+              .
+            </span>
+            <span
+              class="token function"
+            >
+              fromUri
+            </span>
+            <span
+              class="token punctuation"
+            >
+              (
+            </span>
+            <span
+              class="token string"
+            >
+              "mapbox://styles/your-mapbox-username/your-style-ID"
+            </span>
+          </code>
+        </pre>
+      </div>
     </div>
   </div>
 </div>

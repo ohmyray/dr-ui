@@ -9,7 +9,9 @@ testCases.basic = {
   element: <Basic />
 };
 
-const BadFunction = () => {};
+const BadFunction = () => {
+  throw new Error('Oops');
+};
 
 testCases.oops = {
   description: 'Trigger error',

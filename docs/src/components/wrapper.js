@@ -6,11 +6,11 @@ import pageLoadingIndicator from '@israyyo/mr-ui/page-loading-indicator';
 import {
   addRouteChangeStartListener,
   addRouteChangeEndListener
-} from '@mapbox/batfish/modules/route-change-listeners';
+} from '@israyyo/batfish/modules/route-change-listeners';
 
 if (typeof window !== 'undefined') {
   import(
-    /* webpackChunkName: "assembly-js" */ '@mapbox/mbx-assembly-docs/dist/assembly.js'
+    /* webpackChunkName: "assembly-js" */ '@mapbox/mbx-assembly/dist/assembly.js'
   );
 }
 

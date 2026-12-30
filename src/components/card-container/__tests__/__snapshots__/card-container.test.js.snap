@@ -1,614 +1,496 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`card-container Basic renders as expected 1`] = `
-<div
-  className="dr-ui--card-container"
->
-  <a
-    className="unprose mb18 block color-blue-on-hover"
-    href="#category"
-  >
-    <h2
-      className="txt-bold unprose"
-      id="category"
-    >
-      Category
-       
-      <span
-        data-swiftype-index="false"
-      >
-        (
-        2
-        )
-      </span>
-    </h2>
-  </a>
+<div>
   <div
-    className="grid grid--gut36"
+    class="dr-ui--card-container"
   >
-    <div
-      className="mb18 col w-full w-1/2-ml"
+    <a
+      class="unprose mb18 block color-blue-on-hover"
+      href="#category"
     >
-      <a
-        className="dr-ui--card text-color-gray-dark transition color-blue-on-hover round clip inline-block w-full unprose pb18"
-        href="path"
-        onMouseEnter={[Function]}
-        onMouseLeave={[Function]}
+      <h2
+        class="txt-bold unprose"
+        id="category"
       >
-        <div
-          className="relative h120 mb6"
+        Category
+         
+        <span
+          data-swiftype-index="false"
+        >
+          (
+          2
+          )
+        </span>
+      </h2>
+    </a>
+    <div
+      class="grid grid--gut36"
+    >
+      <div
+        class="mb18 col w-full w-1/2-ml"
+      >
+        <a
+          class="dr-ui--card text-color-gray-dark transition color-blue-on-hover round clip inline-block w-full unprose pb18"
+          href="path"
         >
           <div
-            className="relative h120 mb12"
-            style={
-              Object {
-                "backgroundImage": "url('../files/simple-map.png')",
-                "backgroundPosition": "center",
-                "backgroundSize": "100% auto",
-              }
-            }
-          />
-        </div>
-        <div
-          className="transition"
-        >
-          <div
-            className="mb6 flex txt-bold flex--center-cross"
+            class="relative h120 mb6"
           >
-            <div>
-              Example one
-               
+            <div
+              class="relative h120 mb12"
+              style="background-image: url("../files/simple-map.png"); background-size: 100% auto; background-position: center;"
+            />
+          </div>
+          <div
+            class="transition"
+          >
+            <div
+              class="mb6 flex txt-bold flex--center-cross"
+            >
+              <div>
+                Example one
+                 
+              </div>
+              <div
+                class="w60"
+              >
+                <svg
+                  class="transition"
+                  fill="none"
+                  height="11"
+                  style="margin-left: 10px; opacity: 0;"
+                  viewBox="0 0 11 11"
+                  width="11"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M5.292 0L10.314 5.022V5.49L5.292 10.494L3.87 9.072L6.732 6.21L5.508 6.264H0V4.212H5.508L6.696 4.266L3.87 1.44L5.292 0Z"
+                    fill="#3478F3"
+                  />
+                </svg>
+              </div>
             </div>
             <div
-              className="w60"
+              style="color: rgb(117, 125, 130);"
             >
-              <svg
-                className="transition"
-                fill="none"
-                height="11"
-                style={
-                  Object {
-                    "marginLeft": "10px",
-                    "opacity": "0",
-                  }
-                }
-                viewBox="0 0 11 11"
-                width="11"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <path
-                  d="M5.292 0L10.314 5.022V5.49L5.292 10.494L3.87 9.072L6.732 6.21L5.508 6.264H0V4.212H5.508L6.696 4.266L3.87 1.44L5.292 0Z"
-                  fill="#3478F3"
-                />
-              </svg>
+              description
             </div>
           </div>
-          <div
-            style={
-              Object {
-                "color": "#757d82",
-              }
-            }
-          >
-            description
-          </div>
-        </div>
-      </a>
-    </div>
-    <div
-      className="mb18 col w-full w-1/2-ml"
-    >
-      <a
-        className="dr-ui--card text-color-gray-dark transition color-blue-on-hover round clip inline-block w-full unprose pb18"
-        href="path"
-        onMouseEnter={[Function]}
-        onMouseLeave={[Function]}
+        </a>
+      </div>
+      <div
+        class="mb18 col w-full w-1/2-ml"
       >
-        <div
-          className="relative h120 mb6"
+        <a
+          class="dr-ui--card text-color-gray-dark transition color-blue-on-hover round clip inline-block w-full unprose pb18"
+          href="path"
         >
           <div
-            className="relative h120 mb12"
-            style={
-              Object {
-                "backgroundImage": "url('../files/simple-map.png')",
-                "backgroundPosition": "center",
-                "backgroundSize": "100% auto",
-              }
-            }
-          />
-        </div>
-        <div
-          className="transition"
-        >
-          <div
-            className="mb6 flex txt-bold flex--center-cross"
+            class="relative h120 mb6"
           >
-            <div>
-              Example two
-               
+            <div
+              class="relative h120 mb12"
+              style="background-image: url("../files/simple-map.png"); background-size: 100% auto; background-position: center;"
+            />
+          </div>
+          <div
+            class="transition"
+          >
+            <div
+              class="mb6 flex txt-bold flex--center-cross"
+            >
+              <div>
+                Example two
+                 
+              </div>
+              <div
+                class="w60"
+              >
+                <svg
+                  class="transition"
+                  fill="none"
+                  height="11"
+                  style="margin-left: 10px; opacity: 0;"
+                  viewBox="0 0 11 11"
+                  width="11"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M5.292 0L10.314 5.022V5.49L5.292 10.494L3.87 9.072L6.732 6.21L5.508 6.264H0V4.212H5.508L6.696 4.266L3.87 1.44L5.292 0Z"
+                    fill="#3478F3"
+                  />
+                </svg>
+              </div>
             </div>
             <div
-              className="w60"
+              style="color: rgb(117, 125, 130);"
             >
-              <svg
-                className="transition"
-                fill="none"
-                height="11"
-                style={
-                  Object {
-                    "marginLeft": "10px",
-                    "opacity": "0",
-                  }
-                }
-                viewBox="0 0 11 11"
-                width="11"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <path
-                  d="M5.292 0L10.314 5.022V5.49L5.292 10.494L3.87 9.072L6.732 6.21L5.508 6.264H0V4.212H5.508L6.696 4.266L3.87 1.44L5.292 0Z"
-                  fill="#3478F3"
-                />
-              </svg>
+              description
             </div>
           </div>
-          <div
-            style={
-              Object {
-                "color": "#757d82",
-              }
-            }
-          >
-            description
-          </div>
-        </div>
-      </a>
+        </a>
+      </div>
     </div>
   </div>
 </div>
 `;
 
 exports[`card-container Full width renders as expected 1`] = `
-<div
-  className="dr-ui--card-container"
->
-  <a
-    className="unprose mb18 block color-blue-on-hover"
-    href="#another-category"
-  >
-    <h2
-      className="txt-bold unprose"
-      id="another-category"
-    >
-      Another category
-       
-      <span
-        data-swiftype-index="false"
-      >
-        (
-        2
-        )
-      </span>
-    </h2>
-  </a>
+<div>
   <div
-    className=""
+    class="dr-ui--card-container"
   >
-    <div
-      className="mb18 border-b border--darken10"
+    <a
+      class="unprose mb18 block color-blue-on-hover"
+      href="#another-category"
     >
-      <a
-        className="dr-ui--card text-color-gray-dark transition color-blue-on-hover round clip inline-block w-full unprose pb18"
-        href="path"
-        onMouseEnter={[Function]}
-        onMouseLeave={[Function]}
+      <h2
+        class="txt-bold unprose"
+        id="another-category"
       >
-        <div
-          className="transition"
+        Another category
+         
+        <span
+          data-swiftype-index="false"
+        >
+          (
+          2
+          )
+        </span>
+      </h2>
+    </a>
+    <div
+      class=""
+    >
+      <div
+        class="mb18 border-b border--darken10"
+      >
+        <a
+          class="dr-ui--card text-color-gray-dark transition color-blue-on-hover round clip inline-block w-full unprose pb18"
+          href="path"
         >
           <div
-            className="mb6 flex txt-bold flex--center-cross"
+            class="transition"
           >
-            <div>
-              Example one
-               
+            <div
+              class="mb6 flex txt-bold flex--center-cross"
+            >
+              <div>
+                Example one
+                 
+              </div>
+              <div
+                class="w60"
+              >
+                <svg
+                  class="transition"
+                  fill="none"
+                  height="11"
+                  style="margin-left: 10px; opacity: 0;"
+                  viewBox="0 0 11 11"
+                  width="11"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M5.292 0L10.314 5.022V5.49L5.292 10.494L3.87 9.072L6.732 6.21L5.508 6.264H0V4.212H5.508L6.696 4.266L3.87 1.44L5.292 0Z"
+                    fill="#3478F3"
+                  />
+                </svg>
+              </div>
             </div>
             <div
-              className="w60"
+              style="color: rgb(117, 125, 130);"
             >
-              <svg
-                className="transition"
-                fill="none"
-                height="11"
-                style={
-                  Object {
-                    "marginLeft": "10px",
-                    "opacity": "0",
-                  }
-                }
-                viewBox="0 0 11 11"
-                width="11"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <path
-                  d="M5.292 0L10.314 5.022V5.49L5.292 10.494L3.87 9.072L6.732 6.21L5.508 6.264H0V4.212H5.508L6.696 4.266L3.87 1.44L5.292 0Z"
-                  fill="#3478F3"
-                />
-              </svg>
+              description
             </div>
           </div>
-          <div
-            style={
-              Object {
-                "color": "#757d82",
-              }
-            }
-          >
-            description
-          </div>
-        </div>
-      </a>
-    </div>
-    <div
-      className="mb18 border-b border--darken10"
-    >
-      <a
-        className="dr-ui--card text-color-gray-dark transition color-blue-on-hover round clip inline-block w-full unprose pb18"
-        href="path"
-        onMouseEnter={[Function]}
-        onMouseLeave={[Function]}
+        </a>
+      </div>
+      <div
+        class="mb18 border-b border--darken10"
       >
-        <div
-          className="transition"
+        <a
+          class="dr-ui--card text-color-gray-dark transition color-blue-on-hover round clip inline-block w-full unprose pb18"
+          href="path"
         >
           <div
-            className="mb6 flex txt-bold flex--center-cross"
+            class="transition"
           >
-            <div>
-              Example two
-               
+            <div
+              class="mb6 flex txt-bold flex--center-cross"
+            >
+              <div>
+                Example two
+                 
+              </div>
+              <div
+                class="w60"
+              >
+                <svg
+                  class="transition"
+                  fill="none"
+                  height="11"
+                  style="margin-left: 10px; opacity: 0;"
+                  viewBox="0 0 11 11"
+                  width="11"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M5.292 0L10.314 5.022V5.49L5.292 10.494L3.87 9.072L6.732 6.21L5.508 6.264H0V4.212H5.508L6.696 4.266L3.87 1.44L5.292 0Z"
+                    fill="#3478F3"
+                  />
+                </svg>
+              </div>
             </div>
             <div
-              className="w60"
+              style="color: rgb(117, 125, 130);"
             >
-              <svg
-                className="transition"
-                fill="none"
-                height="11"
-                style={
-                  Object {
-                    "marginLeft": "10px",
-                    "opacity": "0",
-                  }
-                }
-                viewBox="0 0 11 11"
-                width="11"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <path
-                  d="M5.292 0L10.314 5.022V5.49L5.292 10.494L3.87 9.072L6.732 6.21L5.508 6.264H0V4.212H5.508L6.696 4.266L3.87 1.44L5.292 0Z"
-                  fill="#3478F3"
-                />
-              </svg>
+              description
             </div>
           </div>
-          <div
-            style={
-              Object {
-                "color": "#757d82",
-              }
-            }
-          >
-            description
-          </div>
-        </div>
-      </a>
+        </a>
+      </div>
     </div>
   </div>
 </div>
 `;
 
 exports[`card-container Use cardColSize renders as expected 1`] = `
-<div
-  className="dr-ui--card-container"
->
-  <a
-    className="unprose mb18 block color-blue-on-hover"
-    href="#another-category"
-  >
-    <h2
-      className="txt-bold unprose"
-      id="another-category"
-    >
-      Another category
-       
-      <span
-        data-swiftype-index="false"
-      >
-        (
-        4
-        )
-      </span>
-    </h2>
-  </a>
+<div>
   <div
-    className="grid grid--gut36"
+    class="dr-ui--card-container"
   >
-    <div
-      className="mb18 col w-full w-1/4-ml"
+    <a
+      class="unprose mb18 block color-blue-on-hover"
+      href="#another-category"
     >
-      <a
-        className="dr-ui--card text-color-gray-dark transition color-blue-on-hover round clip inline-block w-full unprose pb18"
-        href="path"
-        onMouseEnter={[Function]}
-        onMouseLeave={[Function]}
+      <h2
+        class="txt-bold unprose"
+        id="another-category"
       >
-        <div
-          className="relative h120 mb6"
+        Another category
+         
+        <span
+          data-swiftype-index="false"
+        >
+          (
+          4
+          )
+        </span>
+      </h2>
+    </a>
+    <div
+      class="grid grid--gut36"
+    >
+      <div
+        class="mb18 col w-full w-1/4-ml"
+      >
+        <a
+          class="dr-ui--card text-color-gray-dark transition color-blue-on-hover round clip inline-block w-full unprose pb18"
+          href="path"
         >
           <div
-            className="relative h120 mb12"
-            style={
-              Object {
-                "backgroundImage": "url('../files/simple-map.png')",
-                "backgroundPosition": "center",
-                "backgroundSize": "100% auto",
-              }
-            }
-          />
-        </div>
-        <div
-          className="transition"
-        >
-          <div
-            className="mb6 flex txt-bold flex--center-cross"
+            class="relative h120 mb6"
           >
-            <div>
-              Example one
-               
+            <div
+              class="relative h120 mb12"
+              style="background-image: url("../files/simple-map.png"); background-size: 100% auto; background-position: center;"
+            />
+          </div>
+          <div
+            class="transition"
+          >
+            <div
+              class="mb6 flex txt-bold flex--center-cross"
+            >
+              <div>
+                Example one
+                 
+              </div>
+              <div
+                class="w60"
+              >
+                <svg
+                  class="transition"
+                  fill="none"
+                  height="11"
+                  style="margin-left: 10px; opacity: 0;"
+                  viewBox="0 0 11 11"
+                  width="11"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M5.292 0L10.314 5.022V5.49L5.292 10.494L3.87 9.072L6.732 6.21L5.508 6.264H0V4.212H5.508L6.696 4.266L3.87 1.44L5.292 0Z"
+                    fill="#3478F3"
+                  />
+                </svg>
+              </div>
             </div>
             <div
-              className="w60"
+              style="color: rgb(117, 125, 130);"
             >
-              <svg
-                className="transition"
-                fill="none"
-                height="11"
-                style={
-                  Object {
-                    "marginLeft": "10px",
-                    "opacity": "0",
-                  }
-                }
-                viewBox="0 0 11 11"
-                width="11"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <path
-                  d="M5.292 0L10.314 5.022V5.49L5.292 10.494L3.87 9.072L6.732 6.21L5.508 6.264H0V4.212H5.508L6.696 4.266L3.87 1.44L5.292 0Z"
-                  fill="#3478F3"
-                />
-              </svg>
+              description
             </div>
           </div>
-          <div
-            style={
-              Object {
-                "color": "#757d82",
-              }
-            }
-          >
-            description
-          </div>
-        </div>
-      </a>
-    </div>
-    <div
-      className="mb18 col w-full w-1/4-ml"
-    >
-      <a
-        className="dr-ui--card text-color-gray-dark transition color-blue-on-hover round clip inline-block w-full unprose pb18"
-        href="path"
-        onMouseEnter={[Function]}
-        onMouseLeave={[Function]}
+        </a>
+      </div>
+      <div
+        class="mb18 col w-full w-1/4-ml"
       >
-        <div
-          className="relative h120 mb6"
+        <a
+          class="dr-ui--card text-color-gray-dark transition color-blue-on-hover round clip inline-block w-full unprose pb18"
+          href="path"
         >
           <div
-            className="relative h120 mb12"
-            style={
-              Object {
-                "backgroundImage": "url('../files/simple-map.png')",
-                "backgroundPosition": "center",
-                "backgroundSize": "100% auto",
-              }
-            }
-          />
-        </div>
-        <div
-          className="transition"
-        >
-          <div
-            className="mb6 flex txt-bold flex--center-cross"
+            class="relative h120 mb6"
           >
-            <div>
-              Example two
-               
+            <div
+              class="relative h120 mb12"
+              style="background-image: url("../files/simple-map.png"); background-size: 100% auto; background-position: center;"
+            />
+          </div>
+          <div
+            class="transition"
+          >
+            <div
+              class="mb6 flex txt-bold flex--center-cross"
+            >
+              <div>
+                Example two
+                 
+              </div>
+              <div
+                class="w60"
+              >
+                <svg
+                  class="transition"
+                  fill="none"
+                  height="11"
+                  style="margin-left: 10px; opacity: 0;"
+                  viewBox="0 0 11 11"
+                  width="11"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M5.292 0L10.314 5.022V5.49L5.292 10.494L3.87 9.072L6.732 6.21L5.508 6.264H0V4.212H5.508L6.696 4.266L3.87 1.44L5.292 0Z"
+                    fill="#3478F3"
+                  />
+                </svg>
+              </div>
             </div>
             <div
-              className="w60"
+              style="color: rgb(117, 125, 130);"
             >
-              <svg
-                className="transition"
-                fill="none"
-                height="11"
-                style={
-                  Object {
-                    "marginLeft": "10px",
-                    "opacity": "0",
-                  }
-                }
-                viewBox="0 0 11 11"
-                width="11"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <path
-                  d="M5.292 0L10.314 5.022V5.49L5.292 10.494L3.87 9.072L6.732 6.21L5.508 6.264H0V4.212H5.508L6.696 4.266L3.87 1.44L5.292 0Z"
-                  fill="#3478F3"
-                />
-              </svg>
+              description
             </div>
           </div>
-          <div
-            style={
-              Object {
-                "color": "#757d82",
-              }
-            }
-          >
-            description
-          </div>
-        </div>
-      </a>
-    </div>
-    <div
-      className="mb18 col w-full w-1/4-ml"
-    >
-      <a
-        className="dr-ui--card text-color-gray-dark transition color-blue-on-hover round clip inline-block w-full unprose pb18"
-        href="path"
-        onMouseEnter={[Function]}
-        onMouseLeave={[Function]}
+        </a>
+      </div>
+      <div
+        class="mb18 col w-full w-1/4-ml"
       >
-        <div
-          className="relative h120 mb6"
+        <a
+          class="dr-ui--card text-color-gray-dark transition color-blue-on-hover round clip inline-block w-full unprose pb18"
+          href="path"
         >
           <div
-            className="relative h120 mb12"
-            style={
-              Object {
-                "backgroundImage": "url('../files/simple-map.png')",
-                "backgroundPosition": "center",
-                "backgroundSize": "100% auto",
-              }
-            }
-          />
-        </div>
-        <div
-          className="transition"
-        >
-          <div
-            className="mb6 flex txt-bold flex--center-cross"
+            class="relative h120 mb6"
           >
-            <div>
-              Example one
-               
+            <div
+              class="relative h120 mb12"
+              style="background-image: url("../files/simple-map.png"); background-size: 100% auto; background-position: center;"
+            />
+          </div>
+          <div
+            class="transition"
+          >
+            <div
+              class="mb6 flex txt-bold flex--center-cross"
+            >
+              <div>
+                Example one
+                 
+              </div>
+              <div
+                class="w60"
+              >
+                <svg
+                  class="transition"
+                  fill="none"
+                  height="11"
+                  style="margin-left: 10px; opacity: 0;"
+                  viewBox="0 0 11 11"
+                  width="11"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M5.292 0L10.314 5.022V5.49L5.292 10.494L3.87 9.072L6.732 6.21L5.508 6.264H0V4.212H5.508L6.696 4.266L3.87 1.44L5.292 0Z"
+                    fill="#3478F3"
+                  />
+                </svg>
+              </div>
             </div>
             <div
-              className="w60"
+              style="color: rgb(117, 125, 130);"
             >
-              <svg
-                className="transition"
-                fill="none"
-                height="11"
-                style={
-                  Object {
-                    "marginLeft": "10px",
-                    "opacity": "0",
-                  }
-                }
-                viewBox="0 0 11 11"
-                width="11"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <path
-                  d="M5.292 0L10.314 5.022V5.49L5.292 10.494L3.87 9.072L6.732 6.21L5.508 6.264H0V4.212H5.508L6.696 4.266L3.87 1.44L5.292 0Z"
-                  fill="#3478F3"
-                />
-              </svg>
+              description
             </div>
           </div>
-          <div
-            style={
-              Object {
-                "color": "#757d82",
-              }
-            }
-          >
-            description
-          </div>
-        </div>
-      </a>
-    </div>
-    <div
-      className="mb18 col w-full w-1/4-ml"
-    >
-      <a
-        className="dr-ui--card text-color-gray-dark transition color-blue-on-hover round clip inline-block w-full unprose pb18"
-        href="path"
-        onMouseEnter={[Function]}
-        onMouseLeave={[Function]}
+        </a>
+      </div>
+      <div
+        class="mb18 col w-full w-1/4-ml"
       >
-        <div
-          className="relative h120 mb6"
+        <a
+          class="dr-ui--card text-color-gray-dark transition color-blue-on-hover round clip inline-block w-full unprose pb18"
+          href="path"
         >
           <div
-            className="relative h120 mb12"
-            style={
-              Object {
-                "backgroundImage": "url('../files/simple-map.png')",
-                "backgroundPosition": "center",
-                "backgroundSize": "100% auto",
-              }
-            }
-          />
-        </div>
-        <div
-          className="transition"
-        >
-          <div
-            className="mb6 flex txt-bold flex--center-cross"
+            class="relative h120 mb6"
           >
-            <div>
-              Example two
-               
+            <div
+              class="relative h120 mb12"
+              style="background-image: url("../files/simple-map.png"); background-size: 100% auto; background-position: center;"
+            />
+          </div>
+          <div
+            class="transition"
+          >
+            <div
+              class="mb6 flex txt-bold flex--center-cross"
+            >
+              <div>
+                Example two
+                 
+              </div>
+              <div
+                class="w60"
+              >
+                <svg
+                  class="transition"
+                  fill="none"
+                  height="11"
+                  style="margin-left: 10px; opacity: 0;"
+                  viewBox="0 0 11 11"
+                  width="11"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M5.292 0L10.314 5.022V5.49L5.292 10.494L3.87 9.072L6.732 6.21L5.508 6.264H0V4.212H5.508L6.696 4.266L3.87 1.44L5.292 0Z"
+                    fill="#3478F3"
+                  />
+                </svg>
+              </div>
             </div>
             <div
-              className="w60"
+              style="color: rgb(117, 125, 130);"
             >
-              <svg
-                className="transition"
-                fill="none"
-                height="11"
-                style={
-                  Object {
-                    "marginLeft": "10px",
-                    "opacity": "0",
-                  }
-                }
-                viewBox="0 0 11 11"
-                width="11"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <path
-                  d="M5.292 0L10.314 5.022V5.49L5.292 10.494L3.87 9.072L6.732 6.21L5.508 6.264H0V4.212H5.508L6.696 4.266L3.87 1.44L5.292 0Z"
-                  fill="#3478F3"
-                />
-              </svg>
+              description
             </div>
           </div>
-          <div
-            style={
-              Object {
-                "color": "#757d82",
-              }
-            }
-          >
-            description
-          </div>
-        </div>
-      </a>
+        </a>
+      </div>
     </div>
   </div>
 </div>

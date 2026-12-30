@@ -14,7 +14,9 @@
         "navOrder": 1,
         "layout": "page",
         "contentType": "reference",
-        "products": ["Documentation"],
+        "products": [
+          "Documentation"
+        ],
         "unProse": true,
         "prependJs": [
           "import Note from '../../../../src/components/note'",
@@ -41,13 +43,21 @@
         "title": "Example 1",
         "description": "This is example 1.",
         "contentType": "example",
-        "language": ["JavaScript", "Kotlin"],
-        "topics": ["Navigation"],
+        "language": [
+          "JavaScript",
+          "Kotlin"
+        ],
+        "topics": [
+          "Navigation"
+        ],
         "level": 1,
         "thumbnail": "header-image",
         "layout": "example",
         "video": true,
-        "products": ["Documentation", "Mapbox Tiling Service"]
+        "products": [
+          "Documentation",
+          "Mapbox Tiling Service"
+        ]
       }
     },
     {
@@ -57,12 +67,18 @@
         "title": "Example 2",
         "description": "This is example 2.",
         "contentType": "example",
-        "language": ["JavaScript"],
-        "topics": ["Navigation"],
+        "language": [
+          "JavaScript"
+        ],
+        "topics": [
+          "Navigation"
+        ],
         "level": 2,
         "thumbnail": "header-image",
         "layout": "example",
-        "products": ["Documentation"]
+        "products": [
+          "Documentation"
+        ]
       }
     },
     {
@@ -72,12 +88,19 @@
         "title": "Example 3",
         "description": "This is example 3.",
         "contentType": "example",
-        "language": ["Swift"],
-        "topics": ["Navigation", "Geocoding"],
+        "language": [
+          "Swift"
+        ],
+        "topics": [
+          "Navigation",
+          "Geocoding"
+        ],
         "level": 3,
         "thumbnail": "header-image",
         "layout": "example",
-        "products": ["Documentation"]
+        "products": [
+          "Documentation"
+        ]
       }
     },
     {
@@ -87,11 +110,19 @@
         "title": "Quickstart",
         "description": "Get started with this example.",
         "contentType": "example",
-        "language": ["JavaScript", "Kotlin"],
-        "topics": ["Getting started"],
+        "language": [
+          "JavaScript",
+          "Kotlin"
+        ],
+        "topics": [
+          "Getting started"
+        ],
         "thumbnail": "header-image",
         "layout": "example",
-        "products": ["Documentation", "Mapbox Tiling Service"]
+        "products": [
+          "Documentation",
+          "Mapbox Tiling Service"
+        ]
       }
     },
     {
@@ -101,11 +132,18 @@
         "title": "Another example",
         "description": "This is another example.",
         "contentType": "example",
-        "language": ["JavaScript"],
-        "topics": ["Navigation"],
+        "language": [
+          "JavaScript"
+        ],
+        "topics": [
+          "Navigation"
+        ],
         "thumbnail": "header-image",
         "layout": "example",
-        "products": ["Documentation", "Mapbox Tiling Service"]
+        "products": [
+          "Documentation",
+          "Mapbox Tiling Service"
+        ]
       }
     },
     {
@@ -115,10 +153,14 @@
         "title": "Examples",
         "description": "Replace me.",
         "contentType": "example",
-        "language": ["JavaScript"],
+        "language": [
+          "JavaScript"
+        ],
         "navOrder": 3,
         "layout": "example",
-        "products": ["Documentation"]
+        "products": [
+          "Documentation"
+        ]
       }
     },
     {
@@ -130,12 +172,14 @@
         "order": 2,
         "contentType": "guide",
         "layout": "page",
-        "products": ["Documentation"],
+        "products": [
+          "Documentation"
+        ],
         "prependJs": [
-          "import navigation from '@mapbox/batfish/data/navigation'; // eslint-disable-line",
-          "import topics from '@mapbox/batfish/data/filters'; // eslint-disable-line",
-          "import splitPages from '@mapbox/batfish/data/split-pages'; // eslint-disable-line",
-          "import sitemapIgnore from '@mapbox/batfish/data/sitemap-ignore'; // eslint-disable-line"
+          "import navigation from '@israyyo/batfish/data/navigation'; // eslint-disable-line",
+          "import topics from '@israyyo/batfish/data/filters'; // eslint-disable-line",
+          "import splitPages from '@israyyo/batfish/data/split-pages'; // eslint-disable-line",
+          "import sitemapIgnore from '@israyyo/batfish/data/sitemap-ignore'; // eslint-disable-line"
         ]
       }
     },
@@ -148,7 +192,9 @@
         "groupOrder": 1,
         "contentType": "guide",
         "layout": "page",
-        "products": ["Documentation"]
+        "products": [
+          "Documentation"
+        ]
       }
     },
     {
@@ -160,7 +206,9 @@
         "groupOrder": 2,
         "contentType": "guide",
         "layout": "page",
-        "products": ["Documentation"]
+        "products": [
+          "Documentation"
+        ]
       }
     },
     {
@@ -173,7 +221,9 @@
         "contentType": "guide",
         "layout": "page",
         "group": true,
-        "products": ["Documentation"]
+        "products": [
+          "Documentation"
+        ]
       }
     },
     {
@@ -185,7 +235,9 @@
         "groupOrder": 3,
         "contentType": "guide",
         "layout": "page",
-        "products": ["Documentation"]
+        "products": [
+          "Documentation"
+        ]
       }
     },
     {
@@ -198,7 +250,9 @@
         "navOrder": 2,
         "order": 1,
         "contentType": "guide",
-        "products": ["Documentation"]
+        "products": [
+          "Documentation"
+        ]
       }
     },
     {
@@ -210,7 +264,9 @@
         "order": 4,
         "layout": "page",
         "contentType": "guide",
-        "products": ["Documentation"]
+        "products": [
+          "Documentation"
+        ]
       }
     },
     {
@@ -222,14 +278,16 @@
         "order": 3,
         "layout": "page",
         "contentType": "guide",
-        "products": ["Documentation"],
+        "products": [
+          "Documentation"
+        ],
         "prependJs": [
           "import components from '../../data/components'; // eslint-disable-line",
           "import FrontMatter from '../../components/frontmatter.js';",
           "import OtherProps from '../../components/other-props.js';",
           "import LayoutUsage from '../../components/layout-usage.js';",
           "import frontmatter from '!raw-loader!../../components/snippets/frontmatter.js';// eslint-disable-line",
-          "import navigation from '@mapbox/batfish/data/navigation'; // eslint-disable-line",
+          "import navigation from '@israyyo/batfish/data/navigation'; // eslint-disable-line",
           "import Note from '../../../../src/components/note';",
           "import { filterOptions } from '../../../../src/components/page-layout/components/example-index';"
         ]
@@ -257,7 +315,9 @@
         "splitPage": true,
         "hideFeedback": true,
         "contentType": "guide",
-        "products": ["Documentation"],
+        "products": [
+          "Documentation"
+        ],
         "prependJs": [
           "import MainPage from '!raw-loader!../index.js'; //eslint-disable-line",
           "import SubOne from '!raw-loader!./intro.md'; //eslint-disable-line",
@@ -277,7 +337,9 @@
         "order": 1,
         "splitPage": true,
         "hideFeedback": true,
-        "products": ["Documentation"],
+        "products": [
+          "Documentation"
+        ],
         "contentType": "guide"
       }
     },
@@ -290,7 +352,9 @@
         "order": 3,
         "splitPage": true,
         "hideFeedback": true,
-        "products": ["Documentation"],
+        "products": [
+          "Documentation"
+        ],
         "contentType": "guide"
       }
     },
@@ -304,7 +368,9 @@
         "splitPage": true,
         "tag": "beta",
         "hideFeedback": true,
-        "products": ["Documentation"],
+        "products": [
+          "Documentation"
+        ],
         "contentType": "guide"
       }
     },
@@ -317,7 +383,9 @@
         "layout": "page",
         "groupOrder": 1,
         "contentType": "guide",
-        "products": ["Documentation"],
+        "products": [
+          "Documentation"
+        ],
         "prependJs": [
           "import Note from '../../../../../src/components/note/note';"
         ]
@@ -332,7 +400,9 @@
         "layout": "page",
         "groupOrder": 2,
         "contentType": "guide",
-        "products": ["Documentation"]
+        "products": [
+          "Documentation"
+        ]
       }
     },
     {
@@ -345,7 +415,9 @@
         "contentType": "guide",
         "layout": "page",
         "group": true,
-        "products": ["Documentation"]
+        "products": [
+          "Documentation"
+        ]
       }
     },
     {

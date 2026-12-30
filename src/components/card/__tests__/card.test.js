@@ -1,4 +1,4 @@
-import renderer from 'react-test-renderer';
+import { render } from '@testing-library/react';
 import { testCases } from './card-test-cases.js';
 
 describe('card', () => {
@@ -9,8 +9,8 @@ describe('card', () => {
 
     beforeEach(() => {
       testCase = testCases.basic;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -25,8 +25,8 @@ describe('card', () => {
 
     beforeEach(() => {
       testCase = testCases.noDescription;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -41,8 +41,8 @@ describe('card', () => {
 
     beforeEach(() => {
       testCase = testCases.noImage;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {

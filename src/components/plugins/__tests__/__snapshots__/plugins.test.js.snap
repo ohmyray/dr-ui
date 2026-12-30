@@ -1,195 +1,157 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`Plugins Basic renders as expected 1`] = `
 <div>
-  <div
-    className="plugins-page"
-    data-swiftype-index="true"
-    id="plugins"
-  >
-    <div>
-      <h2
-        className="anchor"
-      >
-        <a
-          className="unprose color-blue-on-hover"
-          href="#ios-plugins"
-          id="ios-plugins"
-          style={
-            Object {
-              "marginTop": "-30px",
-            }
-          }
+  <div>
+    <div
+      class="plugins-page"
+      data-swiftype-index="true"
+      id="plugins"
+    >
+      <div>
+        <h2
+          class="anchor"
         >
-          iOS plugins
-           (
-          2
-          )
-        </a>
-      </h2>
-      <div
-        className="pb24"
-      >
-        <p>
-          Plugins offer features and functionality related to map controls and other things that users can touch or interact with, like draw tools, map export tools, directions and geocoding controls, and more.
-        </p>
-      </div>
-      <div
-        className="pb18 mb18 border-b border--darken10 flex flex--column flex--row-mm"
-      >
+          <a
+            class="unprose color-blue-on-hover"
+            href="#ios-plugins"
+            id="ios-plugins"
+            style="margin-top: -30px;"
+          >
+            iOS plugins
+             (
+            2
+            )
+          </a>
+        </h2>
         <div
-          className="round relative mr24-mm flex-child-no-shrink mb12 mb0-mm h180 w-full w-1/3-mm"
+          class="pb24"
         >
-          <div />
+          <p>
+            Plugins offer features and functionality related to map controls and other things that users can touch or interact with, like draw tools, map export tools, directions and geocoding controls, and more.
+          </p>
         </div>
         <div
-          className="flex-child-grow"
+          class="pb18 mb18 border-b border--darken10 flex flex--column flex--row-mm"
         >
           <div
-            className="mb6 txt-bold"
-          >
-            mapbox-gl-compare
-          </div>
-          <div
-            className="color-gray color-gray-on-hover mb6 prose"
-          >
-            <p>
-              Enables users to compare two maps by swiping left and right.
-            </p>
-          </div>
-          <div
-            className=""
+            class="round relative mr24-mm flex-child-no-shrink mb12 mb0-mm h180 w-full w-1/3-mm"
           >
             <div>
-              <a
-                className="link link--blue"
-                href="https://github.com/mapbox/mapbox-gl-compare"
-              >
-                <span
-                  className="flex flex--center-cross"
+              <div
+                style="background-image: url("header-image-480.png"); background-repeat: no-repeat; background-position: center center; background-size: cover; position: absolute; top: 0px; bottom: 0px; left: 0px; right: 0px;"
+              />
+            </div>
+          </div>
+          <div
+            class="flex-child-grow"
+          >
+            <div
+              class="mb6 txt-bold"
+            >
+              mapbox-gl-compare
+            </div>
+            <div
+              class="color-gray color-gray-on-hover mb6 prose"
+            >
+              <p>
+                Enables users to compare two maps by swiping left and right.
+              </p>
+            </div>
+            <div
+              class=""
+            >
+              <div>
+                <a
+                  class="link link--blue"
+                  href="https://github.com/mapbox/mapbox-gl-compare"
                 >
                   <span
-                    className="mr6"
+                    class="flex flex--center-cross gap6"
                   >
                     <svg
                       aria-hidden="true"
-                      className="events-none icon"
+                      class="events-none icon"
                       data-testid="icon-github"
                       focusable="false"
-                      style={
-                        Object {
-                          "height": 18,
-                          "width": 18,
-                        }
-                      }
+                      style="width: 18px; height: 18px;"
                     >
                       <use
-                        xlinkHref="#icon-github"
-                        xmlnsXlink="http://www.w3.org/1999/xlink"
+                        xlink:href="#icon-github"
+                        xmlns:xlink="http://www.w3.org/1999/xlink"
                       />
                     </svg>
                     <span
-                      style={
-                        Object {
-                          "border": 0,
-                          "clip": "rect(0, 0, 0, 0)",
-                          "height": 1,
-                          "margin": -1,
-                          "overflow": "hidden",
-                          "padding": 0,
-                          "position": "absolute",
-                          "whiteSpace": "nowrap",
-                          "width": 1,
-                          "wordWrap": "normal",
-                        }
-                      }
+                      style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
                     >
                       github
                     </span>
+                    View this project
                   </span>
-                  View this project
-                </span>
-              </a>
+                </a>
+              </div>
             </div>
           </div>
         </div>
-      </div>
-      <div
-        className="pb18 mb18 border-b border--darken10 flex flex--column flex--row-mm"
-      >
         <div
-          className="round relative mr24-mm flex-child-no-shrink mb12 mb0-mm h180 w-full w-1/3-mm"
-        >
-          <div />
-        </div>
-        <div
-          className="flex-child-grow"
+          class="pb18 mb18 border-b border--darken10 flex flex--column flex--row-mm"
         >
           <div
-            className="mb6 txt-bold"
-          >
-            mapbox-gl-controls
-          </div>
-          <div
-            className="color-gray color-gray-on-hover mb6 prose"
-          >
-            <p>
-              Adds controls for a ruler, style inspector, localization, and style switcher.
-            </p>
-          </div>
-          <div
-            className=""
+            class="round relative mr24-mm flex-child-no-shrink mb12 mb0-mm h180 w-full w-1/3-mm"
           >
             <div>
-              <a
-                className="link link--blue"
-                href="https://github.com/bravecow/mapbox-gl-controls"
-              >
-                <span
-                  className="flex flex--center-cross"
+              <div
+                style="background-image: url("header-image-480.png"); background-repeat: no-repeat; background-position: center center; background-size: cover; position: absolute; top: 0px; bottom: 0px; left: 0px; right: 0px;"
+              />
+            </div>
+          </div>
+          <div
+            class="flex-child-grow"
+          >
+            <div
+              class="mb6 txt-bold"
+            >
+              mapbox-gl-controls
+            </div>
+            <div
+              class="color-gray color-gray-on-hover mb6 prose"
+            >
+              <p>
+                Adds controls for a ruler, style inspector, localization, and style switcher.
+              </p>
+            </div>
+            <div
+              class=""
+            >
+              <div>
+                <a
+                  class="link link--blue"
+                  href="https://github.com/bravecow/mapbox-gl-controls"
                 >
                   <span
-                    className="mr6"
+                    class="flex flex--center-cross gap6"
                   >
                     <svg
                       aria-hidden="true"
-                      className="events-none icon"
+                      class="events-none icon"
                       data-testid="icon-github"
                       focusable="false"
-                      style={
-                        Object {
-                          "height": 18,
-                          "width": 18,
-                        }
-                      }
+                      style="width: 18px; height: 18px;"
                     >
                       <use
-                        xlinkHref="#icon-github"
-                        xmlnsXlink="http://www.w3.org/1999/xlink"
+                        xlink:href="#icon-github"
+                        xmlns:xlink="http://www.w3.org/1999/xlink"
                       />
                     </svg>
                     <span
-                      style={
-                        Object {
-                          "border": 0,
-                          "clip": "rect(0, 0, 0, 0)",
-                          "height": 1,
-                          "margin": -1,
-                          "overflow": "hidden",
-                          "padding": 0,
-                          "position": "absolute",
-                          "whiteSpace": "nowrap",
-                          "width": 1,
-                          "wordWrap": "normal",
-                        }
-                      }
+                      style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
                     >
                       github
                     </span>
+                    View this project
                   </span>
-                  View this project
-                </span>
-              </a>
+                </a>
+              </div>
             </div>
           </div>
         </div>

@@ -1,5 +1,5 @@
 import React from 'react';
-import renderer from 'react-test-renderer';
+import { render } from '@testing-library/react';
 import { testCases } from './highlight-test-cases.js';
 
 describe('syntax-highlighting', () => {
@@ -10,8 +10,8 @@ describe('syntax-highlighting', () => {
 
     beforeEach(() => {
       testCase = testCases.basic;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -26,10 +26,10 @@ describe('syntax-highlighting', () => {
 
     beforeEach(() => {
       testCase = testCases.objc;
-      wrapper = renderer.create(
+      wrapper = render(
         React.createElement(testCase.component, testCase.props)
       );
-      tree = wrapper.toJSON();
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -44,10 +44,10 @@ describe('syntax-highlighting', () => {
 
     beforeEach(() => {
       testCase = testCases.java;
-      wrapper = renderer.create(
+      wrapper = render(
         React.createElement(testCase.component, testCase.props)
       );
-      tree = wrapper.toJSON();
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -62,10 +62,10 @@ describe('syntax-highlighting', () => {
 
     beforeEach(() => {
       testCase = testCases.css;
-      wrapper = renderer.create(
+      wrapper = render(
         React.createElement(testCase.component, testCase.props)
       );
-      tree = wrapper.toJSON();
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {

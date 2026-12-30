@@ -1,5 +1,5 @@
 import React from 'react';
-import renderer from 'react-test-renderer';
+import { render } from '@testing-library/react';
 import { testCases } from './code-snippet-test-cases.js';
 
 describe('CodeSnippet', () => {
@@ -10,8 +10,8 @@ describe('CodeSnippet', () => {
 
     beforeEach(() => {
       testCase = testCases.basic;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -26,8 +26,8 @@ describe('CodeSnippet', () => {
 
     beforeEach(() => {
       testCase = testCases.everything;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -42,10 +42,10 @@ describe('CodeSnippet', () => {
 
     beforeEach(() => {
       testCase = testCases.noEdit;
-      wrapper = renderer.create(
+      wrapper = render(
         React.createElement(testCase.component, testCase.props)
       );
-      tree = wrapper.toJSON();
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -60,10 +60,10 @@ describe('CodeSnippet', () => {
 
     beforeEach(() => {
       testCase = testCases.noTitle;
-      wrapper = renderer.create(
+      wrapper = render(
         React.createElement(testCase.component, testCase.props)
       );
-      tree = wrapper.toJSON();
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -78,10 +78,10 @@ describe('CodeSnippet', () => {
 
     beforeEach(() => {
       testCase = testCases.withHelpers;
-      wrapper = renderer.create(
+      wrapper = render(
         React.createElement(testCase.component, testCase.props)
       );
-      tree = wrapper.toJSON();
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -96,10 +96,10 @@ describe('CodeSnippet', () => {
 
     beforeEach(() => {
       testCase = testCases.maxHeight;
-      wrapper = renderer.create(
+      wrapper = render(
         React.createElement(testCase.component, testCase.props)
       );
-      tree = wrapper.toJSON();
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -114,10 +114,10 @@ describe('CodeSnippet', () => {
 
     beforeEach(() => {
       testCase = testCases.noCss;
-      wrapper = renderer.create(
+      wrapper = render(
         React.createElement(testCase.component, testCase.props)
       );
-      tree = wrapper.toJSON();
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {

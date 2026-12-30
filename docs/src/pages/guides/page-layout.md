@@ -12,7 +12,7 @@ prependJs:
   - "import OtherProps from '../../components/other-props.js';"
   - "import LayoutUsage from '../../components/layout-usage.js';"
   - "import frontmatter from '!raw-loader!../../components/snippets/frontmatter.js';// eslint-disable-line"
-  - "import navigation from '@mapbox/batfish/data/navigation'; // eslint-disable-line"
+  - "import navigation from '@israyyo/batfish/data/navigation'; // eslint-disable-line"
   - "import Note from '../../../../src/components/note';"
   - "import { filterOptions } from '../../../../src/components/page-layout/components/example-index';"
 ---

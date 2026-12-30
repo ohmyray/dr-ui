@@ -1,210 +1,158 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`overview-header Adds Contact Us button renders as expected 1`] = `
-<div
-  className="dr-ui--overview-header prose pr60-mxl  border-b border--gray-light mb24"
->
+<div>
   <div
-    className="flex flex--center-cross"
+    class="dr-ui--overview-header prose pr60-mxl  border-b border--gray-light mb24"
   >
     <div
-      className="flex-child-grow"
+      class="flex flex--center-cross"
     >
       <div
-        className="flex flex--center-cross flex--row-reverse flex--end-main"
+        class="flex-child-grow"
       >
-        <h1
-          className="mb6 txt-fancy"
+        <div
+          class="flex flex--center-cross flex--row-reverse flex--end-main"
         >
-          Mapbox SDK for Breakfast
-        </h1>
+          <h1
+            class="mb6 txt-fancy"
+          >
+            Mapbox SDK for Breakfast
+          </h1>
+        </div>
+        <p>
+          <span
+            class="mr6"
+          >
+            Current version: 
+            <code>
+              v
+              0.1.0
+            </code>
+          </span>
+          <a
+            class="unprose link txt-underline"
+            href="https://keepachangelog.com/en/0.3.0/"
+          >
+            View changelog
+          </a>
+        </p>
+        <ul
+          class="unprose mb18"
+        >
+          <li
+            class="flex"
+          >
+            <div
+              class="flex-child-no-shrink mr6 color-gray"
+            >
+              <svg
+                aria-hidden="true"
+                class="events-none icon inline-block align-t"
+                data-testid="icon-check"
+                focusable="false"
+                style="width: 18px;"
+              >
+                <use
+                  xlink:href="#icon-check"
+                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                />
+              </svg>
+              <span
+                style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+              >
+                check
+              </span>
+            </div>
+            <div
+              class="flex-child-grow"
+            >
+              Smooth scrambled eggs
+            </div>
+          </li>
+          <li
+            class="flex"
+          >
+            <div
+              class="flex-child-no-shrink mr6 color-gray"
+            >
+              <svg
+                aria-hidden="true"
+                class="events-none icon inline-block align-t"
+                data-testid="icon-check"
+                focusable="false"
+                style="width: 18px;"
+              >
+                <use
+                  xlink:href="#icon-check"
+                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                />
+              </svg>
+              <span
+                style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+              >
+                check
+              </span>
+            </div>
+            <div
+              class="flex-child-grow"
+            >
+              Vegetarian sausage
+            </div>
+          </li>
+          <li
+            class="flex"
+          >
+            <div
+              class="flex-child-no-shrink mr6 color-gray"
+            >
+              <svg
+                aria-hidden="true"
+                class="events-none icon inline-block align-t"
+                data-testid="icon-check"
+                focusable="false"
+                style="width: 18px;"
+              >
+                <use
+                  xlink:href="#icon-check"
+                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                />
+              </svg>
+              <span
+                style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+              >
+                check
+              </span>
+            </div>
+            <div
+              class="flex-child-grow"
+            >
+              Fruit syrups
+            </div>
+          </li>
+        </ul>
+        <div
+          class="mb24 flex-mm flex--center-cross"
+        >
+          <a
+            class="btn round unprose mr12 mb3 btn--blue"
+            href="https://www.mapbox.com/contact/"
+          >
+            Contact us
+          </a>
+        </div>
       </div>
-      <p>
-        <span
-          className="mr6"
-        >
-          Current version: 
-          <code>
-            v
-            0.1.0
-          </code>
-        </span>
-        <a
-          className="unprose link txt-underline"
-          href="https://keepachangelog.com/en/0.3.0/"
-        >
-          View changelog
-        </a>
-      </p>
-      <ul
-        className="unprose mb18"
-      >
-        <li
-          className="flex"
-        >
-          <div
-            className="flex-child-no-shrink mr6 color-gray"
-          >
-            <svg
-              aria-hidden="true"
-              className="events-none icon inline-block align-t"
-              data-testid="icon-check"
-              focusable="false"
-              style={
-                Object {
-                  "height": 18,
-                  "width": 18,
-                }
-              }
-            >
-              <use
-                xlinkHref="#icon-check"
-                xmlnsXlink="http://www.w3.org/1999/xlink"
-              />
-            </svg>
-            <span
-              style={
-                Object {
-                  "border": 0,
-                  "clip": "rect(0, 0, 0, 0)",
-                  "height": 1,
-                  "margin": -1,
-                  "overflow": "hidden",
-                  "padding": 0,
-                  "position": "absolute",
-                  "whiteSpace": "nowrap",
-                  "width": 1,
-                  "wordWrap": "normal",
-                }
-              }
-            >
-              check
-            </span>
-          </div>
-          <div
-            className="flex-child-grow"
-          >
-            Smooth scrambled eggs
-          </div>
-        </li>
-        <li
-          className="flex"
-        >
-          <div
-            className="flex-child-no-shrink mr6 color-gray"
-          >
-            <svg
-              aria-hidden="true"
-              className="events-none icon inline-block align-t"
-              data-testid="icon-check"
-              focusable="false"
-              style={
-                Object {
-                  "height": 18,
-                  "width": 18,
-                }
-              }
-            >
-              <use
-                xlinkHref="#icon-check"
-                xmlnsXlink="http://www.w3.org/1999/xlink"
-              />
-            </svg>
-            <span
-              style={
-                Object {
-                  "border": 0,
-                  "clip": "rect(0, 0, 0, 0)",
-                  "height": 1,
-                  "margin": -1,
-                  "overflow": "hidden",
-                  "padding": 0,
-                  "position": "absolute",
-                  "whiteSpace": "nowrap",
-                  "width": 1,
-                  "wordWrap": "normal",
-                }
-              }
-            >
-              check
-            </span>
-          </div>
-          <div
-            className="flex-child-grow"
-          >
-            Vegetarian sausage
-          </div>
-        </li>
-        <li
-          className="flex"
-        >
-          <div
-            className="flex-child-no-shrink mr6 color-gray"
-          >
-            <svg
-              aria-hidden="true"
-              className="events-none icon inline-block align-t"
-              data-testid="icon-check"
-              focusable="false"
-              style={
-                Object {
-                  "height": 18,
-                  "width": 18,
-                }
-              }
-            >
-              <use
-                xlinkHref="#icon-check"
-                xmlnsXlink="http://www.w3.org/1999/xlink"
-              />
-            </svg>
-            <span
-              style={
-                Object {
-                  "border": 0,
-                  "clip": "rect(0, 0, 0, 0)",
-                  "height": 1,
-                  "margin": -1,
-                  "overflow": "hidden",
-                  "padding": 0,
-                  "position": "absolute",
-                  "whiteSpace": "nowrap",
-                  "width": 1,
-                  "wordWrap": "normal",
-                }
-              }
-            >
-              check
-            </span>
-          </div>
-          <div
-            className="flex-child-grow"
-          >
-            Fruit syrups
-          </div>
-        </li>
-      </ul>
       <div
-        className="mb24 flex-mm flex--center-cross"
+        class="flex-child-ml flex-child-no-shrink w300-mxl align-r"
       >
-        <a
-          className="btn round unprose mr12 mb3 btn--blue"
-          href="https://www.mapbox.com/contact/"
+        <div
+          class="none block-mxl"
         >
-          Contact us
-        </a>
-      </div>
-    </div>
-    <div
-      className="flex-child-ml flex-child-no-shrink w300-mxl align-r"
-    >
-      <div
-        className="none block-mxl"
-      >
-        <img
-          alt=""
-          src="https://farm2.staticflickr.com/1790/29050447978_41e671dcd5_o.jpg"
-        />
+          <img
+            alt=""
+            src="https://farm2.staticflickr.com/1790/29050447978_41e671dcd5_o.jpg"
+          />
+        </div>
       </div>
     </div>
   </div>
@@ -212,265 +160,191 @@ exports[`overview-header Adds Contact Us button renders as expected 1`] = `
 `;
 
 exports[`overview-header All, plus Contact Us button renders as expected 1`] = `
-<div
-  className="dr-ui--overview-header prose pr60-mxl  border-b border--gray-light mb24"
->
+<div>
   <div
-    className="flex flex--center-cross"
+    class="dr-ui--overview-header prose pr60-mxl  border-b border--gray-light mb24"
   >
     <div
-      className="flex-child-grow"
+      class="flex flex--center-cross"
     >
       <div
-        className="flex flex--center-cross flex--row-reverse flex--end-main"
+        class="flex-child-grow"
       >
-        <h1
-          className="mb6 txt-fancy"
+        <div
+          class="flex flex--center-cross flex--row-reverse flex--end-main"
         >
-          Mapbox SDK for Breakfast
-        </h1>
-      </div>
-      <p>
-        <span
-          className="mr6"
-        >
-          Current version: 
-          <code>
-            v
-            0.1.0
-          </code>
-        </span>
-        <a
-          className="unprose link txt-underline"
-          href="https://keepachangelog.com/en/0.3.0/"
-        >
-          View changelog
-        </a>
-      </p>
-      <ul
-        className="unprose mb18"
-      >
-        <li
-          className="flex"
-        >
-          <div
-            className="flex-child-no-shrink mr6 color-gray"
+          <h1
+            class="mb6 txt-fancy"
           >
-            <svg
-              aria-hidden="true"
-              className="events-none icon inline-block align-t"
-              data-testid="icon-check"
-              focusable="false"
-              style={
-                Object {
-                  "height": 18,
-                  "width": 18,
-                }
-              }
-            >
-              <use
-                xlinkHref="#icon-check"
-                xmlnsXlink="http://www.w3.org/1999/xlink"
-              />
-            </svg>
-            <span
-              style={
-                Object {
-                  "border": 0,
-                  "clip": "rect(0, 0, 0, 0)",
-                  "height": 1,
-                  "margin": -1,
-                  "overflow": "hidden",
-                  "padding": 0,
-                  "position": "absolute",
-                  "whiteSpace": "nowrap",
-                  "width": 1,
-                  "wordWrap": "normal",
-                }
-              }
-            >
-              check
-            </span>
-          </div>
-          <div
-            className="flex-child-grow"
-          >
-            Smooth scrambled eggs
-          </div>
-        </li>
-        <li
-          className="flex"
-        >
-          <div
-            className="flex-child-no-shrink mr6 color-gray"
-          >
-            <svg
-              aria-hidden="true"
-              className="events-none icon inline-block align-t"
-              data-testid="icon-check"
-              focusable="false"
-              style={
-                Object {
-                  "height": 18,
-                  "width": 18,
-                }
-              }
-            >
-              <use
-                xlinkHref="#icon-check"
-                xmlnsXlink="http://www.w3.org/1999/xlink"
-              />
-            </svg>
-            <span
-              style={
-                Object {
-                  "border": 0,
-                  "clip": "rect(0, 0, 0, 0)",
-                  "height": 1,
-                  "margin": -1,
-                  "overflow": "hidden",
-                  "padding": 0,
-                  "position": "absolute",
-                  "whiteSpace": "nowrap",
-                  "width": 1,
-                  "wordWrap": "normal",
-                }
-              }
-            >
-              check
-            </span>
-          </div>
-          <div
-            className="flex-child-grow"
-          >
-            Vegetarian sausage
-          </div>
-        </li>
-        <li
-          className="flex"
-        >
-          <div
-            className="flex-child-no-shrink mr6 color-gray"
-          >
-            <svg
-              aria-hidden="true"
-              className="events-none icon inline-block align-t"
-              data-testid="icon-check"
-              focusable="false"
-              style={
-                Object {
-                  "height": 18,
-                  "width": 18,
-                }
-              }
-            >
-              <use
-                xlinkHref="#icon-check"
-                xmlnsXlink="http://www.w3.org/1999/xlink"
-              />
-            </svg>
-            <span
-              style={
-                Object {
-                  "border": 0,
-                  "clip": "rect(0, 0, 0, 0)",
-                  "height": 1,
-                  "margin": -1,
-                  "overflow": "hidden",
-                  "padding": 0,
-                  "position": "absolute",
-                  "whiteSpace": "nowrap",
-                  "width": 1,
-                  "wordWrap": "normal",
-                }
-              }
-            >
-              check
-            </span>
-          </div>
-          <div
-            className="flex-child-grow"
-          >
-            Fruit syrups
-          </div>
-        </li>
-      </ul>
-      <div
-        className="mb24 flex-mm flex--center-cross"
-      >
-        <a
-          className="btn round unprose mr12 mb3 btn--blue"
-          href="https://www.mapbox.com/install"
-        >
-          Install
-        </a>
-        <a
-          className="btn round unprose mr12 mb3 btn--blue"
-          href="https://www.mapbox.com/contact/"
-        >
-          Contact us
-        </a>
-        <a
-          className="block unprose link"
-          href="https://github.com/mapbox"
-        >
+            Mapbox SDK for Breakfast
+          </h1>
+        </div>
+        <p>
           <span
-            className="inline-flex flex--center-cross"
+            class="mr6"
           >
-            <span
-              className="mr6"
+            Current version: 
+            <code>
+              v
+              0.1.0
+            </code>
+          </span>
+          <a
+            class="unprose link txt-underline"
+            href="https://keepachangelog.com/en/0.3.0/"
+          >
+            View changelog
+          </a>
+        </p>
+        <ul
+          class="unprose mb18"
+        >
+          <li
+            class="flex"
+          >
+            <div
+              class="flex-child-no-shrink mr6 color-gray"
             >
               <svg
                 aria-hidden="true"
-                className="events-none icon"
-                data-testid="icon-github"
+                class="events-none icon inline-block align-t"
+                data-testid="icon-check"
                 focusable="false"
-                style={
-                  Object {
-                    "height": 18,
-                    "width": 18,
-                  }
-                }
+                style="width: 18px;"
               >
                 <use
-                  xlinkHref="#icon-github"
-                  xmlnsXlink="http://www.w3.org/1999/xlink"
+                  xlink:href="#icon-check"
+                  xmlns:xlink="http://www.w3.org/1999/xlink"
                 />
               </svg>
               <span
-                style={
-                  Object {
-                    "border": 0,
-                    "clip": "rect(0, 0, 0, 0)",
-                    "height": 1,
-                    "margin": -1,
-                    "overflow": "hidden",
-                    "padding": 0,
-                    "position": "absolute",
-                    "whiteSpace": "nowrap",
-                    "width": 1,
-                    "wordWrap": "normal",
-                  }
-                }
+                style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+              >
+                check
+              </span>
+            </div>
+            <div
+              class="flex-child-grow"
+            >
+              Smooth scrambled eggs
+            </div>
+          </li>
+          <li
+            class="flex"
+          >
+            <div
+              class="flex-child-no-shrink mr6 color-gray"
+            >
+              <svg
+                aria-hidden="true"
+                class="events-none icon inline-block align-t"
+                data-testid="icon-check"
+                focusable="false"
+                style="width: 18px;"
+              >
+                <use
+                  xlink:href="#icon-check"
+                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                />
+              </svg>
+              <span
+                style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+              >
+                check
+              </span>
+            </div>
+            <div
+              class="flex-child-grow"
+            >
+              Vegetarian sausage
+            </div>
+          </li>
+          <li
+            class="flex"
+          >
+            <div
+              class="flex-child-no-shrink mr6 color-gray"
+            >
+              <svg
+                aria-hidden="true"
+                class="events-none icon inline-block align-t"
+                data-testid="icon-check"
+                focusable="false"
+                style="width: 18px;"
+              >
+                <use
+                  xlink:href="#icon-check"
+                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                />
+              </svg>
+              <span
+                style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+              >
+                check
+              </span>
+            </div>
+            <div
+              class="flex-child-grow"
+            >
+              Fruit syrups
+            </div>
+          </li>
+        </ul>
+        <div
+          class="mb24 flex-mm flex--center-cross"
+        >
+          <a
+            class="btn round unprose mr12 mb3 btn--blue"
+            href="https://www.mapbox.com/install"
+          >
+            Install
+          </a>
+          <a
+            class="btn round unprose mr12 mb3 btn--blue"
+            href="https://www.mapbox.com/contact/"
+          >
+            Contact us
+          </a>
+          <a
+            class="block unprose link"
+            href="https://github.com/mapbox"
+          >
+            <span
+              class="inline-flex flex--center-cross gap6"
+            >
+              <svg
+                aria-hidden="true"
+                class="events-none icon"
+                data-testid="icon-github"
+                focusable="false"
+                style="width: 18px; height: 18px;"
+              >
+                <use
+                  xlink:href="#icon-github"
+                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                />
+              </svg>
+              <span
+                style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
               >
                 github
               </span>
+              Contribute on GitHub
             </span>
-            Contribute on GitHub
-          </span>
-        </a>
+          </a>
+        </div>
       </div>
-    </div>
-    <div
-      className="flex-child-ml flex-child-no-shrink w300-mxl align-r"
-    >
       <div
-        className="none block-mxl"
+        class="flex-child-ml flex-child-no-shrink w300-mxl align-r"
       >
-        <img
-          alt=""
-          src="https://farm2.staticflickr.com/1790/29050447978_41e671dcd5_o.jpg"
-        />
+        <div
+          class="none block-mxl"
+        >
+          <img
+            alt=""
+            src="https://farm2.staticflickr.com/1790/29050447978_41e671dcd5_o.jpg"
+          />
+        </div>
       </div>
     </div>
   </div>
@@ -478,259 +352,185 @@ exports[`overview-header All, plus Contact Us button renders as expected 1`] = `
 `;
 
 exports[`overview-header Basic renders as expected 1`] = `
-<div
-  className="dr-ui--overview-header prose pr60-mxl  border-b border--gray-light mb24"
->
+<div>
   <div
-    className="flex flex--center-cross"
+    class="dr-ui--overview-header prose pr60-mxl  border-b border--gray-light mb24"
   >
     <div
-      className="flex-child-grow"
+      class="flex flex--center-cross"
     >
       <div
-        className="flex flex--center-cross flex--row-reverse flex--end-main"
+        class="flex-child-grow"
       >
-        <h1
-          className="mb6 txt-fancy"
+        <div
+          class="flex flex--center-cross flex--row-reverse flex--end-main"
         >
-          Mapbox SDK for Breakfast
-        </h1>
-      </div>
-      <p>
-        <span
-          className="mr6"
-        >
-          Current version: 
-          <code>
-            v
-            0.1.0
-          </code>
-        </span>
-        <a
-          className="unprose link txt-underline"
-          href="https://keepachangelog.com/en/0.3.0/"
-        >
-          View changelog
-        </a>
-      </p>
-      <ul
-        className="unprose mb18"
-      >
-        <li
-          className="flex"
-        >
-          <div
-            className="flex-child-no-shrink mr6 color-gray"
+          <h1
+            class="mb6 txt-fancy"
           >
-            <svg
-              aria-hidden="true"
-              className="events-none icon inline-block align-t"
-              data-testid="icon-check"
-              focusable="false"
-              style={
-                Object {
-                  "height": 18,
-                  "width": 18,
-                }
-              }
-            >
-              <use
-                xlinkHref="#icon-check"
-                xmlnsXlink="http://www.w3.org/1999/xlink"
-              />
-            </svg>
-            <span
-              style={
-                Object {
-                  "border": 0,
-                  "clip": "rect(0, 0, 0, 0)",
-                  "height": 1,
-                  "margin": -1,
-                  "overflow": "hidden",
-                  "padding": 0,
-                  "position": "absolute",
-                  "whiteSpace": "nowrap",
-                  "width": 1,
-                  "wordWrap": "normal",
-                }
-              }
-            >
-              check
-            </span>
-          </div>
-          <div
-            className="flex-child-grow"
-          >
-            Smooth scrambled eggs
-          </div>
-        </li>
-        <li
-          className="flex"
-        >
-          <div
-            className="flex-child-no-shrink mr6 color-gray"
-          >
-            <svg
-              aria-hidden="true"
-              className="events-none icon inline-block align-t"
-              data-testid="icon-check"
-              focusable="false"
-              style={
-                Object {
-                  "height": 18,
-                  "width": 18,
-                }
-              }
-            >
-              <use
-                xlinkHref="#icon-check"
-                xmlnsXlink="http://www.w3.org/1999/xlink"
-              />
-            </svg>
-            <span
-              style={
-                Object {
-                  "border": 0,
-                  "clip": "rect(0, 0, 0, 0)",
-                  "height": 1,
-                  "margin": -1,
-                  "overflow": "hidden",
-                  "padding": 0,
-                  "position": "absolute",
-                  "whiteSpace": "nowrap",
-                  "width": 1,
-                  "wordWrap": "normal",
-                }
-              }
-            >
-              check
-            </span>
-          </div>
-          <div
-            className="flex-child-grow"
-          >
-            Vegetarian sausage
-          </div>
-        </li>
-        <li
-          className="flex"
-        >
-          <div
-            className="flex-child-no-shrink mr6 color-gray"
-          >
-            <svg
-              aria-hidden="true"
-              className="events-none icon inline-block align-t"
-              data-testid="icon-check"
-              focusable="false"
-              style={
-                Object {
-                  "height": 18,
-                  "width": 18,
-                }
-              }
-            >
-              <use
-                xlinkHref="#icon-check"
-                xmlnsXlink="http://www.w3.org/1999/xlink"
-              />
-            </svg>
-            <span
-              style={
-                Object {
-                  "border": 0,
-                  "clip": "rect(0, 0, 0, 0)",
-                  "height": 1,
-                  "margin": -1,
-                  "overflow": "hidden",
-                  "padding": 0,
-                  "position": "absolute",
-                  "whiteSpace": "nowrap",
-                  "width": 1,
-                  "wordWrap": "normal",
-                }
-              }
-            >
-              check
-            </span>
-          </div>
-          <div
-            className="flex-child-grow"
-          >
-            Fruit syrups
-          </div>
-        </li>
-      </ul>
-      <div
-        className="mb24 flex-mm flex--center-cross"
-      >
-        <a
-          className="btn round unprose mr12 mb3 btn--blue"
-          href="https://www.mapbox.com/install"
-        >
-          Install
-        </a>
-        <a
-          className="block unprose link"
-          href="https://github.com/mapbox"
-        >
+            Mapbox SDK for Breakfast
+          </h1>
+        </div>
+        <p>
           <span
-            className="inline-flex flex--center-cross"
+            class="mr6"
           >
-            <span
-              className="mr6"
+            Current version: 
+            <code>
+              v
+              0.1.0
+            </code>
+          </span>
+          <a
+            class="unprose link txt-underline"
+            href="https://keepachangelog.com/en/0.3.0/"
+          >
+            View changelog
+          </a>
+        </p>
+        <ul
+          class="unprose mb18"
+        >
+          <li
+            class="flex"
+          >
+            <div
+              class="flex-child-no-shrink mr6 color-gray"
             >
               <svg
                 aria-hidden="true"
-                className="events-none icon"
-                data-testid="icon-github"
+                class="events-none icon inline-block align-t"
+                data-testid="icon-check"
                 focusable="false"
-                style={
-                  Object {
-                    "height": 18,
-                    "width": 18,
-                  }
-                }
+                style="width: 18px;"
               >
                 <use
-                  xlinkHref="#icon-github"
-                  xmlnsXlink="http://www.w3.org/1999/xlink"
+                  xlink:href="#icon-check"
+                  xmlns:xlink="http://www.w3.org/1999/xlink"
                 />
               </svg>
               <span
-                style={
-                  Object {
-                    "border": 0,
-                    "clip": "rect(0, 0, 0, 0)",
-                    "height": 1,
-                    "margin": -1,
-                    "overflow": "hidden",
-                    "padding": 0,
-                    "position": "absolute",
-                    "whiteSpace": "nowrap",
-                    "width": 1,
-                    "wordWrap": "normal",
-                  }
-                }
+                style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+              >
+                check
+              </span>
+            </div>
+            <div
+              class="flex-child-grow"
+            >
+              Smooth scrambled eggs
+            </div>
+          </li>
+          <li
+            class="flex"
+          >
+            <div
+              class="flex-child-no-shrink mr6 color-gray"
+            >
+              <svg
+                aria-hidden="true"
+                class="events-none icon inline-block align-t"
+                data-testid="icon-check"
+                focusable="false"
+                style="width: 18px;"
+              >
+                <use
+                  xlink:href="#icon-check"
+                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                />
+              </svg>
+              <span
+                style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+              >
+                check
+              </span>
+            </div>
+            <div
+              class="flex-child-grow"
+            >
+              Vegetarian sausage
+            </div>
+          </li>
+          <li
+            class="flex"
+          >
+            <div
+              class="flex-child-no-shrink mr6 color-gray"
+            >
+              <svg
+                aria-hidden="true"
+                class="events-none icon inline-block align-t"
+                data-testid="icon-check"
+                focusable="false"
+                style="width: 18px;"
+              >
+                <use
+                  xlink:href="#icon-check"
+                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                />
+              </svg>
+              <span
+                style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+              >
+                check
+              </span>
+            </div>
+            <div
+              class="flex-child-grow"
+            >
+              Fruit syrups
+            </div>
+          </li>
+        </ul>
+        <div
+          class="mb24 flex-mm flex--center-cross"
+        >
+          <a
+            class="btn round unprose mr12 mb3 btn--blue"
+            href="https://www.mapbox.com/install"
+          >
+            Install
+          </a>
+          <a
+            class="block unprose link"
+            href="https://github.com/mapbox"
+          >
+            <span
+              class="inline-flex flex--center-cross gap6"
+            >
+              <svg
+                aria-hidden="true"
+                class="events-none icon"
+                data-testid="icon-github"
+                focusable="false"
+                style="width: 18px; height: 18px;"
+              >
+                <use
+                  xlink:href="#icon-github"
+                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                />
+              </svg>
+              <span
+                style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
               >
                 github
               </span>
+              Contribute on GitHub
             </span>
-            Contribute on GitHub
-          </span>
-        </a>
+          </a>
+        </div>
       </div>
-    </div>
-    <div
-      className="flex-child-ml flex-child-no-shrink w300-mxl align-r"
-    >
       <div
-        className="none block-mxl"
+        class="flex-child-ml flex-child-no-shrink w300-mxl align-r"
       >
-        <img
-          alt=""
-          src="https://farm2.staticflickr.com/1790/29050447978_41e671dcd5_o.jpg"
-        />
+        <div
+          class="none block-mxl"
+        >
+          <img
+            alt=""
+            src="https://farm2.staticflickr.com/1790/29050447978_41e671dcd5_o.jpg"
+          />
+        </div>
       </div>
     </div>
   </div>
@@ -738,209 +538,143 @@ exports[`overview-header Basic renders as expected 1`] = `
 `;
 
 exports[`overview-header Beta product renders as expected 1`] = `
-<div
-  className="dr-ui--overview-header prose pr60-mxl  border-b border--gray-light mb24"
->
+<div>
   <div
-    className="flex flex--center-cross"
+    class="dr-ui--overview-header prose pr60-mxl  border-b border--gray-light mb24"
   >
     <div
-      className="flex-child-grow"
+      class="flex flex--center-cross"
     >
       <div
-        className="flex flex--center-cross flex--row-reverse flex--end-main"
+        class="flex-child-grow"
       >
-        <h1
-          className="mb6 txt-fancy"
+        <div
+          class="flex flex--center-cross flex--row-reverse flex--end-main"
         >
-          Mapbox Potato SDK
-          <span
-            className="ml12 inline-block relative"
-            style={
-              Object {
-                "top": "-7px",
-              }
-            }
+          <h1
+            class="mb6 txt-fancy"
+          >
+            Mapbox Potato SDK
+            <span
+              class="ml12 inline-block relative"
+              style="top: -7px;"
+            >
+              <div
+                class="txt-fancy-medium round inline-block cursor-default color-gray-dark bg-blue-lighter color-gray-dark txt-s px6"
+                data-state="closed"
+                style="padding-top: 1px;"
+              >
+                BETA
+              </div>
+            </span>
+          </h1>
+        </div>
+        <ul
+          class="unprose mb18"
+        >
+          <li
+            class="flex"
           >
             <div
-              className="txt-fancy-medium round inline-block cursor-default color-gray-dark bg-blue-lighter color-gray-dark txt-s px6"
-              data-state="closed"
-              onBlur={[Function]}
-              onClick={[Function]}
-              onFocus={[Function]}
-              onPointerDown={[Function]}
-              onPointerLeave={[Function]}
-              onPointerMove={[Function]}
-              style={
-                Object {
-                  "paddingTop": 1,
-                }
-              }
+              class="flex-child-no-shrink mr6 color-gray"
             >
-              BETA
+              <svg
+                aria-hidden="true"
+                class="events-none icon inline-block align-t"
+                data-testid="icon-check"
+                focusable="false"
+                style="width: 18px;"
+              >
+                <use
+                  xlink:href="#icon-check"
+                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                />
+              </svg>
+              <span
+                style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+              >
+                check
+              </span>
             </div>
-          </span>
-        </h1>
+            <div
+              class="flex-child-grow"
+            >
+              Chips
+            </div>
+          </li>
+          <li
+            class="flex"
+          >
+            <div
+              class="flex-child-no-shrink mr6 color-gray"
+            >
+              <svg
+                aria-hidden="true"
+                class="events-none icon inline-block align-t"
+                data-testid="icon-check"
+                focusable="false"
+                style="width: 18px;"
+              >
+                <use
+                  xlink:href="#icon-check"
+                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                />
+              </svg>
+              <span
+                style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+              >
+                check
+              </span>
+            </div>
+            <div
+              class="flex-child-grow"
+            >
+              Tots
+            </div>
+          </li>
+          <li
+            class="flex"
+          >
+            <div
+              class="flex-child-no-shrink mr6 color-gray"
+            >
+              <svg
+                aria-hidden="true"
+                class="events-none icon inline-block align-t"
+                data-testid="icon-check"
+                focusable="false"
+                style="width: 18px;"
+              >
+                <use
+                  xlink:href="#icon-check"
+                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                />
+              </svg>
+              <span
+                style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+              >
+                check
+              </span>
+            </div>
+            <div
+              class="flex-child-grow"
+            >
+              Fries
+            </div>
+          </li>
+        </ul>
       </div>
-      <ul
-        className="unprose mb18"
-      >
-        <li
-          className="flex"
-        >
-          <div
-            className="flex-child-no-shrink mr6 color-gray"
-          >
-            <svg
-              aria-hidden="true"
-              className="events-none icon inline-block align-t"
-              data-testid="icon-check"
-              focusable="false"
-              style={
-                Object {
-                  "height": 18,
-                  "width": 18,
-                }
-              }
-            >
-              <use
-                xlinkHref="#icon-check"
-                xmlnsXlink="http://www.w3.org/1999/xlink"
-              />
-            </svg>
-            <span
-              style={
-                Object {
-                  "border": 0,
-                  "clip": "rect(0, 0, 0, 0)",
-                  "height": 1,
-                  "margin": -1,
-                  "overflow": "hidden",
-                  "padding": 0,
-                  "position": "absolute",
-                  "whiteSpace": "nowrap",
-                  "width": 1,
-                  "wordWrap": "normal",
-                }
-              }
-            >
-              check
-            </span>
-          </div>
-          <div
-            className="flex-child-grow"
-          >
-            Chips
-          </div>
-        </li>
-        <li
-          className="flex"
-        >
-          <div
-            className="flex-child-no-shrink mr6 color-gray"
-          >
-            <svg
-              aria-hidden="true"
-              className="events-none icon inline-block align-t"
-              data-testid="icon-check"
-              focusable="false"
-              style={
-                Object {
-                  "height": 18,
-                  "width": 18,
-                }
-              }
-            >
-              <use
-                xlinkHref="#icon-check"
-                xmlnsXlink="http://www.w3.org/1999/xlink"
-              />
-            </svg>
-            <span
-              style={
-                Object {
-                  "border": 0,
-                  "clip": "rect(0, 0, 0, 0)",
-                  "height": 1,
-                  "margin": -1,
-                  "overflow": "hidden",
-                  "padding": 0,
-                  "position": "absolute",
-                  "whiteSpace": "nowrap",
-                  "width": 1,
-                  "wordWrap": "normal",
-                }
-              }
-            >
-              check
-            </span>
-          </div>
-          <div
-            className="flex-child-grow"
-          >
-            Tots
-          </div>
-        </li>
-        <li
-          className="flex"
-        >
-          <div
-            className="flex-child-no-shrink mr6 color-gray"
-          >
-            <svg
-              aria-hidden="true"
-              className="events-none icon inline-block align-t"
-              data-testid="icon-check"
-              focusable="false"
-              style={
-                Object {
-                  "height": 18,
-                  "width": 18,
-                }
-              }
-            >
-              <use
-                xlinkHref="#icon-check"
-                xmlnsXlink="http://www.w3.org/1999/xlink"
-              />
-            </svg>
-            <span
-              style={
-                Object {
-                  "border": 0,
-                  "clip": "rect(0, 0, 0, 0)",
-                  "height": 1,
-                  "margin": -1,
-                  "overflow": "hidden",
-                  "padding": 0,
-                  "position": "absolute",
-                  "whiteSpace": "nowrap",
-                  "width": 1,
-                  "wordWrap": "normal",
-                }
-              }
-            >
-              check
-            </span>
-          </div>
-          <div
-            className="flex-child-grow"
-          >
-            Fries
-          </div>
-        </li>
-      </ul>
-    </div>
-    <div
-      className="flex-child-ml flex-child-no-shrink w300-mxl align-r"
-    >
       <div
-        className="none block-mxl"
+        class="flex-child-ml flex-child-no-shrink w300-mxl align-r"
       >
-        <img
-          alt=""
-          src="https://farm2.staticflickr.com/1790/29050447978_41e671dcd5_o.jpg"
-        />
+        <div
+          class="none block-mxl"
+        >
+          <img
+            alt=""
+            src="https://farm2.staticflickr.com/1790/29050447978_41e671dcd5_o.jpg"
+          />
+        </div>
       </div>
     </div>
   </div>
@@ -948,279 +682,191 @@ exports[`overview-header Beta product renders as expected 1`] = `
 `;
 
 exports[`overview-header No optional props renders as expected 1`] = `
-<div
-  className="dr-ui--overview-header prose pr60-mxl  border-b border--gray-light mb24"
->
+<div>
   <div
-    className="flex flex--center-cross"
+    class="dr-ui--overview-header prose pr60-mxl  border-b border--gray-light mb24"
   >
     <div
-      className="flex-child-grow"
+      class="flex flex--center-cross"
     >
       <div
-        className="flex flex--center-cross flex--row-reverse flex--end-main"
+        class="flex-child-grow"
       >
-        <h1
-          className="mb6 txt-fancy"
+        <div
+          class="flex flex--center-cross flex--row-reverse flex--end-main"
         >
-          Mapbox SDK that You've Never Heard Of
-        </h1>
+          <h1
+            class="mb6 txt-fancy"
+          >
+            Mapbox SDK that You've Never Heard Of
+          </h1>
+        </div>
+        <ul
+          class="unprose mb18"
+        >
+          <li
+            class="flex"
+          >
+            <div
+              class="flex-child-no-shrink mr6 color-gray"
+            >
+              <svg
+                aria-hidden="true"
+                class="events-none icon inline-block align-t"
+                data-testid="icon-check"
+                focusable="false"
+                style="width: 18px;"
+              >
+                <use
+                  xlink:href="#icon-check"
+                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                />
+              </svg>
+              <span
+                style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+              >
+                check
+              </span>
+            </div>
+            <div
+              class="flex-child-grow"
+            >
+              a
+            </div>
+          </li>
+          <li
+            class="flex"
+          >
+            <div
+              class="flex-child-no-shrink mr6 color-gray"
+            >
+              <svg
+                aria-hidden="true"
+                class="events-none icon inline-block align-t"
+                data-testid="icon-check"
+                focusable="false"
+                style="width: 18px;"
+              >
+                <use
+                  xlink:href="#icon-check"
+                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                />
+              </svg>
+              <span
+                style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+              >
+                check
+              </span>
+            </div>
+            <div
+              class="flex-child-grow"
+            >
+              b
+            </div>
+          </li>
+          <li
+            class="flex"
+          >
+            <div
+              class="flex-child-no-shrink mr6 color-gray"
+            >
+              <svg
+                aria-hidden="true"
+                class="events-none icon inline-block align-t"
+                data-testid="icon-check"
+                focusable="false"
+                style="width: 18px;"
+              >
+                <use
+                  xlink:href="#icon-check"
+                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                />
+              </svg>
+              <span
+                style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+              >
+                check
+              </span>
+            </div>
+            <div
+              class="flex-child-grow"
+            >
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque cursus tristique orci, eget blandit justo. In quis ultrices ante. Mauris et vehicula arcu, et tincidunt mi. Integer eget tristique risus, eu tristique risus. Aliquam vel lectus eu magna finibus malesuada non a felis. Integer tincidunt rutrum urna ac mattis. Phasellus consequat tempus hendrerit.
+            </div>
+          </li>
+          <li
+            class="flex"
+          >
+            <div
+              class="flex-child-no-shrink mr6 color-gray"
+            >
+              <svg
+                aria-hidden="true"
+                class="events-none icon inline-block align-t"
+                data-testid="icon-check"
+                focusable="false"
+                style="width: 18px;"
+              >
+                <use
+                  xlink:href="#icon-check"
+                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                />
+              </svg>
+              <span
+                style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+              >
+                check
+              </span>
+            </div>
+            <div
+              class="flex-child-grow"
+            >
+              c
+            </div>
+          </li>
+          <li
+            class="flex"
+          >
+            <div
+              class="flex-child-no-shrink mr6 color-gray"
+            >
+              <svg
+                aria-hidden="true"
+                class="events-none icon inline-block align-t"
+                data-testid="icon-check"
+                focusable="false"
+                style="width: 18px;"
+              >
+                <use
+                  xlink:href="#icon-check"
+                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                />
+              </svg>
+              <span
+                style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+              >
+                check
+              </span>
+            </div>
+            <div
+              class="flex-child-grow"
+            >
+              d
+            </div>
+          </li>
+        </ul>
       </div>
-      <ul
-        className="unprose mb18"
-      >
-        <li
-          className="flex"
-        >
-          <div
-            className="flex-child-no-shrink mr6 color-gray"
-          >
-            <svg
-              aria-hidden="true"
-              className="events-none icon inline-block align-t"
-              data-testid="icon-check"
-              focusable="false"
-              style={
-                Object {
-                  "height": 18,
-                  "width": 18,
-                }
-              }
-            >
-              <use
-                xlinkHref="#icon-check"
-                xmlnsXlink="http://www.w3.org/1999/xlink"
-              />
-            </svg>
-            <span
-              style={
-                Object {
-                  "border": 0,
-                  "clip": "rect(0, 0, 0, 0)",
-                  "height": 1,
-                  "margin": -1,
-                  "overflow": "hidden",
-                  "padding": 0,
-                  "position": "absolute",
-                  "whiteSpace": "nowrap",
-                  "width": 1,
-                  "wordWrap": "normal",
-                }
-              }
-            >
-              check
-            </span>
-          </div>
-          <div
-            className="flex-child-grow"
-          >
-            a
-          </div>
-        </li>
-        <li
-          className="flex"
-        >
-          <div
-            className="flex-child-no-shrink mr6 color-gray"
-          >
-            <svg
-              aria-hidden="true"
-              className="events-none icon inline-block align-t"
-              data-testid="icon-check"
-              focusable="false"
-              style={
-                Object {
-                  "height": 18,
-                  "width": 18,
-                }
-              }
-            >
-              <use
-                xlinkHref="#icon-check"
-                xmlnsXlink="http://www.w3.org/1999/xlink"
-              />
-            </svg>
-            <span
-              style={
-                Object {
-                  "border": 0,
-                  "clip": "rect(0, 0, 0, 0)",
-                  "height": 1,
-                  "margin": -1,
-                  "overflow": "hidden",
-                  "padding": 0,
-                  "position": "absolute",
-                  "whiteSpace": "nowrap",
-                  "width": 1,
-                  "wordWrap": "normal",
-                }
-              }
-            >
-              check
-            </span>
-          </div>
-          <div
-            className="flex-child-grow"
-          >
-            b
-          </div>
-        </li>
-        <li
-          className="flex"
-        >
-          <div
-            className="flex-child-no-shrink mr6 color-gray"
-          >
-            <svg
-              aria-hidden="true"
-              className="events-none icon inline-block align-t"
-              data-testid="icon-check"
-              focusable="false"
-              style={
-                Object {
-                  "height": 18,
-                  "width": 18,
-                }
-              }
-            >
-              <use
-                xlinkHref="#icon-check"
-                xmlnsXlink="http://www.w3.org/1999/xlink"
-              />
-            </svg>
-            <span
-              style={
-                Object {
-                  "border": 0,
-                  "clip": "rect(0, 0, 0, 0)",
-                  "height": 1,
-                  "margin": -1,
-                  "overflow": "hidden",
-                  "padding": 0,
-                  "position": "absolute",
-                  "whiteSpace": "nowrap",
-                  "width": 1,
-                  "wordWrap": "normal",
-                }
-              }
-            >
-              check
-            </span>
-          </div>
-          <div
-            className="flex-child-grow"
-          >
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque cursus tristique orci, eget blandit justo. In quis ultrices ante. Mauris et vehicula arcu, et tincidunt mi. Integer eget tristique risus, eu tristique risus. Aliquam vel lectus eu magna finibus malesuada non a felis. Integer tincidunt rutrum urna ac mattis. Phasellus consequat tempus hendrerit.
-          </div>
-        </li>
-        <li
-          className="flex"
-        >
-          <div
-            className="flex-child-no-shrink mr6 color-gray"
-          >
-            <svg
-              aria-hidden="true"
-              className="events-none icon inline-block align-t"
-              data-testid="icon-check"
-              focusable="false"
-              style={
-                Object {
-                  "height": 18,
-                  "width": 18,
-                }
-              }
-            >
-              <use
-                xlinkHref="#icon-check"
-                xmlnsXlink="http://www.w3.org/1999/xlink"
-              />
-            </svg>
-            <span
-              style={
-                Object {
-                  "border": 0,
-                  "clip": "rect(0, 0, 0, 0)",
-                  "height": 1,
-                  "margin": -1,
-                  "overflow": "hidden",
-                  "padding": 0,
-                  "position": "absolute",
-                  "whiteSpace": "nowrap",
-                  "width": 1,
-                  "wordWrap": "normal",
-                }
-              }
-            >
-              check
-            </span>
-          </div>
-          <div
-            className="flex-child-grow"
-          >
-            c
-          </div>
-        </li>
-        <li
-          className="flex"
-        >
-          <div
-            className="flex-child-no-shrink mr6 color-gray"
-          >
-            <svg
-              aria-hidden="true"
-              className="events-none icon inline-block align-t"
-              data-testid="icon-check"
-              focusable="false"
-              style={
-                Object {
-                  "height": 18,
-                  "width": 18,
-                }
-              }
-            >
-              <use
-                xlinkHref="#icon-check"
-                xmlnsXlink="http://www.w3.org/1999/xlink"
-              />
-            </svg>
-            <span
-              style={
-                Object {
-                  "border": 0,
-                  "clip": "rect(0, 0, 0, 0)",
-                  "height": 1,
-                  "margin": -1,
-                  "overflow": "hidden",
-                  "padding": 0,
-                  "position": "absolute",
-                  "whiteSpace": "nowrap",
-                  "width": 1,
-                  "wordWrap": "normal",
-                }
-              }
-            >
-              check
-            </span>
-          </div>
-          <div
-            className="flex-child-grow"
-          >
-            d
-          </div>
-        </li>
-      </ul>
-    </div>
-    <div
-      className="flex-child-ml flex-child-no-shrink w300-mxl align-r"
-    >
       <div
-        className="none block-mxl"
+        class="flex-child-ml flex-child-no-shrink w300-mxl align-r"
       >
-        <img
-          alt=""
-          src="https://farm2.staticflickr.com/1790/29050447978_41e671dcd5_o.jpg"
-        />
+        <div
+          class="none block-mxl"
+        >
+          <img
+            alt=""
+            src="https://farm2.staticflickr.com/1790/29050447978_41e671dcd5_o.jpg"
+          />
+        </div>
       </div>
     </div>
   </div>
@@ -1228,247 +874,173 @@ exports[`overview-header No optional props renders as expected 1`] = `
 `;
 
 exports[`overview-header Some optional props renders as expected 1`] = `
-<div
-  className="dr-ui--overview-header prose pr60-mxl  border-b border--gray-light mb24"
->
+<div>
   <div
-    className="flex flex--center-cross"
+    class="dr-ui--overview-header prose pr60-mxl  border-b border--gray-light mb24"
   >
     <div
-      className="flex-child-grow"
+      class="flex flex--center-cross"
     >
       <div
-        className="flex flex--center-cross flex--row-reverse flex--end-main"
+        class="flex-child-grow"
       >
-        <h1
-          className="mb6 txt-fancy"
+        <div
+          class="flex flex--center-cross flex--row-reverse flex--end-main"
         >
-          Mapbox SDK for Breakfast
-        </h1>
-      </div>
-      <p>
-        <span
-          className="mr6"
-        >
-          Current version: 
-          <code>
-            v
-            0.1.0
-          </code>
-        </span>
-      </p>
-      <ul
-        className="unprose mb18"
-      >
-        <li
-          className="flex"
-        >
-          <div
-            className="flex-child-no-shrink mr6 color-gray"
+          <h1
+            class="mb6 txt-fancy"
           >
-            <svg
-              aria-hidden="true"
-              className="events-none icon inline-block align-t"
-              data-testid="icon-check"
-              focusable="false"
-              style={
-                Object {
-                  "height": 18,
-                  "width": 18,
-                }
-              }
-            >
-              <use
-                xlinkHref="#icon-check"
-                xmlnsXlink="http://www.w3.org/1999/xlink"
-              />
-            </svg>
-            <span
-              style={
-                Object {
-                  "border": 0,
-                  "clip": "rect(0, 0, 0, 0)",
-                  "height": 1,
-                  "margin": -1,
-                  "overflow": "hidden",
-                  "padding": 0,
-                  "position": "absolute",
-                  "whiteSpace": "nowrap",
-                  "width": 1,
-                  "wordWrap": "normal",
-                }
-              }
-            >
-              check
-            </span>
-          </div>
-          <div
-            className="flex-child-grow"
-          >
-            Smooth scrambled eggs
-          </div>
-        </li>
-        <li
-          className="flex"
-        >
-          <div
-            className="flex-child-no-shrink mr6 color-gray"
-          >
-            <svg
-              aria-hidden="true"
-              className="events-none icon inline-block align-t"
-              data-testid="icon-check"
-              focusable="false"
-              style={
-                Object {
-                  "height": 18,
-                  "width": 18,
-                }
-              }
-            >
-              <use
-                xlinkHref="#icon-check"
-                xmlnsXlink="http://www.w3.org/1999/xlink"
-              />
-            </svg>
-            <span
-              style={
-                Object {
-                  "border": 0,
-                  "clip": "rect(0, 0, 0, 0)",
-                  "height": 1,
-                  "margin": -1,
-                  "overflow": "hidden",
-                  "padding": 0,
-                  "position": "absolute",
-                  "whiteSpace": "nowrap",
-                  "width": 1,
-                  "wordWrap": "normal",
-                }
-              }
-            >
-              check
-            </span>
-          </div>
-          <div
-            className="flex-child-grow"
-          >
-            Vegetarian sausage
-          </div>
-        </li>
-        <li
-          className="flex"
-        >
-          <div
-            className="flex-child-no-shrink mr6 color-gray"
-          >
-            <svg
-              aria-hidden="true"
-              className="events-none icon inline-block align-t"
-              data-testid="icon-check"
-              focusable="false"
-              style={
-                Object {
-                  "height": 18,
-                  "width": 18,
-                }
-              }
-            >
-              <use
-                xlinkHref="#icon-check"
-                xmlnsXlink="http://www.w3.org/1999/xlink"
-              />
-            </svg>
-            <span
-              style={
-                Object {
-                  "border": 0,
-                  "clip": "rect(0, 0, 0, 0)",
-                  "height": 1,
-                  "margin": -1,
-                  "overflow": "hidden",
-                  "padding": 0,
-                  "position": "absolute",
-                  "whiteSpace": "nowrap",
-                  "width": 1,
-                  "wordWrap": "normal",
-                }
-              }
-            >
-              check
-            </span>
-          </div>
-          <div
-            className="flex-child-grow"
-          >
-            Fruit syrups
-          </div>
-        </li>
-      </ul>
-      <div
-        className="mb24 flex-mm flex--center-cross"
-      >
-        <a
-          className="block unprose link"
-          href="https://github.com/mapbox"
-        >
+            Mapbox SDK for Breakfast
+          </h1>
+        </div>
+        <p>
           <span
-            className="inline-flex flex--center-cross"
+            class="mr6"
           >
-            <span
-              className="mr6"
+            Current version: 
+            <code>
+              v
+              0.1.0
+            </code>
+          </span>
+        </p>
+        <ul
+          class="unprose mb18"
+        >
+          <li
+            class="flex"
+          >
+            <div
+              class="flex-child-no-shrink mr6 color-gray"
             >
               <svg
                 aria-hidden="true"
-                className="events-none icon"
-                data-testid="icon-github"
+                class="events-none icon inline-block align-t"
+                data-testid="icon-check"
                 focusable="false"
-                style={
-                  Object {
-                    "height": 18,
-                    "width": 18,
-                  }
-                }
+                style="width: 18px;"
               >
                 <use
-                  xlinkHref="#icon-github"
-                  xmlnsXlink="http://www.w3.org/1999/xlink"
+                  xlink:href="#icon-check"
+                  xmlns:xlink="http://www.w3.org/1999/xlink"
                 />
               </svg>
               <span
-                style={
-                  Object {
-                    "border": 0,
-                    "clip": "rect(0, 0, 0, 0)",
-                    "height": 1,
-                    "margin": -1,
-                    "overflow": "hidden",
-                    "padding": 0,
-                    "position": "absolute",
-                    "whiteSpace": "nowrap",
-                    "width": 1,
-                    "wordWrap": "normal",
-                  }
-                }
+                style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+              >
+                check
+              </span>
+            </div>
+            <div
+              class="flex-child-grow"
+            >
+              Smooth scrambled eggs
+            </div>
+          </li>
+          <li
+            class="flex"
+          >
+            <div
+              class="flex-child-no-shrink mr6 color-gray"
+            >
+              <svg
+                aria-hidden="true"
+                class="events-none icon inline-block align-t"
+                data-testid="icon-check"
+                focusable="false"
+                style="width: 18px;"
+              >
+                <use
+                  xlink:href="#icon-check"
+                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                />
+              </svg>
+              <span
+                style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+              >
+                check
+              </span>
+            </div>
+            <div
+              class="flex-child-grow"
+            >
+              Vegetarian sausage
+            </div>
+          </li>
+          <li
+            class="flex"
+          >
+            <div
+              class="flex-child-no-shrink mr6 color-gray"
+            >
+              <svg
+                aria-hidden="true"
+                class="events-none icon inline-block align-t"
+                data-testid="icon-check"
+                focusable="false"
+                style="width: 18px;"
+              >
+                <use
+                  xlink:href="#icon-check"
+                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                />
+              </svg>
+              <span
+                style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+              >
+                check
+              </span>
+            </div>
+            <div
+              class="flex-child-grow"
+            >
+              Fruit syrups
+            </div>
+          </li>
+        </ul>
+        <div
+          class="mb24 flex-mm flex--center-cross"
+        >
+          <a
+            class="block unprose link"
+            href="https://github.com/mapbox"
+          >
+            <span
+              class="inline-flex flex--center-cross gap6"
+            >
+              <svg
+                aria-hidden="true"
+                class="events-none icon"
+                data-testid="icon-github"
+                focusable="false"
+                style="width: 18px; height: 18px;"
+              >
+                <use
+                  xlink:href="#icon-github"
+                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                />
+              </svg>
+              <span
+                style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
               >
                 github
               </span>
+              Contribute on GitHub
             </span>
-            Contribute on GitHub
-          </span>
-        </a>
+          </a>
+        </div>
       </div>
-    </div>
-    <div
-      className="flex-child-ml flex-child-no-shrink w300-mxl align-r"
-    >
       <div
-        className="none block-mxl"
+        class="flex-child-ml flex-child-no-shrink w300-mxl align-r"
       >
-        <img
-          alt=""
-          src="https://farm2.staticflickr.com/1790/29050447978_41e671dcd5_o.jpg"
-        />
+        <div
+          class="none block-mxl"
+        >
+          <img
+            alt=""
+            src="https://farm2.staticflickr.com/1790/29050447978_41e671dcd5_o.jpg"
+          />
+        </div>
       </div>
     </div>
   </div>

@@ -11,7 +11,6 @@ const makeDir = require('make-dir');
 
 const rootDir = path.resolve(__dirname, '..');
 const outputDir = path.resolve(rootDir, 'pkg');
-const srcDir = path.resolve(rootDir, 'src/components');
 
 // Build a single directory that is ready to be published as an npm package.
 // From that package components should be importable without any

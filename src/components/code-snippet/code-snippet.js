@@ -9,14 +9,14 @@ import { highlightThemeCss } from '../highlight/theme-css.js';
 import classnames from 'classnames';
 import onCopy from './on-copy';
 
-const highlightCache = new WeakMap();
+const highlightCache = new WeakMap(); // eslint-disable-line es/no-weak-map
 const MAX_HIGHLIGHT_CACHE_ENTRIES = 50;
 
 function getHighlightedCode(highlighter, code) {
   if (!highlighter || !code) return '';
   let cache = highlightCache.get(highlighter);
   if (!cache) {
-    cache = new Map();
+    cache = new Map(); // eslint-disable-line es/no-map
     highlightCache.set(highlighter, cache);
   }
   if (cache.has(code)) return cache.get(code);

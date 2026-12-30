@@ -1,8 +1,11 @@
+// Returns "production" or "staging" for a location host
+export function envForHost(host) {
+  return /(^|\S+\.)mapbox\.com/.test(host) ? 'production' : 'staging';
+}
+
 // Returns "production" or "staging"
 export default function env() {
   return typeof window !== 'undefined'
-    ? /(^|\S+\.)mapbox\.com/.test(window.location.host)
-      ? 'production'
-      : 'staging'
+    ? envForHost(window.location.host)
     : undefined;
 }

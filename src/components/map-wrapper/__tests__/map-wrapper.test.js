@@ -1,4 +1,4 @@
-import renderer from 'react-test-renderer';
+import { render } from '@testing-library/react';
 import { testCases, noRenderCases } from './map-wrapper-test-cases.js';
 
 describe('map-wrapper', () => {
@@ -9,8 +9,8 @@ describe('map-wrapper', () => {
 
     beforeEach(() => {
       testCase = testCases.basic;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -25,8 +25,8 @@ describe('map-wrapper', () => {
 
     beforeEach(() => {
       testCase = noRenderCases.ie;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -41,8 +41,8 @@ describe('map-wrapper', () => {
 
     beforeEach(() => {
       testCase = noRenderCases.webgl;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {

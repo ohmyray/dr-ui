@@ -1,5 +1,5 @@
 import React from 'react';
-import renderer from 'react-test-renderer';
+import { render } from '@testing-library/react';
 import { testCases } from './related-page-test-cases.js';
 
 describe('related-page', () => {
@@ -10,8 +10,8 @@ describe('related-page', () => {
 
     beforeEach(() => {
       testCase = testCases.tutorial;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -25,10 +25,10 @@ describe('related-page', () => {
 
     beforeEach(() => {
       testCase = testCases.troubleshooting;
-      wrapper = renderer.create(
+      wrapper = render(
         React.createElement(testCase.component, testCase.props)
       );
-      tree = wrapper.toJSON();
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -42,10 +42,10 @@ describe('related-page', () => {
 
     beforeEach(() => {
       testCase = testCases.guide;
-      wrapper = renderer.create(
+      wrapper = render(
         React.createElement(testCase.component, testCase.props)
       );
-      tree = wrapper.toJSON();
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -59,10 +59,10 @@ describe('related-page', () => {
 
     beforeEach(() => {
       testCase = testCases.glossary;
-      wrapper = renderer.create(
+      wrapper = render(
         React.createElement(testCase.component, testCase.props)
       );
-      tree = wrapper.toJSON();
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -76,10 +76,10 @@ describe('related-page', () => {
 
     beforeEach(() => {
       testCase = testCases.example;
-      wrapper = renderer.create(
+      wrapper = render(
         React.createElement(testCase.component, testCase.props)
       );
-      tree = wrapper.toJSON();
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -94,8 +94,8 @@ describe('related-page', () => {
 
     beforeEach(() => {
       testCase = testCases.children;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
     test('renders as expected', () => {
       expect(tree).toMatchSnapshot();
@@ -109,10 +109,10 @@ describe('related-page', () => {
 
     beforeEach(() => {
       testCase = testCases.playground;
-      wrapper = renderer.create(
+      wrapper = render(
         React.createElement(testCase.component, testCase.props)
       );
-      tree = wrapper.toJSON();
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -127,8 +127,8 @@ describe('related-page', () => {
 
     beforeEach(() => {
       testCase = testCases.video;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -143,10 +143,10 @@ describe('related-page', () => {
 
     beforeEach(() => {
       testCase = testCases.next;
-      wrapper = renderer.create(
+      wrapper = render(
         React.createElement(testCase.component, testCase.props)
       );
-      tree = wrapper.toJSON();
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {

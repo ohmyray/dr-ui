@@ -1,43 +1,29 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`feedback Basic renders as expected 1`] = `
-<div
-  className="txt-fancy txt-m flex flex--center-cross"
->
-  Was this 
-  page
-   helpful?
-  <span
-    className="ml18"
-    style={
-      Object {
-        "lineHeight": 0,
-      }
-    }
+<div>
+  <div
+    class="txt-fancy txt-m flex flex--center-cross"
   >
-    <button
-      aria-label="primary"
-      className="btn btn--blue round py6 px12 txt-s"
-      disabled={false}
-      id="feedback-button-yes"
-      onClick={[Function]}
-      type="button"
+    Was this 
+    page
+     helpful?
+    <span
+      class="ml18"
+      style="line-height: 0;"
     >
-      <span
-        className="flex flex--center-cross"
+      <button
+        class="btn btn--blue round py6 px12 txt-s"
+        id="feedback-button-yes"
+        type="button"
       >
         <span
-          className="mr6"
+          class="flex flex--center-cross gap6"
         >
           <svg
-            className="icon"
+            class="icon"
             fill="none"
-            style={
-              Object {
-                "height": 16,
-                "width": 16,
-              }
-            }
+            style="height: 16px; width: 16px;"
             viewBox="0 0 16 16"
             xmlns="http://www.w3.org/2000/svg"
           >
@@ -46,42 +32,26 @@ exports[`feedback Basic renders as expected 1`] = `
               fill="white"
             />
           </svg>
+          Yes
         </span>
-        Yes
-      </span>
-    </button>
-  </span>
-  <span
-    className="ml12"
-    style={
-      Object {
-        "lineHeight": 0,
-      }
-    }
-  >
-    <button
-      aria-label="primary"
-      className="btn btn--blue round py6 px12 txt-s"
-      disabled={false}
-      id="feedback-button-no"
-      onClick={[Function]}
-      type="button"
+      </button>
+    </span>
+    <span
+      class="ml12"
+      style="line-height: 0;"
     >
-      <span
-        className="flex flex--center-cross"
+      <button
+        class="btn btn--blue round py6 px12 txt-s"
+        id="feedback-button-no"
+        type="button"
       >
         <span
-          className="mr6"
+          class="flex flex--center-cross gap6"
         >
           <svg
-            className="icon"
+            class="icon"
             fill="none"
-            style={
-              Object {
-                "height": 16,
-                "width": 16,
-              }
-            }
+            style="height: 16px; width: 16px;"
             viewBox="0 0 16 16"
             xmlns="http://www.w3.org/2000/svg"
           >
@@ -90,52 +60,38 @@ exports[`feedback Basic renders as expected 1`] = `
               fill="white"
             />
           </svg>
+          No
         </span>
-        No
-      </span>
-    </button>
-  </span>
+      </button>
+    </span>
+  </div>
 </div>
 `;
 
 exports[`feedback Change type renders as expected 1`] = `
-<div
-  className="txt-fancy txt-m flex flex--center-cross"
->
-  Was this 
-  section on AccessToken
-   helpful?
-  <span
-    className="ml18"
-    style={
-      Object {
-        "lineHeight": 0,
-      }
-    }
+<div>
+  <div
+    class="txt-fancy txt-m flex flex--center-cross"
   >
-    <button
-      aria-label="primary"
-      className="btn btn--blue round py6 px12 txt-s"
-      disabled={false}
-      id="feedback-button-yes"
-      onClick={[Function]}
-      type="button"
+    Was this 
+    section on AccessToken
+     helpful?
+    <span
+      class="ml18"
+      style="line-height: 0;"
     >
-      <span
-        className="flex flex--center-cross"
+      <button
+        class="btn btn--blue round py6 px12 txt-s"
+        id="feedback-button-yes"
+        type="button"
       >
         <span
-          className="mr6"
+          class="flex flex--center-cross gap6"
         >
           <svg
-            className="icon"
+            class="icon"
             fill="none"
-            style={
-              Object {
-                "height": 16,
-                "width": 16,
-              }
-            }
+            style="height: 16px; width: 16px;"
             viewBox="0 0 16 16"
             xmlns="http://www.w3.org/2000/svg"
           >
@@ -144,42 +100,26 @@ exports[`feedback Change type renders as expected 1`] = `
               fill="white"
             />
           </svg>
+          Yes
         </span>
-        Yes
-      </span>
-    </button>
-  </span>
-  <span
-    className="ml12"
-    style={
-      Object {
-        "lineHeight": 0,
-      }
-    }
-  >
-    <button
-      aria-label="primary"
-      className="btn btn--blue round py6 px12 txt-s"
-      disabled={false}
-      id="feedback-button-no"
-      onClick={[Function]}
-      type="button"
+      </button>
+    </span>
+    <span
+      class="ml12"
+      style="line-height: 0;"
     >
-      <span
-        className="flex flex--center-cross"
+      <button
+        class="btn btn--blue round py6 px12 txt-s"
+        id="feedback-button-no"
+        type="button"
       >
         <span
-          className="mr6"
+          class="flex flex--center-cross gap6"
         >
           <svg
-            className="icon"
+            class="icon"
             fill="none"
-            style={
-              Object {
-                "height": 16,
-                "width": 16,
-              }
-            }
+            style="height: 16px; width: 16px;"
             viewBox="0 0 16 16"
             xmlns="http://www.w3.org/2000/svg"
           >
@@ -188,10 +128,10 @@ exports[`feedback Change type renders as expected 1`] = `
               fill="white"
             />
           </svg>
+          No
         </span>
-        No
-      </span>
-    </button>
-  </span>
+      </button>
+    </span>
+  </div>
 </div>
 `;

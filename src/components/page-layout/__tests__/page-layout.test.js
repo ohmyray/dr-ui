@@ -1,4 +1,4 @@
-import renderer from 'react-test-renderer';
+import { render } from '@testing-library/react';
 import { testCases } from './page-layout-test-cases.js';
 
 describe('page-layout', () => {
@@ -9,8 +9,8 @@ describe('page-layout', () => {
 
     beforeEach(() => {
       testCase = testCases.page;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -25,8 +25,8 @@ describe('page-layout', () => {
 
     beforeEach(() => {
       testCase = testCases.example;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -41,8 +41,8 @@ describe('page-layout', () => {
 
     beforeEach(() => {
       testCase = testCases.full;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -57,8 +57,8 @@ describe('page-layout', () => {
 
     beforeEach(() => {
       testCase = testCases.examplePage;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -73,8 +73,8 @@ describe('page-layout', () => {
 
     beforeEach(() => {
       testCase = testCases.noSidebar;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -89,15 +89,14 @@ describe('page-layout', () => {
 
     beforeEach(() => {
       /* Force snapshot at desktop view, so we can capture the NavigationAccordion for grouped guides */
-      Object.defineProperty(document, 'body', {
-        value: {
-          clientWidth: 1000
-        }
+      Object.defineProperty(document.body, 'clientWidth', {
+        configurable: true,
+        value: 1000
       });
 
       testCase = testCases.groupIndexPage;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {

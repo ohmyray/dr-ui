@@ -1,8 +1,8 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 import PageLayout from '../../../src/components/page-layout';
-import navigation from '@mapbox/batfish/data/navigation';
-import filters from '@mapbox/batfish/data/filters';
+import navigation from '@israyyo/batfish/data/navigation'; // eslint-disable-line import/no-unresolved
+import filters from '@israyyo/batfish/data/filters'; // eslint-disable-line import/no-unresolved
 import constants from '../constants';
 import AppropriateImage from './appropriate-image';
 import categories from '../categories.json';

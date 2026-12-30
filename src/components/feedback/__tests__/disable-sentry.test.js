@@ -1,6 +1,6 @@
 import React from 'react';
+import { fireEvent, render } from '@testing-library/react/pure';
 import Feedback from '../feedback';
-import { mount } from 'enzyme';
 import { expectThankYou, textJustRight } from './shared';
 
 import * as Sentry from '@sentry/browser';
@@ -17,7 +17,7 @@ Sentry.withScope.mockImplementation((callback) => {
 });
 
 describe('Does not send event to Sentry', () => {
-  const feedback = mount(
+  const feedback = render(
     <Feedback
       site="dr-ui"
       location={{
@@ -32,20 +32,24 @@ describe('Does not send event to Sentry', () => {
     />
   );
   // Click the Yes button
-  const btn = feedback.find('button#feedback-button-yes');
-  btn.simulate('click');
+  const btn = feedback.container.querySelector('button#feedback-button-yes');
+  fireEvent.click(btn);
 
   describe('Choose an option and submit feedback', () => {
     test('Check that submit button is enabled after an option is selected', () => {
-      const radioInput = feedback.find('input').first();
-      radioInput.simulate('change', { target: { value: 'solved-my-problem' } });
+      const radioInput = feedback.container.querySelector(
+        'input[value="solved-my-problem"]'
+      );
+      fireEvent.click(radioInput);
     });
 
     test('Enter text feedback', () => textJustRight(feedback));
 
     test('After submit, expect to see the thank you message', () => {
-      const submitButton = feedback.find('#feedback-submit-button');
-      submitButton.simulate('click');
+      const submitButton = feedback.container.querySelector(
+        '#feedback-submit-button'
+      );
+      fireEvent.click(submitButton);
       expectThankYou(feedback);
     });
     test('Sentry is not called', () => {

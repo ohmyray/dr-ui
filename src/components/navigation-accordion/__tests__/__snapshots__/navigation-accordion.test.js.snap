@@ -1,280 +1,197 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`navigation-accordion An active (hidden) page without a parent renders as expected 1`] = `
-<nav
-  className="mx-neg12"
->
-  <ul>
-    <li>
-      <div
-        className="px12 flex txt-uppercase txt-fancy round-full w-full"
-      >
-        <a
-          className="flex-child-grow color-blue-on-hover py6 py3-mm txt-spacing05"
-          href="page-one"
+<div>
+  <nav
+    class="mx-neg12"
+  >
+    <ul>
+      <li>
+        <div
+          class="px12 flex txt-uppercase txt-fancy round-full w-full"
         >
-          Title one
-        </a>
-      </div>
-    </li>
-  </ul>
-</nav>
+          <a
+            class="flex-child-grow color-blue-on-hover py6 py3-mm txt-spacing05"
+            href="page-one"
+          >
+            Title one
+          </a>
+        </div>
+      </li>
+    </ul>
+  </nav>
+</div>
 `;
 
 exports[`navigation-accordion Basic NavigationAccordion renders as expected 1`] = `
-<nav
-  className="mx-neg12"
->
-  <ul>
-    <li>
-      <div
-        className="px12 flex txt-uppercase txt-fancy round-full w-full flex flex--space-between-main"
-      >
-        <a
-          className="flex-child-grow color-blue-on-hover py6 py3-mm txt-spacing05"
-          href="/dr-ui/guides/"
+<div>
+  <nav
+    class="mx-neg12"
+  >
+    <ul>
+      <li>
+        <div
+          class="px12 flex txt-uppercase txt-fancy round-full w-full flex flex--space-between-main"
         >
-          Guides
-        </a>
-        <button
-          aria-controls="menu-guides"
-          aria-expanded={false}
-          aria-label="Toggle Guides menu"
-          className="flex-child-no-shrink color-blue-on-hover px12 px0-mm"
-          onClick={[Function]}
-          value="Guides"
+          <a
+            class="flex-child-grow color-blue-on-hover py6 py3-mm txt-spacing05"
+            href="/dr-ui/guides/"
+          >
+            Guides
+          </a>
+          <button
+            aria-controls="menu-guides"
+            aria-expanded="false"
+            aria-label="Toggle Guides menu"
+            class="flex-child-no-shrink color-blue-on-hover px12 px0-mm"
+            value="Guides"
+          >
+            <svg
+              aria-hidden="true"
+              class="events-none icon inline-block align-t"
+              data-testid="icon-chevron-down"
+              focusable="false"
+              style="width: 18px;"
+            >
+              <use
+                xlink:href="#icon-chevron-down"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              />
+            </svg>
+            <span
+              style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+            >
+              chevron-down
+            </span>
+          </button>
+        </div>
+      </li>
+      <li>
+        <div
+          class="px12 flex txt-uppercase txt-fancy round-full w-full flex flex--space-between-main"
         >
-          <svg
-            aria-hidden="true"
-            className="events-none icon inline-block align-t"
-            data-testid="icon-chevron-down"
-            focusable="false"
-            style={
-              Object {
-                "height": 18,
-                "width": 18,
-              }
-            }
+          <a
+            class="flex-child-grow color-blue-on-hover py6 py3-mm txt-spacing05"
+            href="/dr-ui/examples/"
           >
-            <use
-              xlinkHref="#icon-chevron-down"
-              xmlnsXlink="http://www.w3.org/1999/xlink"
-            />
-          </svg>
-          <span
-            style={
-              Object {
-                "border": 0,
-                "clip": "rect(0, 0, 0, 0)",
-                "height": 1,
-                "margin": -1,
-                "overflow": "hidden",
-                "padding": 0,
-                "position": "absolute",
-                "whiteSpace": "nowrap",
-                "width": 1,
-                "wordWrap": "normal",
-              }
-            }
+            Examples
+          </a>
+          <button
+            aria-controls="menu-examples"
+            aria-expanded="false"
+            aria-label="Toggle Examples menu"
+            class="flex-child-no-shrink color-blue-on-hover px12 px0-mm"
+            value="Examples"
           >
-            chevron-down
-          </span>
-        </button>
-      </div>
-    </li>
-    <li>
-      <div
-        className="px12 flex txt-uppercase txt-fancy round-full w-full flex flex--space-between-main"
-      >
-        <a
-          className="flex-child-grow color-blue-on-hover py6 py3-mm txt-spacing05"
-          href="/dr-ui/examples/"
-        >
-          Examples
-        </a>
-        <button
-          aria-controls="menu-examples"
-          aria-expanded={false}
-          aria-label="Toggle Examples menu"
-          className="flex-child-no-shrink color-blue-on-hover px12 px0-mm"
-          onClick={[Function]}
-          value="Examples"
-        >
-          <svg
-            aria-hidden="true"
-            className="events-none icon inline-block align-t"
-            data-testid="icon-chevron-down"
-            focusable="false"
-            style={
-              Object {
-                "height": 18,
-                "width": 18,
-              }
-            }
-          >
-            <use
-              xlinkHref="#icon-chevron-down"
-              xmlnsXlink="http://www.w3.org/1999/xlink"
-            />
-          </svg>
-          <span
-            style={
-              Object {
-                "border": 0,
-                "clip": "rect(0, 0, 0, 0)",
-                "height": 1,
-                "margin": -1,
-                "overflow": "hidden",
-                "padding": 0,
-                "position": "absolute",
-                "whiteSpace": "nowrap",
-                "width": 1,
-                "wordWrap": "normal",
-              }
-            }
-          >
-            chevron-down
-          </span>
-        </button>
-      </div>
-    </li>
-  </ul>
-</nav>
+            <svg
+              aria-hidden="true"
+              class="events-none icon inline-block align-t"
+              data-testid="icon-chevron-down"
+              focusable="false"
+              style="width: 18px;"
+            >
+              <use
+                xlink:href="#icon-chevron-down"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              />
+            </svg>
+            <span
+              style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+            >
+              chevron-down
+            </span>
+          </button>
+        </div>
+      </li>
+    </ul>
+  </nav>
+</div>
 `;
 
 exports[`navigation-accordion Titles with tags renders as expected 1`] = `
-<nav
-  className="mx-neg12"
->
-  <ul>
-    <li>
-      <div
-        className="px12 flex txt-uppercase txt-fancy round-full w-full bg-blue-faint color-blue-deep flex flex--space-between-main"
-      >
-        <a
-          className="flex-child-grow color-blue-on-hover py6 py3-mm txt-spacing05"
-          href="page-one"
+<div>
+  <nav
+    class="mx-neg12"
+  >
+    <ul>
+      <li>
+        <div
+          class="px12 flex txt-uppercase txt-fancy round-full w-full bg-blue-faint color-blue-deep flex flex--space-between-main"
         >
-          Title one
-        </a>
-        <button
-          aria-controls="menu-title-one"
-          aria-expanded={false}
-          aria-label="Toggle Title one menu"
-          className="flex-child-no-shrink color-blue-on-hover px12 px0-mm"
-          onClick={[Function]}
-          value="Title one"
-        >
-          <svg
-            aria-hidden="true"
-            className="events-none icon inline-block align-t"
-            data-testid="icon-chevron-down"
-            focusable="false"
-            style={
-              Object {
-                "height": 18,
-                "width": 18,
-              }
-            }
+          <a
+            class="flex-child-grow color-blue-on-hover py6 py3-mm txt-spacing05"
+            href="page-one"
           >
-            <use
-              xlinkHref="#icon-chevron-down"
-              xmlnsXlink="http://www.w3.org/1999/xlink"
-            />
-          </svg>
-          <span
-            style={
-              Object {
-                "border": 0,
-                "clip": "rect(0, 0, 0, 0)",
-                "height": 1,
-                "margin": -1,
-                "overflow": "hidden",
-                "padding": 0,
-                "position": "absolute",
-                "whiteSpace": "nowrap",
-                "width": 1,
-                "wordWrap": "normal",
-              }
-            }
+            Title one
+          </a>
+          <button
+            aria-controls="menu-title-one"
+            aria-expanded="false"
+            aria-label="Toggle Title one menu"
+            class="flex-child-no-shrink color-blue-on-hover px12 px0-mm"
+            value="Title one"
           >
-            chevron-down
-          </span>
-        </button>
-      </div>
-    </li>
-    <li>
-      <div
-        className="px12 flex txt-uppercase txt-fancy round-full w-full"
-      >
-        <a
-          className="flex-child-grow color-blue-on-hover py6 py3-mm txt-spacing05"
-          href="page-two"
-        >
-          Title two
-          <span
-            className="ml6 relative"
-            style={
-              Object {
-                "top": -1,
-              }
-            }
-          >
-            <div
-              className="txt-fancy-medium round inline-block cursor-default color-gray-dark bg-blue-lighter color-gray-dark txt-xs"
-              data-state="closed"
-              onBlur={[Function]}
-              onClick={[Function]}
-              onFocus={[Function]}
-              onPointerDown={[Function]}
-              onPointerLeave={[Function]}
-              onPointerMove={[Function]}
-              style={
-                Object {
-                  "paddingTop": 1,
-                }
-              }
+            <svg
+              aria-hidden="true"
+              class="events-none icon inline-block align-t"
+              data-testid="icon-chevron-down"
+              focusable="false"
+              style="width: 18px;"
             >
-              <svg
-                aria-hidden="true"
-                className="events-none icon inline-block align-t"
-                data-testid="icon-lightning"
-                focusable="false"
-                style={
-                  Object {
-                    "height": 18,
-                    "width": 18,
-                  }
-                }
+              <use
+                xlink:href="#icon-chevron-down"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              />
+            </svg>
+            <span
+              style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+            >
+              chevron-down
+            </span>
+          </button>
+        </div>
+      </li>
+      <li>
+        <div
+          class="px12 flex txt-uppercase txt-fancy round-full w-full"
+        >
+          <a
+            class="flex-child-grow color-blue-on-hover py6 py3-mm txt-spacing05"
+            href="page-two"
+          >
+            Title two
+            <span
+              class="ml6 relative"
+              style="top: -1px;"
+            >
+              <div
+                class="txt-fancy-medium round inline-block cursor-default color-gray-dark bg-blue-lighter color-gray-dark txt-xs"
+                data-state="closed"
+                style="padding-top: 1px;"
               >
-                <use
-                  xlinkHref="#icon-lightning"
-                  xmlnsXlink="http://www.w3.org/1999/xlink"
-                />
-              </svg>
-              <span
-                style={
-                  Object {
-                    "border": 0,
-                    "clip": "rect(0, 0, 0, 0)",
-                    "height": 1,
-                    "margin": -1,
-                    "overflow": "hidden",
-                    "padding": 0,
-                    "position": "absolute",
-                    "whiteSpace": "nowrap",
-                    "width": 1,
-                    "wordWrap": "normal",
-                  }
-                }
-              >
-                lightning
-              </span>
-            </div>
-          </span>
-        </a>
-      </div>
-    </li>
-  </ul>
-</nav>
+                <svg
+                  aria-hidden="true"
+                  class="events-none icon inline-block align-t"
+                  data-testid="icon-lightning"
+                  focusable="false"
+                  style="width: 18px;"
+                >
+                  <use
+                    xlink:href="#icon-lightning"
+                    xmlns:xlink="http://www.w3.org/1999/xlink"
+                  />
+                </svg>
+                <span
+                  style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+                >
+                  lightning
+                </span>
+              </div>
+            </span>
+          </a>
+        </div>
+      </li>
+    </ul>
+  </nav>
+</div>
 `;

@@ -1,5 +1,8 @@
-import renderer from 'react-test-renderer';
+import { render } from '@testing-library/react';
 import { testCases } from './plugins-test-cases.js';
+
+// jsdom does not implement canvas.toDataURL, which AppropriateImage calls.
+HTMLCanvasElement.prototype.toDataURL = () => 'data:image/png;base64,';
 
 describe('Plugins', () => {
 describe(testCases.basic.description, () => {
@@ -9,8 +12,8 @@ describe(testCases.basic.description, () => {
 
   beforeEach(() => {
     testCase = testCases.basic;
-    wrapper = renderer.create(testCase.element);
-    tree = wrapper.toJSON();
+    wrapper = render(testCase.element);
+    tree = wrapper.container;
   });
 
   test('renders as expected', () => {

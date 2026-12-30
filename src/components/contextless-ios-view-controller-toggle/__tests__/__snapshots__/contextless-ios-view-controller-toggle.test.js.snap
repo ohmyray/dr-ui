@@ -1,303 +1,507 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`contextless-ios-view-controller-toggle Basic renders as expected 1`] = `
-<div
-  className="my24 prose"
->
+<div>
   <div
-    className="my24"
+    class="my24 prose"
   >
-    
     <div
-      className="relative round z0 scroll-styled overflow-auto"
-      style={
-        Object {
-          "maxHeight": 480,
-        }
-      }
+      class="my24"
     >
-      <pre>
-        <code
-          className="px0 hljs"
-        >
-          <div
-            className="relative z2"
-            data-chunk-code="chunk-0"
+      <div
+        class="relative round z0 scroll-styled overflow-auto"
+        style="max-height: 480px;"
+      >
+        <pre>
+          <code
+            class="px0 hljs"
           >
             <div
-              className="pr12"
-              style={
-                Object {
-                  "paddingLeft": 12,
-                }
-              }
+              class="relative z2"
+              data-chunk-code="chunk-0"
             >
               <div
-                dangerouslySetInnerHTML={
-                  Object {
-                    "__html": "<span class=\\"token comment\\">// 'style' in this case refers to an MGLStyle object.</span>",
-                  }
-                }
-                style={
-                  Object {
-                    "marginLeft": 14.45,
-                    "textIndent": -14.45,
-                  }
-                }
-              />
-            </div>
-            <div
-              className="pr12"
-              style={
-                Object {
-                  "paddingLeft": 12,
-                }
-              }
-            >
+                class="pr12"
+                style="padding-left: 12px;"
+              >
+                <div
+                  style="text-indent: -14.45px; margin-left: 14.45px;"
+                >
+                  <span
+                    class="token comment"
+                  >
+                    // 'style' in this case refers to an MGLStyle object.
+                  </span>
+                </div>
+              </div>
               <div
-                dangerouslySetInnerHTML={
-                  Object {
-                    "__html": "<span class=\\"token keyword\\">let</span> layer <span class=\\"token operator\\">=</span> style<span class=\\"token punctuation\\">.</span><span class=\\"token function\\">layer</span><span class=\\"token punctuation\\">(</span>withIdentifier<span class=\\"token punctuation\\">:</span> <span class=\\"token string-literal\\"><span class=\\"token string\\">\\"place-city-sm\\"</span></span><span class=\\"token punctuation\\">)</span> <span class=\\"token keyword\\">as</span><span class=\\"token operator\\">!</span> <span class=\\"token class-name\\">MGLSymbolStyleLayer</span>",
-                  }
-                }
-                style={
-                  Object {
-                    "marginLeft": 14.45,
-                    "textIndent": -14.45,
-                  }
-                }
-              />
-            </div>
-            <div
-              className="pr12"
-              style={
-                Object {
-                  "paddingLeft": 12,
-                }
-              }
-            >
+                class="pr12"
+                style="padding-left: 12px;"
+              >
+                <div
+                  style="text-indent: -14.45px; margin-left: 14.45px;"
+                >
+                  <span
+                    class="token keyword"
+                  >
+                    let
+                  </span>
+                   layer 
+                  <span
+                    class="token operator"
+                  >
+                    =
+                  </span>
+                   style
+                  <span
+                    class="token punctuation"
+                  >
+                    .
+                  </span>
+                  <span
+                    class="token function"
+                  >
+                    layer
+                  </span>
+                  <span
+                    class="token punctuation"
+                  >
+                    (
+                  </span>
+                  withIdentifier
+                  <span
+                    class="token punctuation"
+                  >
+                    :
+                  </span>
+                   
+                  <span
+                    class="token string-literal"
+                  >
+                    <span
+                      class="token string"
+                    >
+                      "place-city-sm"
+                    </span>
+                  </span>
+                  <span
+                    class="token punctuation"
+                  >
+                    )
+                  </span>
+                   
+                  <span
+                    class="token keyword"
+                  >
+                    as
+                  </span>
+                  <span
+                    class="token operator"
+                  >
+                    !
+                  </span>
+                   
+                  <span
+                    class="token class-name"
+                  >
+                    MGLSymbolStyleLayer
+                  </span>
+                </div>
+              </div>
               <div
-                dangerouslySetInnerHTML={
-                  Object {
-                    "__html": "<span class=\\"token keyword\\">let</span> spanish <span class=\\"token operator\\">=</span> <span class=\\"token class-name\\">Locale</span><span class=\\"token punctuation\\">(</span>identifier<span class=\\"token punctuation\\">:</span> <span class=\\"token string-literal\\"><span class=\\"token string\\">\\"es\\"</span></span><span class=\\"token punctuation\\">)</span>",
-                  }
-                }
-                style={
-                  Object {
-                    "marginLeft": 14.45,
-                    "textIndent": -14.45,
-                  }
-                }
-              />
-            </div>
-            <div
-              className="pr12"
-              style={
-                Object {
-                  "paddingLeft": 12,
-                }
-              }
-            >
+                class="pr12"
+                style="padding-left: 12px;"
+              >
+                <div
+                  style="text-indent: -14.45px; margin-left: 14.45px;"
+                >
+                  <span
+                    class="token keyword"
+                  >
+                    let
+                  </span>
+                   spanish 
+                  <span
+                    class="token operator"
+                  >
+                    =
+                  </span>
+                   
+                  <span
+                    class="token class-name"
+                  >
+                    Locale
+                  </span>
+                  <span
+                    class="token punctuation"
+                  >
+                    (
+                  </span>
+                  identifier
+                  <span
+                    class="token punctuation"
+                  >
+                    :
+                  </span>
+                   
+                  <span
+                    class="token string-literal"
+                  >
+                    <span
+                      class="token string"
+                    >
+                      "es"
+                    </span>
+                  </span>
+                  <span
+                    class="token punctuation"
+                  >
+                    )
+                  </span>
+                </div>
+              </div>
               <div
-                dangerouslySetInnerHTML={
-                  Object {
-                    "__html": "layer<span class=\\"token punctuation\\">.</span>text <span class=\\"token operator\\">=</span> layer<span class=\\"token punctuation\\">.</span>text<span class=\\"token punctuation\\">.</span><span class=\\"token function\\">mgl_expressionLocalized</span><span class=\\"token punctuation\\">(</span>into<span class=\\"token punctuation\\">:</span> spanish<span class=\\"token punctuation\\">)</span>",
-                  }
-                }
-                style={
-                  Object {
-                    "marginLeft": 14.45,
-                    "textIndent": -14.45,
-                  }
-                }
-              />
+                class="pr12"
+                style="padding-left: 12px;"
+              >
+                <div
+                  style="text-indent: -14.45px; margin-left: 14.45px;"
+                >
+                  layer
+                  <span
+                    class="token punctuation"
+                  >
+                    .
+                  </span>
+                  text 
+                  <span
+                    class="token operator"
+                  >
+                    =
+                  </span>
+                   layer
+                  <span
+                    class="token punctuation"
+                  >
+                    .
+                  </span>
+                  text
+                  <span
+                    class="token punctuation"
+                  >
+                    .
+                  </span>
+                  <span
+                    class="token function"
+                  >
+                    mgl_expressionLocalized
+                  </span>
+                  <span
+                    class="token punctuation"
+                  >
+                    (
+                  </span>
+                  into
+                  <span
+                    class="token punctuation"
+                  >
+                    :
+                  </span>
+                   spanish
+                  <span
+                    class="token punctuation"
+                  >
+                    )
+                  </span>
+                </div>
+              </div>
             </div>
-          </div>
-        </code>
-      </pre>
+          </code>
+        </pre>
+      </div>
     </div>
   </div>
 </div>
 `;
 
 exports[`contextless-ios-view-controller-toggle Two languages (code toggle is not interactive) renders as expected 1`] = `
-<div
-  className="my24 prose"
->
+<div>
   <div
-    className="my24"
+    class="my24 prose"
   >
     <div
-      className="flex-mm flex--space-between-main-mm mb6"
+      class="my24"
     >
       <div
-        className="flex-mm"
+        class="flex-mm flex--space-between-main-mm mb6"
       >
         <div
-          className="txt-bold color-gray-dar mb6"
-        />
-      </div>
-      <div>
-        <div
-          className="relative "
+          class="flex-mm"
         >
           <div
-            aria-required={true}
-            className="toggle-group round-full bg-blue py3 px3"
-            data-testid="test-java-kotlin-input"
-            id="test-java-kotlin"
-            role="radiogroup"
-          >
-            <label
-              className="toggle-container "
-            >
-              <input
-                autoFocus={false}
-                checked={true}
-                data-testid="test-java-kotlin-0-input"
-                name="test-java-kotlin"
-                onChange={[Function]}
-                type="radio"
-                value="swift"
-              />
-              <div
-                className="txt-s py3 toggle--white toggle--active-blue toggle"
-              >
-                Swift
-              </div>
-            </label>
-            <label
-              className="toggle-container "
-            >
-              <input
-                autoFocus={false}
-                checked={false}
-                data-testid="test-java-kotlin-1-input"
-                name="test-java-kotlin"
-                onChange={[Function]}
-                type="radio"
-                value="objectiveC"
-              />
-              <div
-                className="txt-s py3 toggle--white toggle--active-blue toggle"
-              >
-                Objective-C
-              </div>
-            </label>
-          </div>
-          <div
-            role="alert"
+            class="txt-bold color-gray-dar mb6"
           />
         </div>
-      </div>
-    </div>
-    <div
-      className="relative round z0 scroll-styled overflow-auto"
-      style={
-        Object {
-          "maxHeight": 480,
-        }
-      }
-    >
-      <pre>
-        <code
-          className="px0 hljs"
-        >
+        <div>
           <div
-            className="relative z2"
-            data-chunk-code="chunk-0"
+            class="relative "
           >
             <div
-              className="pr12"
-              style={
-                Object {
-                  "paddingLeft": 12,
-                }
-              }
+              aria-required="true"
+              class="toggle-group bg-blue py3 px3"
+              data-testid="test-java-kotlin-input"
+              id="test-java-kotlin"
+              role="radiogroup"
             >
-              <div
-                dangerouslySetInnerHTML={
-                  Object {
-                    "__html": "<span class=\\"token comment\\">// 'style' in this case refers to an MGLStyle object.</span>",
-                  }
-                }
-                style={
-                  Object {
-                    "marginLeft": 14.45,
-                    "textIndent": -14.45,
-                  }
-                }
-              />
+              <label
+                class="toggle-container "
+              >
+                <input
+                  checked=""
+                  data-testid="test-java-kotlin-0-input"
+                  name="test-java-kotlin"
+                  type="radio"
+                  value="swift"
+                />
+                <div
+                  class="toggle txt-s py3 toggle--white toggle--active-blue"
+                >
+                  Swift
+                </div>
+              </label>
+              <label
+                class="toggle-container "
+              >
+                <input
+                  data-testid="test-java-kotlin-1-input"
+                  name="test-java-kotlin"
+                  type="radio"
+                  value="objectiveC"
+                />
+                <div
+                  class="toggle txt-s py3 toggle--white toggle--active-blue"
+                >
+                  Objective-C
+                </div>
+              </label>
             </div>
             <div
-              className="pr12"
-              style={
-                Object {
-                  "paddingLeft": 12,
-                }
-              }
-            >
-              <div
-                dangerouslySetInnerHTML={
-                  Object {
-                    "__html": "<span class=\\"token keyword\\">let</span> layer <span class=\\"token operator\\">=</span> style<span class=\\"token punctuation\\">.</span><span class=\\"token function\\">layer</span><span class=\\"token punctuation\\">(</span>withIdentifier<span class=\\"token punctuation\\">:</span> <span class=\\"token string-literal\\"><span class=\\"token string\\">\\"place-city-sm\\"</span></span><span class=\\"token punctuation\\">)</span> <span class=\\"token keyword\\">as</span><span class=\\"token operator\\">!</span> <span class=\\"token class-name\\">MGLSymbolStyleLayer</span>",
-                  }
-                }
-                style={
-                  Object {
-                    "marginLeft": 14.45,
-                    "textIndent": -14.45,
-                  }
-                }
-              />
-            </div>
-            <div
-              className="pr12"
-              style={
-                Object {
-                  "paddingLeft": 12,
-                }
-              }
-            >
-              <div
-                dangerouslySetInnerHTML={
-                  Object {
-                    "__html": "<span class=\\"token keyword\\">let</span> spanish <span class=\\"token operator\\">=</span> <span class=\\"token class-name\\">Locale</span><span class=\\"token punctuation\\">(</span>identifier<span class=\\"token punctuation\\">:</span> <span class=\\"token string-literal\\"><span class=\\"token string\\">\\"es\\"</span></span><span class=\\"token punctuation\\">)</span>",
-                  }
-                }
-                style={
-                  Object {
-                    "marginLeft": 14.45,
-                    "textIndent": -14.45,
-                  }
-                }
-              />
-            </div>
-            <div
-              className="pr12"
-              style={
-                Object {
-                  "paddingLeft": 12,
-                }
-              }
-            >
-              <div
-                dangerouslySetInnerHTML={
-                  Object {
-                    "__html": "layer<span class=\\"token punctuation\\">.</span>text <span class=\\"token operator\\">=</span> layer<span class=\\"token punctuation\\">.</span>text<span class=\\"token punctuation\\">.</span><span class=\\"token function\\">mgl_expressionLocalized</span><span class=\\"token punctuation\\">(</span>into<span class=\\"token punctuation\\">:</span> spanish<span class=\\"token punctuation\\">)</span>",
-                  }
-                }
-                style={
-                  Object {
-                    "marginLeft": 14.45,
-                    "textIndent": -14.45,
-                  }
-                }
-              />
-            </div>
+              role="alert"
+            />
           </div>
-        </code>
-      </pre>
+        </div>
+      </div>
+      <div
+        class="relative round z0 scroll-styled overflow-auto"
+        style="max-height: 480px;"
+      >
+        <pre>
+          <code
+            class="px0 hljs"
+          >
+            <div
+              class="relative z2"
+              data-chunk-code="chunk-0"
+            >
+              <div
+                class="pr12"
+                style="padding-left: 12px;"
+              >
+                <div
+                  style="text-indent: -14.45px; margin-left: 14.45px;"
+                >
+                  <span
+                    class="token comment"
+                  >
+                    // 'style' in this case refers to an MGLStyle object.
+                  </span>
+                </div>
+              </div>
+              <div
+                class="pr12"
+                style="padding-left: 12px;"
+              >
+                <div
+                  style="text-indent: -14.45px; margin-left: 14.45px;"
+                >
+                  <span
+                    class="token keyword"
+                  >
+                    let
+                  </span>
+                   layer 
+                  <span
+                    class="token operator"
+                  >
+                    =
+                  </span>
+                   style
+                  <span
+                    class="token punctuation"
+                  >
+                    .
+                  </span>
+                  <span
+                    class="token function"
+                  >
+                    layer
+                  </span>
+                  <span
+                    class="token punctuation"
+                  >
+                    (
+                  </span>
+                  withIdentifier
+                  <span
+                    class="token punctuation"
+                  >
+                    :
+                  </span>
+                   
+                  <span
+                    class="token string-literal"
+                  >
+                    <span
+                      class="token string"
+                    >
+                      "place-city-sm"
+                    </span>
+                  </span>
+                  <span
+                    class="token punctuation"
+                  >
+                    )
+                  </span>
+                   
+                  <span
+                    class="token keyword"
+                  >
+                    as
+                  </span>
+                  <span
+                    class="token operator"
+                  >
+                    !
+                  </span>
+                   
+                  <span
+                    class="token class-name"
+                  >
+                    MGLSymbolStyleLayer
+                  </span>
+                </div>
+              </div>
+              <div
+                class="pr12"
+                style="padding-left: 12px;"
+              >
+                <div
+                  style="text-indent: -14.45px; margin-left: 14.45px;"
+                >
+                  <span
+                    class="token keyword"
+                  >
+                    let
+                  </span>
+                   spanish 
+                  <span
+                    class="token operator"
+                  >
+                    =
+                  </span>
+                   
+                  <span
+                    class="token class-name"
+                  >
+                    Locale
+                  </span>
+                  <span
+                    class="token punctuation"
+                  >
+                    (
+                  </span>
+                  identifier
+                  <span
+                    class="token punctuation"
+                  >
+                    :
+                  </span>
+                   
+                  <span
+                    class="token string-literal"
+                  >
+                    <span
+                      class="token string"
+                    >
+                      "es"
+                    </span>
+                  </span>
+                  <span
+                    class="token punctuation"
+                  >
+                    )
+                  </span>
+                </div>
+              </div>
+              <div
+                class="pr12"
+                style="padding-left: 12px;"
+              >
+                <div
+                  style="text-indent: -14.45px; margin-left: 14.45px;"
+                >
+                  layer
+                  <span
+                    class="token punctuation"
+                  >
+                    .
+                  </span>
+                  text 
+                  <span
+                    class="token operator"
+                  >
+                    =
+                  </span>
+                   layer
+                  <span
+                    class="token punctuation"
+                  >
+                    .
+                  </span>
+                  text
+                  <span
+                    class="token punctuation"
+                  >
+                    .
+                  </span>
+                  <span
+                    class="token function"
+                  >
+                    mgl_expressionLocalized
+                  </span>
+                  <span
+                    class="token punctuation"
+                  >
+                    (
+                  </span>
+                  into
+                  <span
+                    class="token punctuation"
+                  >
+                    :
+                  </span>
+                   spanish
+                  <span
+                    class="token punctuation"
+                  >
+                    )
+                  </span>
+                </div>
+              </div>
+            </div>
+          </code>
+        </pre>
+      </div>
     </div>
   </div>
 </div>

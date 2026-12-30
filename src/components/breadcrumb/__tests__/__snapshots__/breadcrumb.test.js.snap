@@ -1,551 +1,359 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`Breadcrumb Basic renders as expected 1`] = `
-<div
-  className="dr-ui--breadcrumb "
-  data-swiftype-index="false"
->
-  <span
-    className="none inline-block-mm"
-  >
-    <a
-      className="link"
-      href="/mapbox-gl-js/"
-    >
-      Mapbox GL JS
-    </a>
-    <span
-      className="color-gray-light inline-block-mm none px6"
-    >
-      <svg
-        aria-hidden="true"
-        className="events-none icon inline-block align-t"
-        data-testid="icon-chevron-right"
-        focusable="false"
-        style={
-          Object {
-            "height": 18,
-            "width": 18,
-          }
-        }
-      >
-        <use
-          xlinkHref="#icon-chevron-right"
-          xmlnsXlink="http://www.w3.org/1999/xlink"
-        />
-      </svg>
-      <span
-        style={
-          Object {
-            "border": 0,
-            "clip": "rect(0, 0, 0, 0)",
-            "height": 1,
-            "margin": -1,
-            "overflow": "hidden",
-            "padding": 0,
-            "position": "absolute",
-            "whiteSpace": "nowrap",
-            "width": 1,
-            "wordWrap": "normal",
-          }
-        }
-      >
-        chevron-right
-      </span>
-    </span>
-  </span>
-  <span
-    className=""
+<div>
+  <div
+    class="dr-ui--breadcrumb "
+    data-swiftype-index="false"
   >
     <span
-      className="color-gray-light inline-block none-mm pr6"
+      class="none inline-block-mm"
     >
-      <svg
-        aria-hidden="true"
-        className="events-none icon inline-block align-t"
-        data-testid="icon-arrow-left"
-        focusable="false"
-        style={
-          Object {
-            "height": 18,
-            "width": 18,
-          }
-        }
+      <a
+        class="link"
+        href="/mapbox-gl-js/"
       >
-        <use
-          xlinkHref="#icon-arrow-left"
-          xmlnsXlink="http://www.w3.org/1999/xlink"
-        />
-      </svg>
+        Mapbox GL JS
+      </a>
       <span
-        style={
-          Object {
-            "border": 0,
-            "clip": "rect(0, 0, 0, 0)",
-            "height": 1,
-            "margin": -1,
-            "overflow": "hidden",
-            "padding": 0,
-            "position": "absolute",
-            "whiteSpace": "nowrap",
-            "width": 1,
-            "wordWrap": "normal",
-          }
-        }
+        class="color-gray-light inline-block-mm none px6"
       >
-        arrow-left
+        <svg
+          aria-hidden="true"
+          class="events-none icon inline-block align-t"
+          data-testid="icon-chevron-right"
+          focusable="false"
+          style="width: 18px;"
+        >
+          <use
+            xlink:href="#icon-chevron-right"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+          />
+        </svg>
+        <span
+          style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+        >
+          chevron-right
+        </span>
       </span>
     </span>
-    <a
-      className="link"
-      href="/mapbox-gl-js/examples/"
-    >
-      Examples
-    </a>
     <span
-      className="color-gray-light inline-block-mm none px6"
+      class=""
     >
-      <svg
-        aria-hidden="true"
-        className="events-none icon inline-block align-t"
-        data-testid="icon-chevron-right"
-        focusable="false"
-        style={
-          Object {
-            "height": 18,
-            "width": 18,
-          }
-        }
-      >
-        <use
-          xlinkHref="#icon-chevron-right"
-          xmlnsXlink="http://www.w3.org/1999/xlink"
-        />
-      </svg>
       <span
-        style={
-          Object {
-            "border": 0,
-            "clip": "rect(0, 0, 0, 0)",
-            "height": 1,
-            "margin": -1,
-            "overflow": "hidden",
-            "padding": 0,
-            "position": "absolute",
-            "whiteSpace": "nowrap",
-            "width": 1,
-            "wordWrap": "normal",
-          }
-        }
+        class="color-gray-light inline-block none-mm pr6"
       >
-        chevron-right
+        <svg
+          aria-hidden="true"
+          class="events-none icon inline-block align-t"
+          data-testid="icon-arrow-left"
+          focusable="false"
+          style="width: 18px;"
+        >
+          <use
+            xlink:href="#icon-arrow-left"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+          />
+        </svg>
+        <span
+          style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+        >
+          arrow-left
+        </span>
+      </span>
+      <a
+        class="link"
+        href="/mapbox-gl-js/examples/"
+      >
+        Examples
+      </a>
+      <span
+        class="color-gray-light inline-block-mm none px6"
+      >
+        <svg
+          aria-hidden="true"
+          class="events-none icon inline-block align-t"
+          data-testid="icon-chevron-right"
+          focusable="false"
+          style="width: 18px;"
+        >
+          <use
+            xlink:href="#icon-chevron-right"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+          />
+        </svg>
+        <span
+          style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+        >
+          chevron-right
+        </span>
       </span>
     </span>
-  </span>
-  <span
-    className="color-gray none inline-block-mm"
-  >
-    Display a map
-  </span>
+    <span
+      class="color-gray none inline-block-mm"
+    >
+      Display a map
+    </span>
+  </div>
 </div>
 `;
 
 exports[`Breadcrumb Example of Platform docs site renders as expected 1`] = `
-<div
-  className="dr-ui--breadcrumb "
-  data-swiftype-index="false"
->
-  <span
-    className="none inline-block-mm"
-  >
-    <a
-      className="link"
-      href="https://platform.mapbox.com"
-    >
-      Platform
-    </a>
-    <span
-      className="color-gray-light inline-block-mm none px6"
-    >
-      <svg
-        aria-hidden="true"
-        className="events-none icon inline-block align-t"
-        data-testid="icon-chevron-right"
-        focusable="false"
-        style={
-          Object {
-            "height": 18,
-            "width": 18,
-          }
-        }
-      >
-        <use
-          xlinkHref="#icon-chevron-right"
-          xmlnsXlink="http://www.w3.org/1999/xlink"
-        />
-      </svg>
-      <span
-        style={
-          Object {
-            "border": 0,
-            "clip": "rect(0, 0, 0, 0)",
-            "height": 1,
-            "margin": -1,
-            "overflow": "hidden",
-            "padding": 0,
-            "position": "absolute",
-            "whiteSpace": "nowrap",
-            "width": 1,
-            "wordWrap": "normal",
-          }
-        }
-      >
-        chevron-right
-      </span>
-    </span>
-  </span>
-  <span
-    className="none inline-block-mm"
-  >
-    <a
-      className="link"
-      href="/developer-experience/ci-systems/"
-    >
-      CI Systems
-    </a>
-    <span
-      className="color-gray-light inline-block-mm none px6"
-    >
-      <svg
-        aria-hidden="true"
-        className="events-none icon inline-block align-t"
-        data-testid="icon-chevron-right"
-        focusable="false"
-        style={
-          Object {
-            "height": 18,
-            "width": 18,
-          }
-        }
-      >
-        <use
-          xlinkHref="#icon-chevron-right"
-          xmlnsXlink="http://www.w3.org/1999/xlink"
-        />
-      </svg>
-      <span
-        style={
-          Object {
-            "border": 0,
-            "clip": "rect(0, 0, 0, 0)",
-            "height": 1,
-            "margin": -1,
-            "overflow": "hidden",
-            "padding": 0,
-            "position": "absolute",
-            "whiteSpace": "nowrap",
-            "width": 1,
-            "wordWrap": "normal",
-          }
-        }
-      >
-        chevron-right
-      </span>
-    </span>
-  </span>
-  <span
-    className=""
+<div>
+  <div
+    class="dr-ui--breadcrumb "
+    data-swiftype-index="false"
   >
     <span
-      className="color-gray-light inline-block none-mm pr6"
+      class="none inline-block-mm"
     >
-      <svg
-        aria-hidden="true"
-        className="events-none icon inline-block align-t"
-        data-testid="icon-arrow-left"
-        focusable="false"
-        style={
-          Object {
-            "height": 18,
-            "width": 18,
-          }
-        }
+      <a
+        class="link"
+        href="https://platform.mapbox.com"
       >
-        <use
-          xlinkHref="#icon-arrow-left"
-          xmlnsXlink="http://www.w3.org/1999/xlink"
-        />
-      </svg>
+        Platform
+      </a>
       <span
-        style={
-          Object {
-            "border": 0,
-            "clip": "rect(0, 0, 0, 0)",
-            "height": 1,
-            "margin": -1,
-            "overflow": "hidden",
-            "padding": 0,
-            "position": "absolute",
-            "whiteSpace": "nowrap",
-            "width": 1,
-            "wordWrap": "normal",
-          }
-        }
+        class="color-gray-light inline-block-mm none px6"
       >
-        arrow-left
+        <svg
+          aria-hidden="true"
+          class="events-none icon inline-block align-t"
+          data-testid="icon-chevron-right"
+          focusable="false"
+          style="width: 18px;"
+        >
+          <use
+            xlink:href="#icon-chevron-right"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+          />
+        </svg>
+        <span
+          style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+        >
+          chevron-right
+        </span>
       </span>
     </span>
-    <a
-      className="link"
-      href="/developer-experience/ci-systems/reference/"
-    >
-      Reference
-    </a>
     <span
-      className="color-gray-light inline-block-mm none px6"
+      class="none inline-block-mm"
     >
-      <svg
-        aria-hidden="true"
-        className="events-none icon inline-block align-t"
-        data-testid="icon-chevron-right"
-        focusable="false"
-        style={
-          Object {
-            "height": 18,
-            "width": 18,
-          }
-        }
+      <a
+        class="link"
+        href="/developer-experience/ci-systems/"
       >
-        <use
-          xlinkHref="#icon-chevron-right"
-          xmlnsXlink="http://www.w3.org/1999/xlink"
-        />
-      </svg>
+        CI Systems
+      </a>
       <span
-        style={
-          Object {
-            "border": 0,
-            "clip": "rect(0, 0, 0, 0)",
-            "height": 1,
-            "margin": -1,
-            "overflow": "hidden",
-            "padding": 0,
-            "position": "absolute",
-            "whiteSpace": "nowrap",
-            "width": 1,
-            "wordWrap": "normal",
-          }
-        }
+        class="color-gray-light inline-block-mm none px6"
       >
-        chevron-right
+        <svg
+          aria-hidden="true"
+          class="events-none icon inline-block align-t"
+          data-testid="icon-chevron-right"
+          focusable="false"
+          style="width: 18px;"
+        >
+          <use
+            xlink:href="#icon-chevron-right"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+          />
+        </svg>
+        <span
+          style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+        >
+          chevron-right
+        </span>
       </span>
     </span>
-  </span>
-  <span
-    className="color-gray none inline-block-mm"
-  >
-    Managing credentials
-  </span>
+    <span
+      class=""
+    >
+      <span
+        class="color-gray-light inline-block none-mm pr6"
+      >
+        <svg
+          aria-hidden="true"
+          class="events-none icon inline-block align-t"
+          data-testid="icon-arrow-left"
+          focusable="false"
+          style="width: 18px;"
+        >
+          <use
+            xlink:href="#icon-arrow-left"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+          />
+        </svg>
+        <span
+          style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+        >
+          arrow-left
+        </span>
+      </span>
+      <a
+        class="link"
+        href="/developer-experience/ci-systems/reference/"
+      >
+        Reference
+      </a>
+      <span
+        class="color-gray-light inline-block-mm none px6"
+      >
+        <svg
+          aria-hidden="true"
+          class="events-none icon inline-block align-t"
+          data-testid="icon-chevron-right"
+          focusable="false"
+          style="width: 18px;"
+        >
+          <use
+            xlink:href="#icon-chevron-right"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+          />
+        </svg>
+        <span
+          style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+        >
+          chevron-right
+        </span>
+      </span>
+    </span>
+    <span
+      class="color-gray none inline-block-mm"
+    >
+      Managing credentials
+    </span>
+  </div>
 </div>
 `;
 
 exports[`Breadcrumb Has subsite renders as expected 1`] = `
-<div
-  className="dr-ui--breadcrumb "
-  data-swiftype-index="false"
->
-  <span
-    className="none inline-block-mm"
-  >
-    <a
-      className="link"
-      href="/android/"
-    >
-      Android
-    </a>
-    <span
-      className="color-gray-light inline-block-mm none px6"
-    >
-      <svg
-        aria-hidden="true"
-        className="events-none icon inline-block align-t"
-        data-testid="icon-chevron-right"
-        focusable="false"
-        style={
-          Object {
-            "height": 18,
-            "width": 18,
-          }
-        }
-      >
-        <use
-          xlinkHref="#icon-chevron-right"
-          xmlnsXlink="http://www.w3.org/1999/xlink"
-        />
-      </svg>
-      <span
-        style={
-          Object {
-            "border": 0,
-            "clip": "rect(0, 0, 0, 0)",
-            "height": 1,
-            "margin": -1,
-            "overflow": "hidden",
-            "padding": 0,
-            "position": "absolute",
-            "whiteSpace": "nowrap",
-            "width": 1,
-            "wordWrap": "normal",
-          }
-        }
-      >
-        chevron-right
-      </span>
-    </span>
-  </span>
-  <span
-    className="none inline-block-mm"
-  >
-    <a
-      className="link"
-      href="/android/maps/guides/"
-    >
-      Maps SDK
-    </a>
-    <span
-      className="color-gray-light inline-block-mm none px6"
-    >
-      <svg
-        aria-hidden="true"
-        className="events-none icon inline-block align-t"
-        data-testid="icon-chevron-right"
-        focusable="false"
-        style={
-          Object {
-            "height": 18,
-            "width": 18,
-          }
-        }
-      >
-        <use
-          xlinkHref="#icon-chevron-right"
-          xmlnsXlink="http://www.w3.org/1999/xlink"
-        />
-      </svg>
-      <span
-        style={
-          Object {
-            "border": 0,
-            "clip": "rect(0, 0, 0, 0)",
-            "height": 1,
-            "margin": -1,
-            "overflow": "hidden",
-            "padding": 0,
-            "position": "absolute",
-            "whiteSpace": "nowrap",
-            "width": 1,
-            "wordWrap": "normal",
-          }
-        }
-      >
-        chevron-right
-      </span>
-    </span>
-  </span>
-  <span
-    className=""
+<div>
+  <div
+    class="dr-ui--breadcrumb "
+    data-swiftype-index="false"
   >
     <span
-      className="color-gray-light inline-block none-mm pr6"
+      class="none inline-block-mm"
     >
-      <svg
-        aria-hidden="true"
-        className="events-none icon inline-block align-t"
-        data-testid="icon-arrow-left"
-        focusable="false"
-        style={
-          Object {
-            "height": 18,
-            "width": 18,
-          }
-        }
+      <a
+        class="link"
+        href="/android/"
       >
-        <use
-          xlinkHref="#icon-arrow-left"
-          xmlnsXlink="http://www.w3.org/1999/xlink"
-        />
-      </svg>
+        Android
+      </a>
       <span
-        style={
-          Object {
-            "border": 0,
-            "clip": "rect(0, 0, 0, 0)",
-            "height": 1,
-            "margin": -1,
-            "overflow": "hidden",
-            "padding": 0,
-            "position": "absolute",
-            "whiteSpace": "nowrap",
-            "width": 1,
-            "wordWrap": "normal",
-          }
-        }
+        class="color-gray-light inline-block-mm none px6"
       >
-        arrow-left
+        <svg
+          aria-hidden="true"
+          class="events-none icon inline-block align-t"
+          data-testid="icon-chevron-right"
+          focusable="false"
+          style="width: 18px;"
+        >
+          <use
+            xlink:href="#icon-chevron-right"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+          />
+        </svg>
+        <span
+          style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+        >
+          chevron-right
+        </span>
       </span>
     </span>
-    <a
-      className="link"
-      href="/android/maps/guides/"
-    >
-      Guides
-    </a>
     <span
-      className="color-gray-light inline-block-mm none px6"
+      class="none inline-block-mm"
     >
-      <svg
-        aria-hidden="true"
-        className="events-none icon inline-block align-t"
-        data-testid="icon-chevron-right"
-        focusable="false"
-        style={
-          Object {
-            "height": 18,
-            "width": 18,
-          }
-        }
+      <a
+        class="link"
+        href="/android/maps/guides/"
       >
-        <use
-          xlinkHref="#icon-chevron-right"
-          xmlnsXlink="http://www.w3.org/1999/xlink"
-        />
-      </svg>
+        Maps SDK
+      </a>
       <span
-        style={
-          Object {
-            "border": 0,
-            "clip": "rect(0, 0, 0, 0)",
-            "height": 1,
-            "margin": -1,
-            "overflow": "hidden",
-            "padding": 0,
-            "position": "absolute",
-            "whiteSpace": "nowrap",
-            "width": 1,
-            "wordWrap": "normal",
-          }
-        }
+        class="color-gray-light inline-block-mm none px6"
       >
-        chevron-right
+        <svg
+          aria-hidden="true"
+          class="events-none icon inline-block align-t"
+          data-testid="icon-chevron-right"
+          focusable="false"
+          style="width: 18px;"
+        >
+          <use
+            xlink:href="#icon-chevron-right"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+          />
+        </svg>
+        <span
+          style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+        >
+          chevron-right
+        </span>
       </span>
     </span>
-  </span>
-  <span
-    className="color-gray none inline-block-mm"
-  >
-    Camera
-  </span>
+    <span
+      class=""
+    >
+      <span
+        class="color-gray-light inline-block none-mm pr6"
+      >
+        <svg
+          aria-hidden="true"
+          class="events-none icon inline-block align-t"
+          data-testid="icon-arrow-left"
+          focusable="false"
+          style="width: 18px;"
+        >
+          <use
+            xlink:href="#icon-arrow-left"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+          />
+        </svg>
+        <span
+          style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+        >
+          arrow-left
+        </span>
+      </span>
+      <a
+        class="link"
+        href="/android/maps/guides/"
+      >
+        Guides
+      </a>
+      <span
+        class="color-gray-light inline-block-mm none px6"
+      >
+        <svg
+          aria-hidden="true"
+          class="events-none icon inline-block align-t"
+          data-testid="icon-chevron-right"
+          focusable="false"
+          style="width: 18px;"
+        >
+          <use
+            xlink:href="#icon-chevron-right"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+          />
+        </svg>
+        <span
+          style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+        >
+          chevron-right
+        </span>
+      </span>
+    </span>
+    <span
+      class="color-gray none inline-block-mm"
+    >
+      Camera
+    </span>
+  </div>
 </div>
 `;
 
-exports[`Breadcrumb Hide breadcrumb if there is only one item renders as expected 1`] = `null`;
+exports[`Breadcrumb Hide breadcrumb if there is only one item renders as expected 1`] = `<div />`;

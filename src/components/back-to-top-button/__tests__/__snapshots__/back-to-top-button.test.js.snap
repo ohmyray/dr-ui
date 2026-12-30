@@ -1,55 +1,33 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`back-top-top-button Just the button renders as expected 1`] = `
-<div
-  className="mx24 my24 z5"
->
-  <button
-    aria-label="Back to top"
-    className="btn btn--blue w60 h60 round-full shadow-darken25 flex flex--center-main flex--center-cross"
-    data-state="closed"
-    onBlur={[Function]}
-    onClick={[Function]}
-    onFocus={[Function]}
-    onPointerDown={[Function]}
-    onPointerLeave={[Function]}
-    onPointerMove={[Function]}
+<div>
+  <div
+    class="mx24 my24 z5"
   >
-    <svg
-      aria-hidden="true"
-      className="events-none icon"
-      data-testid="icon-arrow-up"
-      focusable="false"
-      style={
-        Object {
-          "height": 30,
-          "width": 30,
-        }
-      }
+    <button
+      aria-label="Back to top"
+      class="btn btn--blue w60 h60 round-full shadow-darken25 flex flex--center-main flex--center-cross"
+      data-state="closed"
     >
-      <use
-        xlinkHref="#icon-arrow-up"
-        xmlnsXlink="http://www.w3.org/1999/xlink"
-      />
-    </svg>
-    <span
-      style={
-        Object {
-          "border": 0,
-          "clip": "rect(0, 0, 0, 0)",
-          "height": 1,
-          "margin": -1,
-          "overflow": "hidden",
-          "padding": 0,
-          "position": "absolute",
-          "whiteSpace": "nowrap",
-          "width": 1,
-          "wordWrap": "normal",
-        }
-      }
-    >
-      arrow-up
-    </span>
-  </button>
+      <svg
+        aria-hidden="true"
+        class="events-none icon"
+        data-testid="icon-arrow-up"
+        focusable="false"
+        style="width: 30px; height: 30px;"
+      >
+        <use
+          xlink:href="#icon-arrow-up"
+          xmlns:xlink="http://www.w3.org/1999/xlink"
+        />
+      </svg>
+      <span
+        style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+      >
+        arrow-up
+      </span>
+    </button>
+  </div>
 </div>
 `;

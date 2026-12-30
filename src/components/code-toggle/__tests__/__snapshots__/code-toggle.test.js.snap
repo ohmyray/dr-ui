@@ -1,199 +1,184 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`code-toggle Java preferred (not interactive) renders as expected 1`] = `
-<div
-  className="relative "
->
+<div>
   <div
-    aria-required={true}
-    className="toggle-group round-full bg-blue py3 px3"
-    data-testid="three-input"
-    id="three"
-    role="radiogroup"
+    class="relative "
   >
-    <label
-      className="toggle-container "
+    <div
+      aria-required="true"
+      class="toggle-group bg-blue py3 px3"
+      data-testid="three-input"
+      id="three"
+      role="radiogroup"
     >
-      <input
-        autoFocus={false}
-        checked={false}
-        data-testid="three-0-input"
-        name="three"
-        onChange={[Function]}
-        type="radio"
-        value="javascript"
-      />
-      <div
-        className="txt-s py3 toggle--white toggle--active-blue toggle"
+      <label
+        class="toggle-container "
       >
-        JavaScript
-      </div>
-    </label>
-    <label
-      className="toggle-container "
-    >
-      <input
-        autoFocus={false}
-        checked={true}
-        data-testid="three-1-input"
-        name="three"
-        onChange={[Function]}
-        type="radio"
-        value="java"
-      />
-      <div
-        className="txt-s py3 toggle--white toggle--active-blue toggle"
+        <input
+          data-testid="three-0-input"
+          name="three"
+          type="radio"
+          value="javascript"
+        />
+        <div
+          class="toggle txt-s py3 toggle--white toggle--active-blue"
+        >
+          JavaScript
+        </div>
+      </label>
+      <label
+        class="toggle-container "
       >
-        Java
-      </div>
-    </label>
-    <label
-      className="toggle-container "
-    >
-      <input
-        autoFocus={false}
-        checked={false}
-        data-testid="three-2-input"
-        name="three"
-        onChange={[Function]}
-        type="radio"
-        value="swift"
-      />
-      <div
-        className="txt-s py3 toggle--white toggle--active-blue toggle"
+        <input
+          checked=""
+          data-testid="three-1-input"
+          name="three"
+          type="radio"
+          value="java"
+        />
+        <div
+          class="toggle txt-s py3 toggle--white toggle--active-blue"
+        >
+          Java
+        </div>
+      </label>
+      <label
+        class="toggle-container "
       >
-        Swift
-      </div>
-    </label>
-    <label
-      className="toggle-container "
-    >
-      <input
-        autoFocus={false}
-        checked={false}
-        data-testid="three-3-input"
-        name="three"
-        onChange={[Function]}
-        type="radio"
-        value="objectiveC"
-      />
-      <div
-        className="txt-s py3 toggle--white toggle--active-blue toggle"
+        <input
+          data-testid="three-2-input"
+          name="three"
+          type="radio"
+          value="swift"
+        />
+        <div
+          class="toggle txt-s py3 toggle--white toggle--active-blue"
+        >
+          Swift
+        </div>
+      </label>
+      <label
+        class="toggle-container "
       >
-        Objective-C
-      </div>
-    </label>
+        <input
+          data-testid="three-3-input"
+          name="three"
+          type="radio"
+          value="objectiveC"
+        />
+        <div
+          class="toggle txt-s py3 toggle--white toggle--active-blue"
+        >
+          Objective-C
+        </div>
+      </label>
+    </div>
+    <div
+      role="alert"
+    />
   </div>
-  <div
-    role="alert"
-  />
 </div>
 `;
 
 exports[`code-toggle Objective C preferred (not interactive) renders as expected 1`] = `
-<div
-  className="relative "
->
+<div>
   <div
-    aria-required={true}
-    className="toggle-group round-full bg-blue py3 px3"
-    data-testid="two-input"
-    id="two"
-    role="radiogroup"
+    class="relative "
   >
-    <label
-      className="toggle-container "
+    <div
+      aria-required="true"
+      class="toggle-group bg-blue py3 px3"
+      data-testid="two-input"
+      id="two"
+      role="radiogroup"
     >
-      <input
-        autoFocus={false}
-        checked={false}
-        data-testid="two-0-input"
-        name="two"
-        onChange={[Function]}
-        type="radio"
-        value="swift"
-      />
-      <div
-        className="txt-s py3 toggle--white toggle--active-blue toggle"
+      <label
+        class="toggle-container "
       >
-        Swift
-      </div>
-    </label>
-    <label
-      className="toggle-container "
-    >
-      <input
-        autoFocus={false}
-        checked={true}
-        data-testid="two-1-input"
-        name="two"
-        onChange={[Function]}
-        type="radio"
-        value="objectiveC"
-      />
-      <div
-        className="txt-s py3 toggle--white toggle--active-blue toggle"
+        <input
+          data-testid="two-0-input"
+          name="two"
+          type="radio"
+          value="swift"
+        />
+        <div
+          class="toggle txt-s py3 toggle--white toggle--active-blue"
+        >
+          Swift
+        </div>
+      </label>
+      <label
+        class="toggle-container "
       >
-        Objective-C
-      </div>
-    </label>
+        <input
+          checked=""
+          data-testid="two-1-input"
+          name="two"
+          type="radio"
+          value="objectiveC"
+        />
+        <div
+          class="toggle txt-s py3 toggle--white toggle--active-blue"
+        >
+          Objective-C
+        </div>
+      </label>
+    </div>
+    <div
+      role="alert"
+    />
   </div>
-  <div
-    role="alert"
-  />
 </div>
 `;
 
 exports[`code-toggle Swift preferred (interactive) renders as expected 1`] = `
-<div
-  className="relative "
->
+<div>
   <div
-    aria-required={true}
-    className="toggle-group round-full bg-blue py3 px3"
-    data-testid="one-input"
-    id="one"
-    role="radiogroup"
+    class="relative "
   >
-    <label
-      className="toggle-container "
+    <div
+      aria-required="true"
+      class="toggle-group bg-blue py3 px3"
+      data-testid="one-input"
+      id="one"
+      role="radiogroup"
     >
-      <input
-        autoFocus={false}
-        checked={true}
-        data-testid="one-0-input"
-        name="one"
-        onChange={[Function]}
-        type="radio"
-        value="swift"
-      />
-      <div
-        className="txt-s py3 toggle--white toggle--active-blue toggle"
+      <label
+        class="toggle-container "
       >
-        Swift
-      </div>
-    </label>
-    <label
-      className="toggle-container "
-    >
-      <input
-        autoFocus={false}
-        checked={false}
-        data-testid="one-1-input"
-        name="one"
-        onChange={[Function]}
-        type="radio"
-        value="objectiveC"
-      />
-      <div
-        className="txt-s py3 toggle--white toggle--active-blue toggle"
+        <input
+          checked=""
+          data-testid="one-0-input"
+          name="one"
+          type="radio"
+          value="swift"
+        />
+        <div
+          class="toggle txt-s py3 toggle--white toggle--active-blue"
+        >
+          Swift
+        </div>
+      </label>
+      <label
+        class="toggle-container "
       >
-        Objective-C
-      </div>
-    </label>
+        <input
+          data-testid="one-1-input"
+          name="one"
+          type="radio"
+          value="objectiveC"
+        />
+        <div
+          class="toggle txt-s py3 toggle--white toggle--active-blue"
+        >
+          Objective-C
+        </div>
+      </label>
+    </div>
+    <div
+      role="alert"
+    />
   </div>
-  <div
-    role="alert"
-  />
 </div>
 `;

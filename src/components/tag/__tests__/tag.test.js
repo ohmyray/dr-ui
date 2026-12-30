@@ -1,4 +1,4 @@
-import renderer from 'react-test-renderer';
+import { render } from '@testing-library/react';
 import { testCases } from './tag-test-cases.js';
 
 describe('tag', () => {
@@ -9,8 +9,8 @@ describe('tag', () => {
 
     beforeEach(() => {
       testCase = testCases.beta;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -25,8 +25,8 @@ describe('tag', () => {
 
     beforeEach(() => {
       testCase = testCases.custom;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -40,8 +40,8 @@ describe('tag', () => {
 
     beforeEach(() => {
       testCase = testCases.small;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {

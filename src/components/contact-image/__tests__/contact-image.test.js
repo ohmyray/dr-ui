@@ -1,5 +1,5 @@
 import React from 'react';
-import renderer from 'react-test-renderer';
+import { render } from '@testing-library/react';
 import { testCases } from './contact-image-test-cases.js';
 
 describe('contact-image', () => {
@@ -10,8 +10,8 @@ describe('contact-image', () => {
 
     beforeEach(() => {
       testCase = testCases.basic;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -26,10 +26,10 @@ describe('contact-image', () => {
 
     beforeEach(() => {
       testCase = testCases.bigger;
-      wrapper = renderer.create(
+      wrapper = render(
         React.createElement(testCase.component, testCase.props)
       );
-      tree = wrapper.toJSON();
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {

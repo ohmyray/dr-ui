@@ -1,5 +1,5 @@
 import React from 'react';
-import renderer from 'react-test-renderer';
+import { render } from '@testing-library/react';
 import { testCases } from './overview-header-test-cases.js';
 
 describe('overview-header', () => {
@@ -10,8 +10,8 @@ describe('overview-header', () => {
 
     beforeEach(() => {
       testCase = testCases.basic;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -26,10 +26,10 @@ describe('overview-header', () => {
 
     beforeEach(() => {
       testCase = testCases.none;
-      wrapper = renderer.create(
+      wrapper = render(
         React.createElement(testCase.component, testCase.props)
       );
-      tree = wrapper.toJSON();
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -44,10 +44,10 @@ describe('overview-header', () => {
 
     beforeEach(() => {
       testCase = testCases.some;
-      wrapper = renderer.create(
+      wrapper = render(
         React.createElement(testCase.component, testCase.props)
       );
-      tree = wrapper.toJSON();
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -62,10 +62,10 @@ describe('overview-header', () => {
 
     beforeEach(() => {
       testCase = testCases.beta;
-      wrapper = renderer.create(
+      wrapper = render(
         React.createElement(testCase.component, testCase.props)
       );
-      tree = wrapper.toJSON();
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -79,10 +79,10 @@ describe('overview-header', () => {
 
     beforeEach(() => {
       testCase = testCases.allContactUs;
-      wrapper = renderer.create(
+      wrapper = render(
         React.createElement(testCase.component, testCase.props)
       );
-      tree = wrapper.toJSON();
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -96,10 +96,10 @@ describe('overview-header', () => {
 
     beforeEach(() => {
       testCase = testCases.contactUs;
-      wrapper = renderer.create(
+      wrapper = render(
         React.createElement(testCase.component, testCase.props)
       );
-      tree = wrapper.toJSON();
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {

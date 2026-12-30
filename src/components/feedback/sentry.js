@@ -6,7 +6,7 @@ const { feedbackLimit } = require('./components/forms.js');
 export function sendToSentry({ state, props }) {
   const { feedbackSentryDsn } = props;
   // If feedbackSentryDsn is set to false, do not submit to Sentry
-  if (feedbackSentryDsn === false) return Promise.resolve();
+  if (feedbackSentryDsn === false) return Promise.resolve(); // eslint-disable-line es/no-promise
 
   return import(/* webpackChunkName: "sentry" */ '@sentry/browser')
     .then((sentryModule) => {

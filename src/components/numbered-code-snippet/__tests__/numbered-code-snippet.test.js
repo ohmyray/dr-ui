@@ -1,5 +1,5 @@
 import React from 'react';
-import renderer from 'react-test-renderer';
+import { render } from '@testing-library/react';
 import { testCases } from './numbered-code-snippet-test-cases.js';
 
 describe('numbered-code-snippet', () => {
@@ -10,8 +10,8 @@ describe('numbered-code-snippet', () => {
 
     beforeEach(() => {
       testCase = testCases.basic;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -25,10 +25,10 @@ describe('numbered-code-snippet', () => {
 
     beforeEach(() => {
       testCase = testCases.noCollapse;
-      wrapper = renderer.create(
+      wrapper = render(
         React.createElement(testCase.component, testCase.props)
       );
-      tree = wrapper.toJSON();
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -42,10 +42,10 @@ describe('numbered-code-snippet', () => {
 
     beforeEach(() => {
       testCase = testCases.firstLine;
-      wrapper = renderer.create(
+      wrapper = render(
         React.createElement(testCase.component, testCase.props)
       );
-      tree = wrapper.toJSON();
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -59,10 +59,10 @@ describe('numbered-code-snippet', () => {
 
     beforeEach(() => {
       testCase = testCases.lastLine;
-      wrapper = renderer.create(
+      wrapper = render(
         React.createElement(testCase.component, testCase.props)
       );
-      tree = wrapper.toJSON();
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {

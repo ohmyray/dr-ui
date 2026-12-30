@@ -151,7 +151,7 @@ const CardContent = ({
 );
 
 const IndexCard = (props) => {
-  const { title, link, isLinkList, colSize } = props;
+  const { title, link, isLinkList = false, colSize } = props;
   // Col size defaults to w-1/4-mxl if no prop is specified
   const cols = colSize ? colSize : '1/4';
   const colsMed = cols.slice(0, -1) + (parseInt(cols.slice(-1)) - 1);
@@ -180,10 +180,6 @@ const IndexCard = (props) => {
       </div>
     </div>
   );
-};
-
-IndexCard.defaultProps = {
-  isLinkList: false
 };
 
 IndexCard.propTypes = CardContent.propTypes = {

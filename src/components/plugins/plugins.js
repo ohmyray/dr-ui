@@ -1,7 +1,7 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 import slug from 'slugg';
-import { prefixUrl } from '@mapbox/batfish/modules/prefix-url';
+import { prefixUrl } from '@israyyo/batfish/modules/prefix-url';
 import md from '../md';
 import entries from 'object.entries';
 import IconText from '@israyyo/mr-ui/icon-text';

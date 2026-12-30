@@ -1,11 +1,10 @@
 import React from 'react';
+import { fireEvent, render } from '@testing-library/react';
 import Feedback from '../feedback';
-import { mount } from 'enzyme';
-import toJson from 'enzyme-to-json';
 import { textJustRight } from './shared';
 
 test('Generate snapshot for feedback confirmation', () => {
-  const feedback = mount(
+  const feedback = render(
     <Feedback
       site="dr-ui"
       location={{
@@ -20,14 +19,16 @@ test('Generate snapshot for feedback confirmation', () => {
   );
 
   // click Yes
-  const btn = feedback.find('button#feedback-button-yes');
-  btn.simulate('click');
+  const btn = feedback.container.querySelector('button#feedback-button-yes');
+  fireEvent.click(btn);
 
   // choose 'Solved my problem'
-  const radioInput = feedback.find('input').first();
-  radioInput.simulate('change', { target: { value: 'solved-my-problem' } });
+  const radioInput = feedback.container.querySelector(
+    'input[value="solved-my-problem"]'
+  );
+  fireEvent.click(radioInput);
 
   textJustRight(feedback);
 
-  expect(toJson(feedback)).toMatchSnapshot();
+  expect(feedback.asFragment()).toMatchSnapshot();
 });

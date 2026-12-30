@@ -34,7 +34,7 @@ export default class AnalyticsShell extends React.PureComponent {
   }
 
   initSentry() {
-    Promise.all([
+    Promise.all([ // eslint-disable-line es/no-promise
       import(/* webpackChunkName: "sentry" */ '@sentry/browser'),
       import(/* webpackChunkName: "sentry-tracing" */ '@sentry/tracing')
     ])

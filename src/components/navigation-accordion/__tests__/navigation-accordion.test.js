@@ -1,7 +1,6 @@
 import React from 'react';
-import renderer from 'react-test-renderer';
+import { fireEvent, render } from '@testing-library/react';
 import { testCases } from './navigation-accordion-test-cases.js';
-import { mount } from 'enzyme';
 
 describe('navigation-accordion', () => {
   describe(testCases.basic.description, () => {
@@ -11,8 +10,8 @@ describe('navigation-accordion', () => {
 
     beforeEach(() => {
       testCase = testCases.basic;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -21,16 +20,15 @@ describe('navigation-accordion', () => {
 
     test('toggle navigation', () => {
       // mount the test case
-      const component = mount(testCase.element);
+      const component = render(testCase.element);
       // assert that subpages are not visible
-      expect(component.find('#menu-guides').exists()).toBeFalsy();
+      expect(component.container.querySelector('#menu-guides')).toBeFalsy();
       // find the first button (chevron-down icon)
-      const navLink = component.find('button').first();
+      const navLink = component.container.querySelector('button');
       // click the button
-      navLink.simulate('click');
+      fireEvent.click(navLink);
       // after click, assert that subpages are now visible
-      component.update();
-      expect(component.find('#menu-guides').exists()).toBeTruthy();
+      expect(component.container.querySelector('#menu-guides')).toBeTruthy();
     });
   });
 
@@ -41,10 +39,10 @@ describe('navigation-accordion', () => {
 
     beforeEach(() => {
       testCase = testCases.withTags;
-      wrapper = renderer.create(
+      wrapper = render(
         React.createElement(testCase.component, testCase.props)
       );
-      tree = wrapper.toJSON();
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -58,17 +56,16 @@ describe('navigation-accordion', () => {
     let tree;
 
     beforeEach(() => {
-      Object.defineProperty(document, 'body', {
-        value: {
-          clientWidth: 1000
-        }
+      Object.defineProperty(document.body, 'clientWidth', {
+        configurable: true,
+        value: 1000
       });
 
       testCase = testCases.noParent;
-      wrapper = renderer.create(
+      wrapper = render(
         React.createElement(testCase.component, testCase.props)
       );
-      tree = wrapper.toJSON();
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {

@@ -7,10 +7,10 @@ layout: page
 products:
   - Documentation
 prependJs:
-  - "import navigation from '@mapbox/batfish/data/navigation'; // eslint-disable-line"
-  - "import topics from '@mapbox/batfish/data/filters'; // eslint-disable-line"
-  - "import splitPages from '@mapbox/batfish/data/split-pages'; // eslint-disable-line"
-  - "import sitemapIgnore from '@mapbox/batfish/data/sitemap-ignore'; // eslint-disable-line"
+  - "import navigation from '@israyyo/batfish/data/navigation'; // eslint-disable-line"
+  - "import topics from '@israyyo/batfish/data/filters'; // eslint-disable-line"
+  - "import splitPages from '@israyyo/batfish/data/split-pages'; // eslint-disable-line"
+  - "import sitemapIgnore from '@israyyo/batfish/data/sitemap-ignore'; // eslint-disable-line"
 ---
 
 Dr. UI has two functions that are used in `dataSelectors` in `batfish.config.js` to help build page metadata and site hierarchy. Each data selector has tests to assert the shape of the data.

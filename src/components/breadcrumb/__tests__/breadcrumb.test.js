@@ -1,4 +1,4 @@
-import renderer from 'react-test-renderer';
+import { render } from '@testing-library/react';
 import { testCases } from './breadcrumb-test-cases.js';
 
 describe('Breadcrumb', () => {
@@ -9,8 +9,8 @@ describe('Breadcrumb', () => {
 
     beforeEach(() => {
       testCase = testCases.basic;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -25,8 +25,8 @@ describe('Breadcrumb', () => {
 
     beforeEach(() => {
       testCase = testCases.subSite;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -41,8 +41,8 @@ describe('Breadcrumb', () => {
 
     beforeEach(() => {
       testCase = testCases.domain;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -57,8 +57,8 @@ describe('Breadcrumb', () => {
 
     beforeEach(() => {
       testCase = testCases.hide;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {

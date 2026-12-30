@@ -1,125 +1,117 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`product-menu Basic renders as expected 1`] = `
-<div
-  className="dr-ui--product-menu"
->
-  <a
-    className="txt-fancy txt-l block color-blue-on-hover color-text"
-    href="/dr-ui/"
-  >
-    Mapbox product menu
-  </a>
-</div>
-`;
-
-exports[`product-menu Beta product renders as expected 1`] = `
-<div
-  className="dr-ui--product-menu"
->
+<div>
   <div
-    className="ml-neg3"
-  >
-    <div
-      className="txt-fancy-medium round inline-block cursor-default color-gray-dark bg-blue-lighter color-gray-dark txt-xs px6"
-      data-state="closed"
-      onBlur={[Function]}
-      onClick={[Function]}
-      onFocus={[Function]}
-      onPointerDown={[Function]}
-      onPointerLeave={[Function]}
-      onPointerMove={[Function]}
-      style={
-        Object {
-          "paddingTop": 1,
-        }
-      }
-    >
-      BETA
-    </div>
-  </div>
-  <a
-    className="txt-fancy txt-l block color-blue-on-hover color-text"
-    href="/vision/"
-  >
-    Vision SDK for Android
-  </a>
-</div>
-`;
-
-exports[`product-menu Beta product renders as expected 2`] = `
-<div
-  className="dr-ui--product-menu"
->
-  <div
-    className="ml-neg3"
-  >
-    <div
-      className="txt-fancy-medium round inline-block cursor-default color-gray-dark bg-blue-lighter color-gray-dark txt-xs px6"
-      data-state="closed"
-      onBlur={[Function]}
-      onClick={[Function]}
-      onFocus={[Function]}
-      onPointerDown={[Function]}
-      onPointerLeave={[Function]}
-      onPointerMove={[Function]}
-      style={
-        Object {
-          "paddingTop": 1,
-        }
-      }
-    >
-      BETA
-    </div>
-  </div>
-  <a
-    className="txt-fancy txt-l block color-blue-on-hover color-text"
-    href="/vision/"
-  >
-    Navigation SDK for Android
-  </a>
-</div>
-`;
-
-exports[`product-menu Custom trigger style - display only renders as expected 1`] = `
-<div
-  className="bg-gray-dark py6"
->
-  <div
-    className="dr-ui--product-menu"
+    class="dr-ui--product-menu"
   >
     <a
-      className="txt-fancy txt-l block color-white color-gray-light-on-hover"
-      href="/api-documentation/"
+      class="txt-fancy txt-l block color-blue-on-hover color-text"
+      href="/dr-ui/"
     >
-      Light on dark
+      Mapbox product menu
     </a>
   </div>
 </div>
 `;
 
-exports[`product-menu Fake items, but one matches this test case's location renders as expected 1`] = `
-<div
-  className="dr-ui--product-menu"
->
-  <a
-    className="txt-fancy txt-l block color-blue-on-hover color-text"
-    href="/api-documentation/"
+exports[`product-menu Beta product renders as expected 1`] = `
+<div>
+  <div
+    class="dr-ui--product-menu"
   >
-    Items in here
-  </a>
+    <div
+      class="ml-neg3"
+    >
+      <div
+        class="txt-fancy-medium round inline-block cursor-default color-gray-dark bg-blue-lighter color-gray-dark txt-xs px6"
+        data-state="closed"
+        style="padding-top: 1px;"
+      >
+        BETA
+      </div>
+    </div>
+    <a
+      class="txt-fancy txt-l block color-blue-on-hover color-text"
+      href="/vision/"
+    >
+      Vision SDK for Android
+    </a>
+  </div>
+</div>
+`;
+
+exports[`product-menu Beta product renders as expected 2`] = `
+<div>
+  <div
+    class="dr-ui--product-menu"
+  >
+    <div
+      class="ml-neg3"
+    >
+      <div
+        class="txt-fancy-medium round inline-block cursor-default color-gray-dark bg-blue-lighter color-gray-dark txt-xs px6"
+        data-state="closed"
+        style="padding-top: 1px;"
+      >
+        BETA
+      </div>
+    </div>
+    <a
+      class="txt-fancy txt-l block color-blue-on-hover color-text"
+      href="/vision/"
+    >
+      Navigation SDK for Android
+    </a>
+  </div>
+</div>
+`;
+
+exports[`product-menu Custom trigger style - display only renders as expected 1`] = `
+<div>
+  <div
+    class="bg-gray-dark py6"
+  >
+    <div
+      class="dr-ui--product-menu"
+    >
+      <a
+        class="txt-fancy txt-l block color-white color-gray-light-on-hover"
+        href="/api-documentation/"
+      >
+        Light on dark
+      </a>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`product-menu Fake items, but one matches this test case's location renders as expected 1`] = `
+<div>
+  <div
+    class="dr-ui--product-menu"
+  >
+    <a
+      class="txt-fancy txt-l block color-blue-on-hover color-text"
+      href="/api-documentation/"
+    >
+      Items in here
+    </a>
+  </div>
 </div>
 `;
 
 exports[`product-menu Product menu with something arbitrary in it renders as expected 1`] = `
-<div
-  className="dr-ui--product-menu"
->
-  <a
-    className="txt-fancy txt-l block color-blue-on-hover color-text"
-    href="/api-documentation/"
+<div>
+  <div
+    class="dr-ui--product-menu"
   >
-    Pizza pie
-  </a>
+    <a
+      class="txt-fancy txt-l block color-blue-on-hover color-text"
+      href="/api-documentation/"
+    >
+      Pizza pie
+    </a>
+  </div>
 </div>
 `;

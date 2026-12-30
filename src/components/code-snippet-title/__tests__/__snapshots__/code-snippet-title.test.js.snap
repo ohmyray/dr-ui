@@ -1,177 +1,140 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`code-snippet-title Basic renders as expected 1`] = `
-<div
-  className="flex-mm flex--space-between-main-mm mb6"
->
+<div>
   <div
-    className="flex-mm"
+    class="flex-mm flex--space-between-main-mm mb6"
   >
     <div
-      className="txt-bold color-gray-dar mb6"
+      class="flex-mm"
     >
-      MainActivity.java
-    </div>
-    <div
-      className="ml12-mm"
-    >
-      <a
-        className="unprose link"
-        href="https://github.com/mapbox/"
-        title="View MainActivity.java on GitHub"
+      <div
+        class="txt-bold color-gray-dar mb6"
       >
-        <svg
-          aria-hidden="true"
-          className="events-none icon inline-block align-t"
-          data-testid="icon-github"
-          focusable="false"
-          style={
-            Object {
-              "height": 18,
-              "width": 18,
-            }
-          }
+        MainActivity.java
+      </div>
+      <div
+        class="ml12-mm"
+      >
+        <a
+          class="unprose link"
+          href="https://github.com/mapbox/"
+          title="View MainActivity.java on GitHub"
         >
-          <use
-            xlinkHref="#icon-github"
-            xmlnsXlink="http://www.w3.org/1999/xlink"
-          />
-        </svg>
-        <span
-          style={
-            Object {
-              "border": 0,
-              "clip": "rect(0, 0, 0, 0)",
-              "height": 1,
-              "margin": -1,
-              "overflow": "hidden",
-              "padding": 0,
-              "position": "absolute",
-              "whiteSpace": "nowrap",
-              "width": 1,
-              "wordWrap": "normal",
-            }
-          }
-        >
-          github
-        </span>
-         View on GitHub
-      </a>
+          <svg
+            aria-hidden="true"
+            class="events-none icon inline-block align-t"
+            data-testid="icon-github"
+            focusable="false"
+            style="width: 18px;"
+          >
+            <use
+              xlink:href="#icon-github"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            />
+          </svg>
+          <span
+            style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+          >
+            github
+          </span>
+           View on GitHub
+        </a>
+      </div>
     </div>
   </div>
 </div>
 `;
 
 exports[`code-snippet-title With a toggle renders as expected 1`] = `
-<div
-  className="flex-mm flex--space-between-main-mm mb6"
->
+<div>
   <div
-    className="flex-mm"
+    class="flex-mm flex--space-between-main-mm mb6"
   >
     <div
-      className="txt-bold color-gray-dar mb6"
-    >
-      ViewController
-    </div>
-    <div
-      className="ml12-mm"
-    >
-      <a
-        className="unprose link"
-        href="https://github.com/mapbox/"
-        title="View ViewController on GitHub"
-      >
-        <svg
-          aria-hidden="true"
-          className="events-none icon inline-block align-t"
-          data-testid="icon-github"
-          focusable="false"
-          style={
-            Object {
-              "height": 18,
-              "width": 18,
-            }
-          }
-        >
-          <use
-            xlinkHref="#icon-github"
-            xmlnsXlink="http://www.w3.org/1999/xlink"
-          />
-        </svg>
-        <span
-          style={
-            Object {
-              "border": 0,
-              "clip": "rect(0, 0, 0, 0)",
-              "height": 1,
-              "margin": -1,
-              "overflow": "hidden",
-              "padding": 0,
-              "position": "absolute",
-              "whiteSpace": "nowrap",
-              "width": 1,
-              "wordWrap": "normal",
-            }
-          }
-        >
-          github
-        </span>
-         View on GitHub
-      </a>
-    </div>
-  </div>
-  <div>
-    <div
-      className="relative "
+      class="flex-mm"
     >
       <div
-        aria-required={true}
-        className="toggle-group round-full bg-blue py3 px3"
-        data-testid="some-id-input"
-        id="some-id"
-        role="radiogroup"
+        class="txt-bold color-gray-dar mb6"
       >
-        <label
-          className="toggle-container "
-        >
-          <input
-            autoFocus={false}
-            checked={true}
-            data-testid="some-id-0-input"
-            name="some-id"
-            onChange={[Function]}
-            type="radio"
-            value="swift"
-          />
-          <div
-            className="txt-s py3 toggle--white toggle--active-blue toggle"
-          >
-            Swift
-          </div>
-        </label>
-        <label
-          className="toggle-container "
-        >
-          <input
-            autoFocus={false}
-            checked={false}
-            data-testid="some-id-1-input"
-            name="some-id"
-            onChange={[Function]}
-            type="radio"
-            value="objectiveC"
-          />
-          <div
-            className="txt-s py3 toggle--white toggle--active-blue toggle"
-          >
-            Objective-C
-          </div>
-        </label>
+        ViewController
       </div>
       <div
-        role="alert"
-      />
+        class="ml12-mm"
+      >
+        <a
+          class="unprose link"
+          href="https://github.com/mapbox/"
+          title="View ViewController on GitHub"
+        >
+          <svg
+            aria-hidden="true"
+            class="events-none icon inline-block align-t"
+            data-testid="icon-github"
+            focusable="false"
+            style="width: 18px;"
+          >
+            <use
+              xlink:href="#icon-github"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            />
+          </svg>
+          <span
+            style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+          >
+            github
+          </span>
+           View on GitHub
+        </a>
+      </div>
+    </div>
+    <div>
+      <div
+        class="relative "
+      >
+        <div
+          aria-required="true"
+          class="toggle-group bg-blue py3 px3"
+          data-testid="some-id-input"
+          id="some-id"
+          role="radiogroup"
+        >
+          <label
+            class="toggle-container "
+          >
+            <input
+              checked=""
+              data-testid="some-id-0-input"
+              name="some-id"
+              type="radio"
+              value="swift"
+            />
+            <div
+              class="toggle txt-s py3 toggle--white toggle--active-blue"
+            >
+              Swift
+            </div>
+          </label>
+          <label
+            class="toggle-container "
+          >
+            <input
+              data-testid="some-id-1-input"
+              name="some-id"
+              type="radio"
+              value="objectiveC"
+            />
+            <div
+              class="toggle txt-s py3 toggle--white toggle--active-blue"
+            >
+              Objective-C
+            </div>
+          </label>
+        </div>
+        <div
+          role="alert"
+        />
+      </div>
     </div>
   </div>
 </div>

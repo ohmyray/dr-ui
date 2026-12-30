@@ -1,3 +1,5 @@
+/* eslint-disable jsx-a11y/no-autofocus */
+
 import React, { useState } from 'react';
 import PropTypes from 'prop-types';
 import classnames from 'classnames';

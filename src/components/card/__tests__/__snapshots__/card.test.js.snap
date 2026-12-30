@@ -1,446 +1,300 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`card Card with image renders as expected 1`] = `
-<a
-  className="dr-ui--card text-color-gray-dark transition color-blue-on-hover round clip inline-block w-full unprose pb18"
-  href="url"
-  onMouseEnter={[Function]}
-  onMouseLeave={[Function]}
->
-  <div
-    className="relative h120 mb6"
+<div>
+  <a
+    class="dr-ui--card text-color-gray-dark transition color-blue-on-hover round clip inline-block w-full unprose pb18"
+    href="url"
   >
     <div
-      className="relative h120 mb12"
-      style={
-        Object {
-          "backgroundImage": "url('../files/simple-map.png')",
-          "backgroundPosition": "center",
-          "backgroundSize": "100% auto",
-        }
-      }
-    />
-  </div>
-  <div
-    className="transition"
-  >
-    <div
-      className="flex mb6 txt-bold color-gray txt-s"
+      class="relative h120 mb6"
     >
       <div
-        className="mr12"
+        class="relative h120 mb12"
+        style="background-image: url("../files/simple-map.png"); background-size: 100% auto; background-position: center;"
+      />
+    </div>
+    <div
+      class="transition"
+    >
+      <div
+        class="flex mb6 txt-bold color-gray txt-s"
       >
         <div
-          className="dr-ui--level-indicator flex flex--center-cross"
+          class="mr12"
         >
           <div
-            className="w6 bg-orange flex-child-no-shrink mr3"
-            style={
-              Object {
-                "borderRadius": "1px",
-                "height": "8px",
-              }
-            }
-          />
-          <div
-            className="w6 bg-orange flex-child-no-shrink mr3"
-            style={
-              Object {
-                "borderRadius": "1px",
-                "height": "8px",
-              }
-            }
-          />
-          <div
-            className="w6 bg-orange-light flex-child-no-shrink mr3"
-            style={
-              Object {
-                "borderRadius": "1px",
-                "height": "8px",
-              }
-            }
-          />
-          <div
-            className="color-gray ml3"
+            class="dr-ui--level-indicator flex flex--center-cross"
           >
-            Intermediate
+            <div
+              class="w6 bg-orange flex-child-no-shrink mr3"
+              style="height: 8px; border-radius: 1px;"
+            />
+            <div
+              class="w6 bg-orange flex-child-no-shrink mr3"
+              style="height: 8px; border-radius: 1px;"
+            />
+            <div
+              class="w6 bg-orange-light flex-child-no-shrink mr3"
+              style="height: 8px; border-radius: 1px;"
+            />
+            <div
+              class="color-gray ml3"
+            >
+              Intermediate
+            </div>
           </div>
         </div>
-      </div>
-      <span
-        className="flex flex--center-cross"
-      >
         <span
-          className="mr6"
+          class="flex flex--center-cross gap6"
         >
           <svg
             aria-hidden="true"
-            className="events-none icon"
+            class="events-none icon"
             data-testid="icon-code"
             focusable="false"
-            style={
-              Object {
-                "height": 18,
-                "width": 18,
-              }
-            }
+            style="width: 18px; height: 18px;"
           >
             <use
-              xlinkHref="#icon-code"
-              xmlnsXlink="http://www.w3.org/1999/xlink"
+              xlink:href="#icon-code"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
             />
           </svg>
           <span
-            style={
-              Object {
-                "border": 0,
-                "clip": "rect(0, 0, 0, 0)",
-                "height": 1,
-                "margin": -1,
-                "overflow": "hidden",
-                "padding": 0,
-                "position": "absolute",
-                "whiteSpace": "nowrap",
-                "width": 1,
-                "wordWrap": "normal",
-              }
-            }
+            style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
           >
             code
           </span>
+          JavaScript
         </span>
-        JavaScript
-      </span>
-    </div>
-    <div
-      className="mb6 flex txt-bold flex--center-cross"
-    >
-      <div>
-        My cool card
-         
       </div>
       <div
-        className="w60"
+        class="mb6 flex txt-bold flex--center-cross"
       >
-        <svg
-          className="transition"
-          fill="none"
-          height="11"
-          style={
-            Object {
-              "marginLeft": "10px",
-              "opacity": "0",
-            }
-          }
-          viewBox="0 0 11 11"
-          width="11"
-          xmlns="http://www.w3.org/2000/svg"
+        <div>
+          My cool card
+           
+        </div>
+        <div
+          class="w60"
         >
-          <path
-            d="M5.292 0L10.314 5.022V5.49L5.292 10.494L3.87 9.072L6.732 6.21L5.508 6.264H0V4.212H5.508L6.696 4.266L3.87 1.44L5.292 0Z"
-            fill="#3478F3"
-          />
-        </svg>
+          <svg
+            class="transition"
+            fill="none"
+            height="11"
+            style="margin-left: 10px; opacity: 0;"
+            viewBox="0 0 11 11"
+            width="11"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M5.292 0L10.314 5.022V5.49L5.292 10.494L3.87 9.072L6.732 6.21L5.508 6.264H0V4.212H5.508L6.696 4.266L3.87 1.44L5.292 0Z"
+              fill="#3478F3"
+            />
+          </svg>
+        </div>
+      </div>
+      <div
+        style="color: rgb(117, 125, 130);"
+      >
+        This card is very cool.
       </div>
     </div>
-    <div
-      style={
-        Object {
-          "color": "#757d82",
-        }
-      }
-    >
-      This card is very cool.
-    </div>
-  </div>
-</a>
+  </a>
+</div>
 `;
 
 exports[`card Card with no image renders as expected 1`] = `
-<a
-  className="dr-ui--card text-color-gray-dark transition color-blue-on-hover round clip inline-block w-full unprose pb18"
-  href="url"
-  onMouseEnter={[Function]}
-  onMouseLeave={[Function]}
->
-  <div
-    className="transition"
+<div>
+  <a
+    class="dr-ui--card text-color-gray-dark transition color-blue-on-hover round clip inline-block w-full unprose pb18"
+    href="url"
   >
     <div
-      className="flex mb6 txt-bold color-gray txt-s"
+      class="transition"
     >
       <div
-        className="mr12"
+        class="flex mb6 txt-bold color-gray txt-s"
       >
         <div
-          className="dr-ui--level-indicator flex flex--center-cross"
+          class="mr12"
         >
           <div
-            className="w6 bg-orange flex-child-no-shrink mr3"
-            style={
-              Object {
-                "borderRadius": "1px",
-                "height": "8px",
-              }
-            }
-          />
-          <div
-            className="w6 bg-orange flex-child-no-shrink mr3"
-            style={
-              Object {
-                "borderRadius": "1px",
-                "height": "8px",
-              }
-            }
-          />
-          <div
-            className="w6 bg-orange-light flex-child-no-shrink mr3"
-            style={
-              Object {
-                "borderRadius": "1px",
-                "height": "8px",
-              }
-            }
-          />
-          <div
-            className="color-gray ml3"
+            class="dr-ui--level-indicator flex flex--center-cross"
           >
-            Intermediate
+            <div
+              class="w6 bg-orange flex-child-no-shrink mr3"
+              style="height: 8px; border-radius: 1px;"
+            />
+            <div
+              class="w6 bg-orange flex-child-no-shrink mr3"
+              style="height: 8px; border-radius: 1px;"
+            />
+            <div
+              class="w6 bg-orange-light flex-child-no-shrink mr3"
+              style="height: 8px; border-radius: 1px;"
+            />
+            <div
+              class="color-gray ml3"
+            >
+              Intermediate
+            </div>
           </div>
         </div>
-      </div>
-      <span
-        className="flex flex--center-cross"
-      >
         <span
-          className="mr6"
+          class="flex flex--center-cross gap6"
         >
           <svg
             aria-hidden="true"
-            className="events-none icon"
+            class="events-none icon"
             data-testid="icon-code"
             focusable="false"
-            style={
-              Object {
-                "height": 18,
-                "width": 18,
-              }
-            }
+            style="width: 18px; height: 18px;"
           >
             <use
-              xlinkHref="#icon-code"
-              xmlnsXlink="http://www.w3.org/1999/xlink"
+              xlink:href="#icon-code"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
             />
           </svg>
           <span
-            style={
-              Object {
-                "border": 0,
-                "clip": "rect(0, 0, 0, 0)",
-                "height": 1,
-                "margin": -1,
-                "overflow": "hidden",
-                "padding": 0,
-                "position": "absolute",
-                "whiteSpace": "nowrap",
-                "width": 1,
-                "wordWrap": "normal",
-              }
-            }
+            style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
           >
             code
           </span>
+          JavaScript
         </span>
-        JavaScript
-      </span>
-    </div>
-    <div
-      className="mb6 flex txt-bold flex--center-cross"
-    >
-      <div>
-        My cool card
-         
       </div>
       <div
-        className="w60"
+        class="mb6 flex txt-bold flex--center-cross"
       >
-        <svg
-          className="transition"
-          fill="none"
-          height="11"
-          style={
-            Object {
-              "marginLeft": "10px",
-              "opacity": "0",
-            }
-          }
-          viewBox="0 0 11 11"
-          width="11"
-          xmlns="http://www.w3.org/2000/svg"
+        <div>
+          My cool card
+           
+        </div>
+        <div
+          class="w60"
         >
-          <path
-            d="M5.292 0L10.314 5.022V5.49L5.292 10.494L3.87 9.072L6.732 6.21L5.508 6.264H0V4.212H5.508L6.696 4.266L3.87 1.44L5.292 0Z"
-            fill="#3478F3"
-          />
-        </svg>
+          <svg
+            class="transition"
+            fill="none"
+            height="11"
+            style="margin-left: 10px; opacity: 0;"
+            viewBox="0 0 11 11"
+            width="11"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M5.292 0L10.314 5.022V5.49L5.292 10.494L3.87 9.072L6.732 6.21L5.508 6.264H0V4.212H5.508L6.696 4.266L3.87 1.44L5.292 0Z"
+              fill="#3478F3"
+            />
+          </svg>
+        </div>
+      </div>
+      <div
+        style="color: rgb(117, 125, 130);"
+      >
+        This card is still cool despite not having a thumbnail.
       </div>
     </div>
-    <div
-      style={
-        Object {
-          "color": "#757d82",
-        }
-      }
-    >
-      This card is still cool despite not having a thumbnail.
-    </div>
-  </div>
-</a>
+  </a>
+</div>
 `;
 
 exports[`card Card without description renders as expected 1`] = `
-<a
-  className="dr-ui--card text-color-gray-dark transition color-blue-on-hover round clip inline-block w-full unprose pb18"
-  href="url"
-  onMouseEnter={[Function]}
-  onMouseLeave={[Function]}
->
-  <div
-    className="relative h120 mb6"
+<div>
+  <a
+    class="dr-ui--card text-color-gray-dark transition color-blue-on-hover round clip inline-block w-full unprose pb18"
+    href="url"
   >
     <div
-      className="relative h120 mb12"
-      style={
-        Object {
-          "backgroundImage": "url('../files/simple-map.png')",
-          "backgroundPosition": "center",
-          "backgroundSize": "100% auto",
-        }
-      }
-    />
-  </div>
-  <div
-    className="transition"
-  >
-    <div
-      className="flex mb6 txt-bold color-gray txt-s"
+      class="relative h120 mb6"
     >
       <div
-        className="mr12"
+        class="relative h120 mb12"
+        style="background-image: url("../files/simple-map.png"); background-size: 100% auto; background-position: center;"
+      />
+    </div>
+    <div
+      class="transition"
+    >
+      <div
+        class="flex mb6 txt-bold color-gray txt-s"
       >
         <div
-          className="dr-ui--level-indicator flex flex--center-cross"
+          class="mr12"
         >
           <div
-            className="w6 bg-orange flex-child-no-shrink mr3"
-            style={
-              Object {
-                "borderRadius": "1px",
-                "height": "8px",
-              }
-            }
-          />
-          <div
-            className="w6 bg-orange flex-child-no-shrink mr3"
-            style={
-              Object {
-                "borderRadius": "1px",
-                "height": "8px",
-              }
-            }
-          />
-          <div
-            className="w6 bg-orange-light flex-child-no-shrink mr3"
-            style={
-              Object {
-                "borderRadius": "1px",
-                "height": "8px",
-              }
-            }
-          />
-          <div
-            className="color-gray ml3"
+            class="dr-ui--level-indicator flex flex--center-cross"
           >
-            Intermediate
+            <div
+              class="w6 bg-orange flex-child-no-shrink mr3"
+              style="height: 8px; border-radius: 1px;"
+            />
+            <div
+              class="w6 bg-orange flex-child-no-shrink mr3"
+              style="height: 8px; border-radius: 1px;"
+            />
+            <div
+              class="w6 bg-orange-light flex-child-no-shrink mr3"
+              style="height: 8px; border-radius: 1px;"
+            />
+            <div
+              class="color-gray ml3"
+            >
+              Intermediate
+            </div>
           </div>
         </div>
-      </div>
-      <span
-        className="flex flex--center-cross"
-      >
         <span
-          className="mr6"
+          class="flex flex--center-cross gap6"
         >
           <svg
             aria-hidden="true"
-            className="events-none icon"
+            class="events-none icon"
             data-testid="icon-code"
             focusable="false"
-            style={
-              Object {
-                "height": 18,
-                "width": 18,
-              }
-            }
+            style="width: 18px; height: 18px;"
           >
             <use
-              xlinkHref="#icon-code"
-              xmlnsXlink="http://www.w3.org/1999/xlink"
+              xlink:href="#icon-code"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
             />
           </svg>
           <span
-            style={
-              Object {
-                "border": 0,
-                "clip": "rect(0, 0, 0, 0)",
-                "height": 1,
-                "margin": -1,
-                "overflow": "hidden",
-                "padding": 0,
-                "position": "absolute",
-                "whiteSpace": "nowrap",
-                "width": 1,
-                "wordWrap": "normal",
-              }
-            }
+            style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
           >
             code
           </span>
+          JavaScript
         </span>
-        JavaScript
-      </span>
-    </div>
-    <div
-      className="mb6 flex txt-bold flex--center-cross"
-    >
-      <div>
-        My cool card without a description
-         
       </div>
       <div
-        className="w60"
+        class="mb6 flex txt-bold flex--center-cross"
       >
-        <svg
-          className="transition"
-          fill="none"
-          height="11"
-          style={
-            Object {
-              "marginLeft": "10px",
-              "opacity": "0",
-            }
-          }
-          viewBox="0 0 11 11"
-          width="11"
-          xmlns="http://www.w3.org/2000/svg"
+        <div>
+          My cool card without a description
+           
+        </div>
+        <div
+          class="w60"
         >
-          <path
-            d="M5.292 0L10.314 5.022V5.49L5.292 10.494L3.87 9.072L6.732 6.21L5.508 6.264H0V4.212H5.508L6.696 4.266L3.87 1.44L5.292 0Z"
-            fill="#3478F3"
-          />
-        </svg>
+          <svg
+            class="transition"
+            fill="none"
+            height="11"
+            style="margin-left: 10px; opacity: 0;"
+            viewBox="0 0 11 11"
+            width="11"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M5.292 0L10.314 5.022V5.49L5.292 10.494L3.87 9.072L6.732 6.21L5.508 6.264H0V4.212H5.508L6.696 4.266L3.87 1.44L5.292 0Z"
+              fill="#3478F3"
+            />
+          </svg>
+        </div>
       </div>
     </div>
-  </div>
-</a>
+  </a>
+</div>
 `;

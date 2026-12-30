@@ -1,4 +1,4 @@
-import renderer from 'react-test-renderer';
+import { render } from '@testing-library/react';
 import { testCases } from './themes-test-cases';
 import themes from '../themes';
 
@@ -33,8 +33,8 @@ describe('themes', () => {
 
     beforeEach(() => {
       testCase = testCases.default;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -49,8 +49,8 @@ describe('themes', () => {
 
     beforeEach(() => {
       testCase = testCases.error;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -65,8 +65,8 @@ describe('themes', () => {
 
     beforeEach(() => {
       testCase = testCases.download;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -81,8 +81,8 @@ describe('themes', () => {
 
     beforeEach(() => {
       testCase = testCases.beta;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -97,8 +97,8 @@ describe('themes', () => {
 
     beforeEach(() => {
       testCase = testCases.legacy;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -113,8 +113,8 @@ describe('themes', () => {
 
     beforeEach(() => {
       testCase = testCases.fundamentals;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -129,8 +129,8 @@ describe('themes', () => {
 
     beforeEach(() => {
       testCase = testCases.custom;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {

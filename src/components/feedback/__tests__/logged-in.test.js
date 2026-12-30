@@ -1,7 +1,6 @@
 import React from 'react';
+import { fireEvent, render } from '@testing-library/react/pure';
 import Feedback from '../feedback';
-import { mount } from 'enzyme';
-import toJson from 'enzyme-to-json';
 import { expectThankYou, textTooLong, textJustRight } from './shared';
 import forwardEvent from '../forward-event';
 import * as Sentry from '@sentry/browser';
@@ -25,7 +24,7 @@ describe('Workflow with logged in user information', () => {
     plan: { id: 'starter' }
   });
 
-  const feedback = mount(
+  const feedback = render(
     <Feedback
       site="dr-ui"
       location={{
@@ -41,9 +40,11 @@ describe('Workflow with logged in user information', () => {
 
   describe('1 - Open feedback', () => {
     test('Click yes button, check if correct menu appears', () => {
-      const btn = feedback.find('button#feedback-button-yes');
-      btn.simulate('click');
-      expect(feedback.find('#yes-options-list').exists()).toBeTruthy();
+      const btn = feedback.container.querySelector(
+        'button#feedback-button-yes'
+      );
+      fireEvent.click(btn);
+      expect(feedback.container.querySelector('#yes-options-list')).toBeTruthy();
     });
     test('Do not send data to Sentry', () => {
       expect(Sentry.init).not.toHaveBeenCalled();
@@ -75,16 +76,22 @@ describe('Workflow with logged in user information', () => {
   describe('2 - Select an option', () => {
     test('Check that submit button is disabled', () => {
       // The button is disabled until the user selects an option
-      const submitButton = feedback.find('button#feedback-submit-button');
-      expect(submitButton.props().disabled).toBeTruthy();
+      const submitButton = feedback.container.querySelector(
+        '#feedback-submit-button'
+      );
+      expect(submitButton.disabled).toBeTruthy();
     });
     test('Check that submit button is enabled after an option is selected', () => {
-      const radioInput = feedback.find('input').first();
-      radioInput.simulate('change', { target: { value: 'solved-my-problem' } });
+      const radioInput = feedback.container.querySelector(
+        'input[value="solved-my-problem"]'
+      );
+      fireEvent.click(radioInput);
 
-      const submitButton = feedback.find('button#feedback-submit-button');
-      expect(submitButton.props().disabled).toBeFalsy();
-      expect(toJson(feedback)).toMatchSnapshot();
+      const submitButton = feedback.container.querySelector(
+        '#feedback-submit-button'
+      );
+      expect(submitButton.disabled).toBeFalsy();
+      expect(feedback.asFragment()).toMatchSnapshot();
     });
     test('Do not send data to Sentry', () => {
       expect(Sentry.init).not.toHaveBeenCalled();
@@ -101,8 +108,8 @@ describe('Workflow with logged in user information', () => {
 
   describe('4 - Submit feedback', () => {
     test('Sumbit, expect to see the thank you message', () => {
-      const btn = feedback.find('#feedback-submit-button');
-      btn.simulate('click');
+      const btn = feedback.container.querySelector('#feedback-submit-button');
+      fireEvent.click(btn);
       expectThankYou(feedback);
     });
 

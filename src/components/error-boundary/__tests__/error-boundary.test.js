@@ -1,20 +1,33 @@
 import React from 'react';
-import renderer from 'react-test-renderer';
+import { render, waitFor } from '@testing-library/react';
 import { testCases } from './error-boundary-test-cases.js';
-import { mount } from 'enzyme';
 
 describe('error-boundary', () => {
+  let consoleError;
+
+  beforeEach(() => {
+    // React logs errors caught by error boundaries to console.error.
+    consoleError = jest.spyOn(console, 'error').mockImplementation(() => {});
+  });
+
+  afterEach(() => {
+    consoleError.mockRestore();
+  });
+
   describe(testCases.basic.description, () => {
     const testCase = testCases.basic;
 
     test('renders as expected', () => {
-      const wrapper = renderer.create(testCase.element).toJSON();
-      expect(wrapper).toMatchSnapshot();
+      const { container } = render(testCase.element);
+      expect(container).toMatchSnapshot();
     });
 
     test('no error', () => {
-      const wrapper = mount(testCase.element);
-      expect(wrapper.state()).toEqual(null);
+      const { container, queryByText } = render(testCase.element);
+      expect(container.textContent).toContain(
+        'This content does not trigger an error.'
+      );
+      expect(queryByText('Something went wrong')).toBeNull();
     });
   });
 
@@ -22,20 +35,28 @@ describe('error-boundary', () => {
     const testCase = testCases.oops;
 
     test('renders as expected', () => {
-      const wrapper = renderer
-        .create(React.createElement(testCase.component, testCase.props))
-        .toJSON();
-      expect(wrapper).toMatchSnapshot();
+      const { container } = render(
+        React.createElement(testCase.component, testCase.props)
+      );
+      return waitFor(() => {
+        expect(container.textContent).toContain('Something went wrong');
+      }).then(() => {
+        expect(container).toMatchSnapshot();
+      });
     });
 
     test('error is caught', () => {
-      const wrapper = mount(
+      const { container } = render(
         React.createElement(testCase.component, testCase.props)
       );
-      const err = new Error(
-        'BadFunction(...): Nothing was returned from render. This usually means a return statement is missing. Or, to render nothing, return null.'
-      );
-      expect(wrapper.state()).toEqual({ hasError: true, error: err });
+      return waitFor(() => {
+        expect(container.textContent).toContain('Something went wrong');
+      }).then(() => {
+        expect(container.textContent).toContain(
+          'We sent the error to the team. Please refresh the page to try again.'
+        );
+        expect(container.textContent).toContain('Oops');
+      });
     });
   });
 
@@ -43,20 +64,28 @@ describe('error-boundary', () => {
     const testCase = testCases.oopsCustom;
 
     test('renders as expected', () => {
-      const wrapper = renderer
-        .create(React.createElement(testCase.component, testCase.props))
-        .toJSON();
-      expect(wrapper).toMatchSnapshot();
+      const { container } = render(
+        React.createElement(testCase.component, testCase.props)
+      );
+      return waitFor(() => {
+        expect(container.textContent).toContain('Well this is embarassing');
+      }).then(() => {
+        expect(container).toMatchSnapshot();
+      });
     });
 
     test('error is caught', () => {
-      const wrapper = mount(
+      const { container } = render(
         React.createElement(testCase.component, testCase.props)
       );
-      const err = new Error(
-        'BadFunction(...): Nothing was returned from render. This usually means a return statement is missing. Or, to render nothing, return null.'
-      );
-      expect(wrapper.state()).toEqual({ hasError: true, error: err });
+      return waitFor(() => {
+        expect(container.textContent).toContain('Well this is embarassing');
+      }).then(() => {
+        expect(container.textContent).toContain(
+          'This feature is having trouble loading, please try again later.'
+        );
+        expect(container.textContent).toContain('Oops');
+      });
     });
   });
 });

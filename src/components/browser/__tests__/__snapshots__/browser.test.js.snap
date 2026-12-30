@@ -1,740 +1,419 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`browser With image renders as expected 1`] = `
-<div
-  className="shadow-darken25 round bg-white"
->
+<div>
   <div
-    className="bg-gray h30-mm h18 round-t"
+    class="shadow-darken25 round bg-white"
   >
     <div
-      className="color-white flex flex--center-cross h30-mm h18 px6"
-    >
-      <span
-        className="color-red-light"
-      >
-        <svg
-          aria-hidden="true"
-          className="events-none icon"
-          data-testid="icon-circle"
-          focusable="false"
-          style={
-            Object {
-              "height": 18,
-              "width": 18,
-            }
-          }
-        >
-          <use
-            xlinkHref="#icon-circle"
-            xmlnsXlink="http://www.w3.org/1999/xlink"
-          />
-        </svg>
-        <span
-          style={
-            Object {
-              "border": 0,
-              "clip": "rect(0, 0, 0, 0)",
-              "height": 1,
-              "margin": -1,
-              "overflow": "hidden",
-              "padding": 0,
-              "position": "absolute",
-              "whiteSpace": "nowrap",
-              "width": 1,
-              "wordWrap": "normal",
-            }
-          }
-        >
-          circle
-        </span>
-      </span>
-      <span
-        className="color-yellow-light"
-      >
-        <svg
-          aria-hidden="true"
-          className="events-none icon"
-          data-testid="icon-circle"
-          focusable="false"
-          style={
-            Object {
-              "height": 18,
-              "width": 18,
-            }
-          }
-        >
-          <use
-            xlinkHref="#icon-circle"
-            xmlnsXlink="http://www.w3.org/1999/xlink"
-          />
-        </svg>
-        <span
-          style={
-            Object {
-              "border": 0,
-              "clip": "rect(0, 0, 0, 0)",
-              "height": 1,
-              "margin": -1,
-              "overflow": "hidden",
-              "padding": 0,
-              "position": "absolute",
-              "whiteSpace": "nowrap",
-              "width": 1,
-              "wordWrap": "normal",
-            }
-          }
-        >
-          circle
-        </span>
-      </span>
-      <span
-        className="color-green-light"
-      >
-        <svg
-          aria-hidden="true"
-          className="events-none icon"
-          data-testid="icon-circle"
-          focusable="false"
-          style={
-            Object {
-              "height": 18,
-              "width": 18,
-            }
-          }
-        >
-          <use
-            xlinkHref="#icon-circle"
-            xmlnsXlink="http://www.w3.org/1999/xlink"
-          />
-        </svg>
-        <span
-          style={
-            Object {
-              "border": 0,
-              "clip": "rect(0, 0, 0, 0)",
-              "height": 1,
-              "margin": -1,
-              "overflow": "hidden",
-              "padding": 0,
-              "position": "absolute",
-              "whiteSpace": "nowrap",
-              "width": 1,
-              "wordWrap": "normal",
-            }
-          }
-        >
-          circle
-        </span>
-      </span>
-    </div>
-  </div>
-  <div
-    className="block-mm none"
-  >
-    <div
-      className="h30 bg-gray-lighter color-gray flex flex--space-between-main px6 flex--center-cross"
+      class="bg-gray h30-mm h18 round-t"
     >
       <div
-        className="inline-flex flex--space-between-main flex--center-cross mr18 w70"
+        class="color-white flex flex--center-cross h30-mm h18 px6"
       >
-        <svg
-          aria-hidden="true"
-          className="events-none icon"
-          data-testid="icon-arrow-left"
-          focusable="false"
-          style={
-            Object {
-              "height": 18,
-              "width": 18,
-            }
-          }
-        >
-          <use
-            xlinkHref="#icon-arrow-left"
-            xmlnsXlink="http://www.w3.org/1999/xlink"
-          />
-        </svg>
         <span
-          style={
-            Object {
-              "border": 0,
-              "clip": "rect(0, 0, 0, 0)",
-              "height": 1,
-              "margin": -1,
-              "overflow": "hidden",
-              "padding": 0,
-              "position": "absolute",
-              "whiteSpace": "nowrap",
-              "width": 1,
-              "wordWrap": "normal",
-            }
-          }
+          class="color-red-light"
         >
-          arrow-left
+          <svg
+            aria-hidden="true"
+            class="events-none icon"
+            data-testid="icon-circle"
+            focusable="false"
+            style="width: 18px; height: 18px;"
+          >
+            <use
+              xlink:href="#icon-circle"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            />
+          </svg>
+          <span
+            style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+          >
+            circle
+          </span>
         </span>
-        <svg
-          aria-hidden="true"
-          className="events-none icon"
-          data-testid="icon-arrow-right"
-          focusable="false"
-          style={
-            Object {
-              "height": 18,
-              "width": 18,
-            }
-          }
-        >
-          <use
-            xlinkHref="#icon-arrow-right"
-            xmlnsXlink="http://www.w3.org/1999/xlink"
-          />
-        </svg>
         <span
-          style={
-            Object {
-              "border": 0,
-              "clip": "rect(0, 0, 0, 0)",
-              "height": 1,
-              "margin": -1,
-              "overflow": "hidden",
-              "padding": 0,
-              "position": "absolute",
-              "whiteSpace": "nowrap",
-              "width": 1,
-              "wordWrap": "normal",
-            }
-          }
+          class="color-yellow-light"
         >
-          arrow-right
+          <svg
+            aria-hidden="true"
+            class="events-none icon"
+            data-testid="icon-circle"
+            focusable="false"
+            style="width: 18px; height: 18px;"
+          >
+            <use
+              xlink:href="#icon-circle"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            />
+          </svg>
+          <span
+            style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+          >
+            circle
+          </span>
         </span>
-        <svg
-          aria-hidden="true"
-          className="events-none icon"
-          data-testid="icon-rotate"
-          focusable="false"
-          style={
-            Object {
-              "height": 18,
-              "width": 18,
-            }
-          }
-        >
-          <use
-            xlinkHref="#icon-rotate"
-            xmlnsXlink="http://www.w3.org/1999/xlink"
-          />
-        </svg>
         <span
-          style={
-            Object {
-              "border": 0,
-              "clip": "rect(0, 0, 0, 0)",
-              "height": 1,
-              "margin": -1,
-              "overflow": "hidden",
-              "padding": 0,
-              "position": "absolute",
-              "whiteSpace": "nowrap",
-              "width": 1,
-              "wordWrap": "normal",
-            }
-          }
+          class="color-green-light"
         >
-          rotate
-        </span>
-      </div>
-      <div
-        className="w120 h18 bg-white round-full flex-child-grow px12"
-      />
-      <div
-        className="inline-flex flex--space-between-main align-r flex--center-cross ml18 w70"
-      >
-        <svg
-          aria-hidden="true"
-          className="events-none icon"
-          data-testid="icon-heart"
-          focusable="false"
-          style={
-            Object {
-              "height": 18,
-              "width": 18,
-            }
-          }
-        >
-          <use
-            xlinkHref="#icon-heart"
-            xmlnsXlink="http://www.w3.org/1999/xlink"
-          />
-        </svg>
-        <span
-          style={
-            Object {
-              "border": 0,
-              "clip": "rect(0, 0, 0, 0)",
-              "height": 1,
-              "margin": -1,
-              "overflow": "hidden",
-              "padding": 0,
-              "position": "absolute",
-              "whiteSpace": "nowrap",
-              "width": 1,
-              "wordWrap": "normal",
-            }
-          }
-        >
-          heart
-        </span>
-        <svg
-          aria-hidden="true"
-          className="events-none icon"
-          data-testid="icon-mapbox"
-          focusable="false"
-          style={
-            Object {
-              "height": 18,
-              "width": 18,
-            }
-          }
-        >
-          <use
-            xlinkHref="#icon-mapbox"
-            xmlnsXlink="http://www.w3.org/1999/xlink"
-          />
-        </svg>
-        <span
-          style={
-            Object {
-              "border": 0,
-              "clip": "rect(0, 0, 0, 0)",
-              "height": 1,
-              "margin": -1,
-              "overflow": "hidden",
-              "padding": 0,
-              "position": "absolute",
-              "whiteSpace": "nowrap",
-              "width": 1,
-              "wordWrap": "normal",
-            }
-          }
-        >
-          mapbox
-        </span>
-        <svg
-          aria-hidden="true"
-          className="events-none icon"
-          data-testid="icon-menu"
-          focusable="false"
-          style={
-            Object {
-              "height": 18,
-              "width": 18,
-            }
-          }
-        >
-          <use
-            xlinkHref="#icon-menu"
-            xmlnsXlink="http://www.w3.org/1999/xlink"
-          />
-        </svg>
-        <span
-          style={
-            Object {
-              "border": 0,
-              "clip": "rect(0, 0, 0, 0)",
-              "height": 1,
-              "margin": -1,
-              "overflow": "hidden",
-              "padding": 0,
-              "position": "absolute",
-              "whiteSpace": "nowrap",
-              "width": 1,
-              "wordWrap": "normal",
-            }
-          }
-        >
-          menu
+          <svg
+            aria-hidden="true"
+            class="events-none icon"
+            data-testid="icon-circle"
+            focusable="false"
+            style="width: 18px; height: 18px;"
+          >
+            <use
+              xlink:href="#icon-circle"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            />
+          </svg>
+          <span
+            style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+          >
+            circle
+          </span>
         </span>
       </div>
     </div>
+    <div
+      class="block-mm none"
+    >
+      <div
+        class="h30 bg-gray-lighter color-gray flex flex--space-between-main px6 flex--center-cross"
+      >
+        <div
+          class="inline-flex flex--space-between-main flex--center-cross mr18 w70"
+        >
+          <svg
+            aria-hidden="true"
+            class="events-none icon"
+            data-testid="icon-arrow-left"
+            focusable="false"
+            style="width: 18px; height: 18px;"
+          >
+            <use
+              xlink:href="#icon-arrow-left"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            />
+          </svg>
+          <span
+            style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+          >
+            arrow-left
+          </span>
+          <svg
+            aria-hidden="true"
+            class="events-none icon"
+            data-testid="icon-arrow-right"
+            focusable="false"
+            style="width: 18px; height: 18px;"
+          >
+            <use
+              xlink:href="#icon-arrow-right"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            />
+          </svg>
+          <span
+            style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+          >
+            arrow-right
+          </span>
+          <svg
+            aria-hidden="true"
+            class="events-none icon"
+            data-testid="icon-rotate"
+            focusable="false"
+            style="width: 18px; height: 18px;"
+          >
+            <use
+              xlink:href="#icon-rotate"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            />
+          </svg>
+          <span
+            style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+          >
+            rotate
+          </span>
+        </div>
+        <div
+          class="w120 h18 bg-white round-full flex-child-grow px12"
+        />
+        <div
+          class="inline-flex flex--space-between-main align-r flex--center-cross ml18 w70"
+        >
+          <svg
+            aria-hidden="true"
+            class="events-none icon"
+            data-testid="icon-heart"
+            focusable="false"
+            style="width: 18px; height: 18px;"
+          >
+            <use
+              xlink:href="#icon-heart"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            />
+          </svg>
+          <span
+            style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+          >
+            heart
+          </span>
+          <svg
+            aria-hidden="true"
+            class="events-none icon"
+            data-testid="icon-mapbox"
+            focusable="false"
+            style="width: 18px; height: 18px;"
+          >
+            <use
+              xlink:href="#icon-mapbox"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            />
+          </svg>
+          <span
+            style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+          >
+            mapbox
+          </span>
+          <svg
+            aria-hidden="true"
+            class="events-none icon"
+            data-testid="icon-menu"
+            focusable="false"
+            style="width: 18px; height: 18px;"
+          >
+            <use
+              xlink:href="#icon-menu"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            />
+          </svg>
+          <span
+            style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+          >
+            menu
+          </span>
+        </div>
+      </div>
+    </div>
+    <img
+      alt="Manage styles in Studio."
+      class="round-b"
+      src="../files/browser-example.png"
+    />
   </div>
-  <img
-    alt="Manage styles in Studio."
-    className="round-b"
-    src="../files/browser-example.png"
-  />
 </div>
 `;
 
 exports[`browser With video renders as expected 1`] = `
-<div
-  className="shadow-darken25 round bg-white"
->
+<div>
   <div
-    className="bg-gray h30-mm h18 round-t"
+    class="shadow-darken25 round bg-white"
   >
     <div
-      className="color-white flex flex--center-cross h30-mm h18 px6"
-    >
-      <span
-        className="color-red-light"
-      >
-        <svg
-          aria-hidden="true"
-          className="events-none icon"
-          data-testid="icon-circle"
-          focusable="false"
-          style={
-            Object {
-              "height": 18,
-              "width": 18,
-            }
-          }
-        >
-          <use
-            xlinkHref="#icon-circle"
-            xmlnsXlink="http://www.w3.org/1999/xlink"
-          />
-        </svg>
-        <span
-          style={
-            Object {
-              "border": 0,
-              "clip": "rect(0, 0, 0, 0)",
-              "height": 1,
-              "margin": -1,
-              "overflow": "hidden",
-              "padding": 0,
-              "position": "absolute",
-              "whiteSpace": "nowrap",
-              "width": 1,
-              "wordWrap": "normal",
-            }
-          }
-        >
-          circle
-        </span>
-      </span>
-      <span
-        className="color-yellow-light"
-      >
-        <svg
-          aria-hidden="true"
-          className="events-none icon"
-          data-testid="icon-circle"
-          focusable="false"
-          style={
-            Object {
-              "height": 18,
-              "width": 18,
-            }
-          }
-        >
-          <use
-            xlinkHref="#icon-circle"
-            xmlnsXlink="http://www.w3.org/1999/xlink"
-          />
-        </svg>
-        <span
-          style={
-            Object {
-              "border": 0,
-              "clip": "rect(0, 0, 0, 0)",
-              "height": 1,
-              "margin": -1,
-              "overflow": "hidden",
-              "padding": 0,
-              "position": "absolute",
-              "whiteSpace": "nowrap",
-              "width": 1,
-              "wordWrap": "normal",
-            }
-          }
-        >
-          circle
-        </span>
-      </span>
-      <span
-        className="color-green-light"
-      >
-        <svg
-          aria-hidden="true"
-          className="events-none icon"
-          data-testid="icon-circle"
-          focusable="false"
-          style={
-            Object {
-              "height": 18,
-              "width": 18,
-            }
-          }
-        >
-          <use
-            xlinkHref="#icon-circle"
-            xmlnsXlink="http://www.w3.org/1999/xlink"
-          />
-        </svg>
-        <span
-          style={
-            Object {
-              "border": 0,
-              "clip": "rect(0, 0, 0, 0)",
-              "height": 1,
-              "margin": -1,
-              "overflow": "hidden",
-              "padding": 0,
-              "position": "absolute",
-              "whiteSpace": "nowrap",
-              "width": 1,
-              "wordWrap": "normal",
-            }
-          }
-        >
-          circle
-        </span>
-      </span>
-    </div>
-  </div>
-  <div
-    className="block-mm none"
-  >
-    <div
-      className="h30 bg-gray-lighter color-gray flex flex--space-between-main px6 flex--center-cross"
+      class="bg-gray h30-mm h18 round-t"
     >
       <div
-        className="inline-flex flex--space-between-main flex--center-cross mr18 w70"
+        class="color-white flex flex--center-cross h30-mm h18 px6"
       >
-        <svg
-          aria-hidden="true"
-          className="events-none icon"
-          data-testid="icon-arrow-left"
-          focusable="false"
-          style={
-            Object {
-              "height": 18,
-              "width": 18,
-            }
-          }
-        >
-          <use
-            xlinkHref="#icon-arrow-left"
-            xmlnsXlink="http://www.w3.org/1999/xlink"
-          />
-        </svg>
         <span
-          style={
-            Object {
-              "border": 0,
-              "clip": "rect(0, 0, 0, 0)",
-              "height": 1,
-              "margin": -1,
-              "overflow": "hidden",
-              "padding": 0,
-              "position": "absolute",
-              "whiteSpace": "nowrap",
-              "width": 1,
-              "wordWrap": "normal",
-            }
-          }
+          class="color-red-light"
         >
-          arrow-left
+          <svg
+            aria-hidden="true"
+            class="events-none icon"
+            data-testid="icon-circle"
+            focusable="false"
+            style="width: 18px; height: 18px;"
+          >
+            <use
+              xlink:href="#icon-circle"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            />
+          </svg>
+          <span
+            style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+          >
+            circle
+          </span>
         </span>
-        <svg
-          aria-hidden="true"
-          className="events-none icon"
-          data-testid="icon-arrow-right"
-          focusable="false"
-          style={
-            Object {
-              "height": 18,
-              "width": 18,
-            }
-          }
-        >
-          <use
-            xlinkHref="#icon-arrow-right"
-            xmlnsXlink="http://www.w3.org/1999/xlink"
-          />
-        </svg>
         <span
-          style={
-            Object {
-              "border": 0,
-              "clip": "rect(0, 0, 0, 0)",
-              "height": 1,
-              "margin": -1,
-              "overflow": "hidden",
-              "padding": 0,
-              "position": "absolute",
-              "whiteSpace": "nowrap",
-              "width": 1,
-              "wordWrap": "normal",
-            }
-          }
+          class="color-yellow-light"
         >
-          arrow-right
+          <svg
+            aria-hidden="true"
+            class="events-none icon"
+            data-testid="icon-circle"
+            focusable="false"
+            style="width: 18px; height: 18px;"
+          >
+            <use
+              xlink:href="#icon-circle"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            />
+          </svg>
+          <span
+            style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+          >
+            circle
+          </span>
         </span>
-        <svg
-          aria-hidden="true"
-          className="events-none icon"
-          data-testid="icon-rotate"
-          focusable="false"
-          style={
-            Object {
-              "height": 18,
-              "width": 18,
-            }
-          }
-        >
-          <use
-            xlinkHref="#icon-rotate"
-            xmlnsXlink="http://www.w3.org/1999/xlink"
-          />
-        </svg>
         <span
-          style={
-            Object {
-              "border": 0,
-              "clip": "rect(0, 0, 0, 0)",
-              "height": 1,
-              "margin": -1,
-              "overflow": "hidden",
-              "padding": 0,
-              "position": "absolute",
-              "whiteSpace": "nowrap",
-              "width": 1,
-              "wordWrap": "normal",
-            }
-          }
+          class="color-green-light"
         >
-          rotate
-        </span>
-      </div>
-      <div
-        className="w120 h18 bg-white round-full flex-child-grow px12"
-      />
-      <div
-        className="inline-flex flex--space-between-main align-r flex--center-cross ml18 w70"
-      >
-        <svg
-          aria-hidden="true"
-          className="events-none icon"
-          data-testid="icon-heart"
-          focusable="false"
-          style={
-            Object {
-              "height": 18,
-              "width": 18,
-            }
-          }
-        >
-          <use
-            xlinkHref="#icon-heart"
-            xmlnsXlink="http://www.w3.org/1999/xlink"
-          />
-        </svg>
-        <span
-          style={
-            Object {
-              "border": 0,
-              "clip": "rect(0, 0, 0, 0)",
-              "height": 1,
-              "margin": -1,
-              "overflow": "hidden",
-              "padding": 0,
-              "position": "absolute",
-              "whiteSpace": "nowrap",
-              "width": 1,
-              "wordWrap": "normal",
-            }
-          }
-        >
-          heart
-        </span>
-        <svg
-          aria-hidden="true"
-          className="events-none icon"
-          data-testid="icon-mapbox"
-          focusable="false"
-          style={
-            Object {
-              "height": 18,
-              "width": 18,
-            }
-          }
-        >
-          <use
-            xlinkHref="#icon-mapbox"
-            xmlnsXlink="http://www.w3.org/1999/xlink"
-          />
-        </svg>
-        <span
-          style={
-            Object {
-              "border": 0,
-              "clip": "rect(0, 0, 0, 0)",
-              "height": 1,
-              "margin": -1,
-              "overflow": "hidden",
-              "padding": 0,
-              "position": "absolute",
-              "whiteSpace": "nowrap",
-              "width": 1,
-              "wordWrap": "normal",
-            }
-          }
-        >
-          mapbox
-        </span>
-        <svg
-          aria-hidden="true"
-          className="events-none icon"
-          data-testid="icon-menu"
-          focusable="false"
-          style={
-            Object {
-              "height": 18,
-              "width": 18,
-            }
-          }
-        >
-          <use
-            xlinkHref="#icon-menu"
-            xmlnsXlink="http://www.w3.org/1999/xlink"
-          />
-        </svg>
-        <span
-          style={
-            Object {
-              "border": 0,
-              "clip": "rect(0, 0, 0, 0)",
-              "height": 1,
-              "margin": -1,
-              "overflow": "hidden",
-              "padding": 0,
-              "position": "absolute",
-              "whiteSpace": "nowrap",
-              "width": 1,
-              "wordWrap": "normal",
-            }
-          }
-        >
-          menu
+          <svg
+            aria-hidden="true"
+            class="events-none icon"
+            data-testid="icon-circle"
+            focusable="false"
+            style="width: 18px; height: 18px;"
+          >
+            <use
+              xlink:href="#icon-circle"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            />
+          </svg>
+          <span
+            style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+          >
+            circle
+          </span>
         </span>
       </div>
     </div>
+    <div
+      class="block-mm none"
+    >
+      <div
+        class="h30 bg-gray-lighter color-gray flex flex--space-between-main px6 flex--center-cross"
+      >
+        <div
+          class="inline-flex flex--space-between-main flex--center-cross mr18 w70"
+        >
+          <svg
+            aria-hidden="true"
+            class="events-none icon"
+            data-testid="icon-arrow-left"
+            focusable="false"
+            style="width: 18px; height: 18px;"
+          >
+            <use
+              xlink:href="#icon-arrow-left"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            />
+          </svg>
+          <span
+            style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+          >
+            arrow-left
+          </span>
+          <svg
+            aria-hidden="true"
+            class="events-none icon"
+            data-testid="icon-arrow-right"
+            focusable="false"
+            style="width: 18px; height: 18px;"
+          >
+            <use
+              xlink:href="#icon-arrow-right"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            />
+          </svg>
+          <span
+            style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+          >
+            arrow-right
+          </span>
+          <svg
+            aria-hidden="true"
+            class="events-none icon"
+            data-testid="icon-rotate"
+            focusable="false"
+            style="width: 18px; height: 18px;"
+          >
+            <use
+              xlink:href="#icon-rotate"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            />
+          </svg>
+          <span
+            style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+          >
+            rotate
+          </span>
+        </div>
+        <div
+          class="w120 h18 bg-white round-full flex-child-grow px12"
+        />
+        <div
+          class="inline-flex flex--space-between-main align-r flex--center-cross ml18 w70"
+        >
+          <svg
+            aria-hidden="true"
+            class="events-none icon"
+            data-testid="icon-heart"
+            focusable="false"
+            style="width: 18px; height: 18px;"
+          >
+            <use
+              xlink:href="#icon-heart"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            />
+          </svg>
+          <span
+            style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+          >
+            heart
+          </span>
+          <svg
+            aria-hidden="true"
+            class="events-none icon"
+            data-testid="icon-mapbox"
+            focusable="false"
+            style="width: 18px; height: 18px;"
+          >
+            <use
+              xlink:href="#icon-mapbox"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            />
+          </svg>
+          <span
+            style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+          >
+            mapbox
+          </span>
+          <svg
+            aria-hidden="true"
+            class="events-none icon"
+            data-testid="icon-menu"
+            focusable="false"
+            style="width: 18px; height: 18px;"
+          >
+            <use
+              xlink:href="#icon-menu"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            />
+          </svg>
+          <span
+            style="position: absolute; border: 0px; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; word-wrap: normal;"
+          >
+            menu
+          </span>
+        </div>
+      </div>
+    </div>
+    <video
+      autoplay=""
+      class="block mx-auto round-b"
+      loop=""
+      src="../files/browser-example.mp4"
+      title="animated GIF walking through how to filter a source layer by adding a vector source clicking Filter > Create filter > select a data field from the list provided > select a value from the list provided"
+      type="video/mp4"
+      width="100%"
+    >
+      Your browser doesn't support embedded videos.
+    </video>
   </div>
-  <video
-    autoPlay={true}
-    className="block mx-auto round-b"
-    loop={true}
-    muted={true}
-    src="../files/browser-example.mp4"
-    title="animated GIF walking through how to filter a source layer by adding a vector source clicking Filter > Create filter > select a data field from the list provided > select a value from the list provided"
-    type="video/mp4"
-    width="100%"
-  >
-    Your browser doesn't support embedded videos.
-  </video>
 </div>
 `;

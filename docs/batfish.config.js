@@ -28,7 +28,7 @@ module.exports = () => {
     outputDirectory: path.join(__dirname, '_site/'),
     temporaryDirectory: path.join(__dirname, '_site_tmp/'),
     stylesheets: [
-      require.resolve('@mapbox/mbx-assembly-docs/dist/assembly.css'),
+      require.resolve('@mapbox/mbx-assembly/dist/assembly.css'),
       require.resolve('../src/css/docs-prose.css'),
       require.resolve('../src/css/prism.css'),
       require.resolve('./src/css/site.css')
@@ -83,6 +83,38 @@ module.exports = () => {
         include: /node_modules/,
         type: 'javascript/auto'
       }
-    ]
+    ],
+    // Rspack does not polyfill Node core modules in the browser bundle like
+    // Webpack 4 did. `md` pulls in `remark`, which needs a few of them.
+    webpackConfigClientTransform: (config) => {
+      fixRspackRules(config);
+      config.resolve = config.resolve || {};
+      config.resolve.fallback = {
+        ...(config.resolve.fallback || {}),
+        path: require.resolve('path-browserify'),
+        process: require.resolve('process/browser.js'),
+        buffer: require.resolve('buffer/'),
+        util: require.resolve('util/'),
+        events: require.resolve('events/'),
+        stream: require.resolve('stream-browserify'),
+        os: require.resolve('os-browserify/browser.js')
+      };
+      return config;
+    },
+    webpackConfigStaticTransform: (config) => fixRspackRules(config)
   };
 };
+
+// Rspack does not evaluate the `resource: { or: [...] }` condition that
+// batfish uses for its JS/TS loader rule, so it ends up applied to every file.
+// Flatten it into a top-level test/exclude condition.
+function fixRspackRules(config) {
+  config.module.rules.forEach((rule) => {
+    if (rule.resource && rule.resource.or) {
+      rule.test = /\.[jt]sx?$/;
+      rule.exclude = /[/\\]node_modules[/\\](?!@israyyo[/\\]batfish)/;
+      delete rule.resource;
+    }
+  });
+  return config;
+}

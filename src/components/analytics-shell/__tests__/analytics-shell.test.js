@@ -1,10 +1,9 @@
 import React from 'react';
-import renderer from 'react-test-renderer';
+import { render } from '@testing-library/react';
 import AnalyticsShell from '../analytics-shell';
 import { testCases } from './analytics-shell-test-cases.js';
 import * as Sentry from '@sentry/browser';
 import { Integrations as TracingIntegrations } from '@sentry/tracing';
-import { mount } from 'enzyme';
 
 jest.mock('@sentry/browser');
 
@@ -20,32 +19,41 @@ describe('AnalyticsShell', () => {
     const testCase = testCases.basic;
 
     test('renders as expected', () => {
-      const wrapper = renderer.create(testCase.element).toJSON();
-      expect(wrapper).toMatchSnapshot();
+      const { container } = render(testCase.element);
+      expect(container).toMatchSnapshot();
     });
 
-    test('sentry init', () => {
-      mount(testCase.element);
-      expect(Sentry.init).toHaveBeenCalledWith({
-        dsn: 'https://6ba8cfeeedad4fb7acb8576f0fd6e266@sentry.io/1384508',
-        environment: 'staging',
-        integrations: [new TracingIntegrations.BrowserTracing()],
-        tracesSampleRate: 0.05
-      });
+    // initSentry loads Sentry with dynamic import(), so it resolves asynchronously.
+    test('sentry init', (done) => {
+      const { unmount } = render(testCase.element);
+      setTimeout(() => {
+        try {
+          expect(Sentry.init).toHaveBeenCalledWith({
+            dsn: 'https://6ba8cfeeedad4fb7acb8576f0fd6e266@sentry.io/1384508',
+            environment: 'staging',
+            integrations: [new TracingIntegrations.BrowserTracing()],
+            tracesSampleRate: 0.05
+          });
+          unmount();
+          done();
+        } catch (error) {
+          done(error);
+        }
+      }, 0);
     });
 
     test('mbxMetadata', () => {
-      const wrapper = mount(testCase.element);
+      const { unmount } = render(testCase.element);
       expect(global.mbxMetadata).toEqual({
         product: 'Documentation',
         service: 'Platform'
       });
-      wrapper.unmount();
+      unmount();
       expect(global.mbxMetadata).toBeUndefined();
     });
 
     test('web-analytics init', () => {
-      mount(testCase.element);
+      render(testCase.element);
       expect(window.initializeMapboxAnalytics).toHaveBeenCalledWith({
         segmentIntegrations: {
           Drift: false
@@ -55,7 +63,7 @@ describe('AnalyticsShell', () => {
   });
 
   test('No Sentry', () => {
-    mount(
+    render(
       <AnalyticsShell disableSentry={true} location={{ pathname: '/dr-ui/' }}>
         Hello world!
       </AnalyticsShell>
@@ -63,8 +71,8 @@ describe('AnalyticsShell', () => {
     expect(Sentry.init).not.toHaveBeenCalled();
   });
 
-  test('Custom Sentry', () => {
-    mount(
+  test('Custom Sentry', (done) => {
+    const { unmount } = render(
       <AnalyticsShell
         sentry={{ dsn: 'abcd!' }}
         sentryPerformance={{}} // disable performance
@@ -73,14 +81,22 @@ describe('AnalyticsShell', () => {
         Hello world!
       </AnalyticsShell>
     );
-    expect(Sentry.init).toHaveBeenCalledWith({
-      dsn: 'abcd!',
-      environment: 'staging'
-    });
+    setTimeout(() => {
+      try {
+        expect(Sentry.init).toHaveBeenCalledWith({
+          dsn: 'abcd!',
+          environment: 'staging'
+        });
+        unmount();
+        done();
+      } catch (error) {
+        done(error);
+      }
+    }, 0);
   });
 
   test('No web-analytics', () => {
-    mount(
+    render(
       <AnalyticsShell
         disableWebAnalytics={true}
         location={{ pathname: '/dr-ui/' }}
@@ -92,7 +108,7 @@ describe('AnalyticsShell', () => {
   });
 
   test('Custom webAnalytics', () => {
-    mount(
+    render(
       <AnalyticsShell
         webAnalytics={{ marketoMunchkin: false }}
         location={{ pathname: '/dr-ui/' }}

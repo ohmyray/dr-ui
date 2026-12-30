@@ -1,5 +1,5 @@
 import React from 'react';
-import renderer from 'react-test-renderer';
+import { render } from '@testing-library/react';
 import { testCases } from './phone-test-cases.js';
 
 describe('phone', () => {
@@ -20,10 +20,10 @@ describe('phone', () => {
       });
 
       testCase = testCases.iosHori;
-      wrapper = renderer.create(
+      wrapper = render(
         React.createElement(testCase.component, testCase.props)
       );
-      tree = wrapper.toJSON();
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -38,10 +38,10 @@ describe('phone', () => {
 
     beforeEach(() => {
       testCase = testCases.iosVert;
-      wrapper = renderer.create(
+      wrapper = render(
         React.createElement(testCase.component, testCase.props)
       );
-      tree = wrapper.toJSON();
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -55,10 +55,10 @@ describe('phone', () => {
 
     beforeEach(() => {
       testCase = testCases.androidLandscape;
-      wrapper = renderer.create(
+      wrapper = render(
         React.createElement(testCase.component, testCase.props)
       );
-      tree = wrapper.toJSON();
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -72,10 +72,10 @@ describe('phone', () => {
 
     beforeEach(() => {
       testCase = testCases.androidVert;
-      wrapper = renderer.create(
+      wrapper = render(
         React.createElement(testCase.component, testCase.props)
       );
-      tree = wrapper.toJSON();
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {

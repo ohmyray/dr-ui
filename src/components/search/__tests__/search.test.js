@@ -1,7 +1,6 @@
 import React from 'react';
-import renderer from 'react-test-renderer';
+import { render } from '@testing-library/react';
 import { testCases, noRenderCases } from './search-test-cases';
-import visit from 'unist-util-visit';
 import SiteSearchAPIConnector from '@elastic/search-ui-site-search-connector';
 
 describe('search', () => {
@@ -12,8 +11,8 @@ describe('search', () => {
 
     beforeEach(() => {
       testCase = testCases.basic;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -28,10 +27,10 @@ describe('search', () => {
 
     beforeEach(() => {
       testCase = testCases.site;
-      wrapper = renderer.create(
+      wrapper = render(
         React.createElement(testCase.component, testCase.props)
       );
-      tree = wrapper.toJSON();
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -46,8 +45,8 @@ describe('search', () => {
 
     beforeEach(() => {
       testCase = testCases.dark;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -62,18 +61,16 @@ describe('search', () => {
 
     beforeEach(() => {
       testCase = testCases.disableModal;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
       expect(tree).toMatchSnapshot();
     });
 
-    test('input element exists', () => {
-      visit(tree, 'input', (node) => {
-        expect(node.type).toBe('input');
-      });
+    test('search trigger exists', () => {
+      expect(tree.querySelector('button')).not.toBeNull();
     });
   });
 
@@ -84,8 +81,8 @@ describe('search', () => {
 
     beforeEach(() => {
       testCase = testCases.narrow;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -93,9 +90,7 @@ describe('search', () => {
     });
 
     test('title element exists [a11y]', () => {
-      visit(tree, 'title', (node) => {
-        expect(node.children[0]).toBe('Search');
-      });
+      expect(tree.querySelector('svg title').textContent).toBe('Search');
     });
   });
 
@@ -106,10 +101,10 @@ describe('search', () => {
 
     beforeEach(() => {
       testCase = noRenderCases.withConnector;
-      wrapper = renderer.create(
+      wrapper = render(
         React.createElement(testCase.component, testCase.props)
       );
-      tree = wrapper.toJSON();
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {
@@ -129,8 +124,8 @@ describe('search', () => {
 
     beforeEach(() => {
       testCase = testCases.resultsOnly;
-      wrapper = renderer.create(testCase.element);
-      tree = wrapper.toJSON();
+      wrapper = render(testCase.element);
+      tree = wrapper.container;
     });
 
     test('renders as expected', () => {

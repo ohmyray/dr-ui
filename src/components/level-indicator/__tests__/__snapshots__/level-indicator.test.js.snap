@@ -1,113 +1,70 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`level-indicator Basic renders as expected 1`] = `
 <div>
-  <div
-    className="dr-ui--level-indicator flex flex--center-cross"
-  >
+  <div>
     <div
-      className="w6 bg-green flex-child-no-shrink mr3"
-      style={
-        Object {
-          "borderRadius": "1px",
-          "height": "8px",
-        }
-      }
-    />
-    <div
-      className="w6 bg-green-light flex-child-no-shrink mr3"
-      style={
-        Object {
-          "borderRadius": "1px",
-          "height": "8px",
-        }
-      }
-    />
-    <div
-      className="w6 bg-green-light flex-child-no-shrink mr3"
-      style={
-        Object {
-          "borderRadius": "1px",
-          "height": "8px",
-        }
-      }
-    />
-    <div
-      className="color-gray ml3"
+      class="dr-ui--level-indicator flex flex--center-cross"
     >
-      Beginner
+      <div
+        class="w6 bg-green flex-child-no-shrink mr3"
+        style="height: 8px; border-radius: 1px;"
+      />
+      <div
+        class="w6 bg-green-light flex-child-no-shrink mr3"
+        style="height: 8px; border-radius: 1px;"
+      />
+      <div
+        class="w6 bg-green-light flex-child-no-shrink mr3"
+        style="height: 8px; border-radius: 1px;"
+      />
+      <div
+        class="color-gray ml3"
+      >
+        Beginner
+      </div>
     </div>
-  </div>
-  <div
-    className="dr-ui--level-indicator flex flex--center-cross"
-  >
     <div
-      className="w6 bg-orange flex-child-no-shrink mr3"
-      style={
-        Object {
-          "borderRadius": "1px",
-          "height": "8px",
-        }
-      }
-    />
-    <div
-      className="w6 bg-orange flex-child-no-shrink mr3"
-      style={
-        Object {
-          "borderRadius": "1px",
-          "height": "8px",
-        }
-      }
-    />
-    <div
-      className="w6 bg-orange-light flex-child-no-shrink mr3"
-      style={
-        Object {
-          "borderRadius": "1px",
-          "height": "8px",
-        }
-      }
-    />
-    <div
-      className="color-gray ml3"
+      class="dr-ui--level-indicator flex flex--center-cross"
     >
-      Intermediate
+      <div
+        class="w6 bg-orange flex-child-no-shrink mr3"
+        style="height: 8px; border-radius: 1px;"
+      />
+      <div
+        class="w6 bg-orange flex-child-no-shrink mr3"
+        style="height: 8px; border-radius: 1px;"
+      />
+      <div
+        class="w6 bg-orange-light flex-child-no-shrink mr3"
+        style="height: 8px; border-radius: 1px;"
+      />
+      <div
+        class="color-gray ml3"
+      >
+        Intermediate
+      </div>
     </div>
-  </div>
-  <div
-    className="dr-ui--level-indicator flex flex--center-cross"
-  >
     <div
-      className="w6 bg-red flex-child-no-shrink mr3"
-      style={
-        Object {
-          "borderRadius": "1px",
-          "height": "8px",
-        }
-      }
-    />
-    <div
-      className="w6 bg-red flex-child-no-shrink mr3"
-      style={
-        Object {
-          "borderRadius": "1px",
-          "height": "8px",
-        }
-      }
-    />
-    <div
-      className="w6 bg-red flex-child-no-shrink mr3"
-      style={
-        Object {
-          "borderRadius": "1px",
-          "height": "8px",
-        }
-      }
-    />
-    <div
-      className="color-gray ml3"
+      class="dr-ui--level-indicator flex flex--center-cross"
     >
-      Advanced
+      <div
+        class="w6 bg-red flex-child-no-shrink mr3"
+        style="height: 8px; border-radius: 1px;"
+      />
+      <div
+        class="w6 bg-red flex-child-no-shrink mr3"
+        style="height: 8px; border-radius: 1px;"
+      />
+      <div
+        class="w6 bg-red flex-child-no-shrink mr3"
+        style="height: 8px; border-radius: 1px;"
+      />
+      <div
+        class="color-gray ml3"
+      >
+        Advanced
+      </div>
     </div>
   </div>
 </div>

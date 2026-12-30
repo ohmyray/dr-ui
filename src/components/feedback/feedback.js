@@ -16,10 +16,10 @@ function createAnonymousId() {
     return crypto.randomUUID();
   }
   if (typeof crypto !== 'undefined' && crypto.getRandomValues) {
-    const bytes = crypto.getRandomValues(new Uint8Array(16));
+    const bytes = crypto.getRandomValues(new Uint8Array(16)); // eslint-disable-line es/no-typed-arrays
     bytes[6] = (bytes[6] & 0x0f) | 0x40;
     bytes[8] = (bytes[8] & 0x3f) | 0x80;
-    const hex = Array.from(bytes, (byte) =>
+    const hex = Array.from(bytes, (byte) => // eslint-disable-line es/no-array-from
       byte.toString(16).padStart(2, '0')
     ).join('');
     return `${hex.slice(0, 8)}-${hex.slice(8, 12)}-${hex.slice(12, 16)}-${hex.slice(16, 20)}-${hex.slice(20)}`;
@@ -47,7 +47,11 @@ FeedbackWrapper.propTypes = {
 };
 
 const Feedback = (props) => {
-  const { type } = props;
+  const {
+    type = 'page',
+    feedbackSentryDsn = 'https://eccc8b561b9a461990309b01d33d54e3@sentry.io/1848287'
+  } = props;
+  const propsWithDefaults = { ...props, type, feedbackSentryDsn };
 
   const [user, setUser] = useState(undefined);
   const [anonymousId, setAnonymousId] = useState(undefined);
@@ -75,7 +79,7 @@ const Feedback = (props) => {
   useEffect(() => {
     if (isOpen) {
       // Add row to Segment when the user first interacts with the component
-      sendToSegment({ state: gatherState(), props });
+      sendToSegment({ state: gatherState(), props: propsWithDefaults });
     }
   }, [isOpen]);
 
@@ -118,8 +122,8 @@ const Feedback = (props) => {
   // User submits feedback
   function submitFeedback() {
     setSentFeedback(true);
-    sendToSegment({ state: gatherState(), props });
-    sendToSentry({ state: gatherState(), props });
+    sendToSegment({ state: gatherState(), props: propsWithDefaults });
+    sendToSentry({ state: gatherState(), props: propsWithDefaults });
   }
 
   /** This component returns early to improve code clarity **/
@@ -208,12 +212,6 @@ Feedback.propTypes = {
   preferredLanguage: PropTypes.string,
   /** The Sentry DSN (URL) to send text feedback to for issue management or `false` to prevent sending feedback to Sentry. */
   feedbackSentryDsn: PropTypes.oneOfType([PropTypes.string, PropTypes.bool])
-};
-
-Feedback.defaultProps = {
-  type: 'page',
-  feedbackSentryDsn:
-    'https://eccc8b561b9a461990309b01d33d54e3@sentry.io/1848287'
 };
 
 export default Feedback;
