@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 6.8.0
 
 - Add Tabs, Accordion, Steps, and Figure documentation components.
 - Add Table, ImageCompare, and VideoEmbed components, and extend Note with action and dismissible options.
