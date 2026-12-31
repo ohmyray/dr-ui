@@ -13,6 +13,7 @@
     "Tag",
     "Video",
     "VideoModal",
+    "VideoEmbed",
     "RightArrow"
   ],
   "Code": [
@@ -40,15 +41,21 @@
     "AnalyticsShell",
     "ErrorBoundary",
     "Md",
-    "Plugins"
+    "Plugins",
+    "Tabs",
+    "Accordion",
+    "Steps",
+    "Table"
   ],
   "Images": [
+    "Figure",
     "BookImage",
     "BookletImage",
     "ContactImage",
     "ExampleImage",
     "GlossaryImage",
     "PlaygroundImage",
-    "TroubleshootImage"
+    "TroubleshootImage",
+    "ImageCompare"
   ]
 }

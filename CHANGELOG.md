@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Add Tabs, Accordion, Steps, and Figure documentation components.
+- Add Table, ImageCompare, and VideoEmbed components, and extend Note with action and dismissible options.
+
 ## 6.7.3
 
 - Upgrade @israyyo/batfish to 3.0.0 and migrate the docs build config to its new options.
