@@ -1,5 +1,11 @@
 # Changelog
 
+## 6.7.3
+
+- Upgrade @israyyo/batfish to 3.0.0 and migrate the docs build config to its new options.
+- Upgrade React to 19, Jest to 30, and replace enzyme/react-test-renderer tests with Testing Library.
+- Pin Cordis to 4.0.0-rc.16 for batfish 3 compatibility.
+
 ## 6.7.2
 
 - Publish the fork as `@israyyo/dr-ui` using `@israyyo/mr-ui` and updated Elastic Search UI dependencies.

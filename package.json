@@ -1,6 +1,6 @@
 {
   "name": "@israyyo/dr-ui",
-  "version": "6.7.2",
+  "version": "6.7.3",
   "description": "Mapbox frontend tools for documentation websites.",
   "main": "index.js",
   "scripts": {
@@ -42,7 +42,7 @@
     "@babel/plugin-transform-modules-commonjs": "^7.29.17",
     "@babel/preset-env": "^7.29.20",
     "@babel/preset-react": "^7.29.17",
-    "@israyyo/batfish": "^2.4.12",
+    "@israyyo/batfish": "^3.0.0",
     "@mapbox/appropriate-images-react": "^2.1.0",
     "@mapbox/eslint-config-docs": "^3.1.0",
     "@mapbox/eslint-config-mapbox": "^4.0.0",
@@ -129,6 +129,9 @@
     "testEnvironment": "jsdom",
     "setupFiles": [
       "./src/test-utils/jest-setup.js"
+    ],
+    "transformIgnorePatterns": [
+      "/node_modules/(?!@israyyo/batfish/)"
     ]
   },
   "browserslist": [
@@ -152,5 +155,8 @@
   },
   "publishConfig": {
     "access": "public"
+  },
+  "overrides": {
+    "cordis": "4.0.0-rc.16"
   }
 }
