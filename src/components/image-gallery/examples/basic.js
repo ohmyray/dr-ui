@@ -14,9 +14,9 @@ const images = [
     caption: 'A simple map'
   },
   {
-    src: '../files/shop-15.png',
-    alt: 'Map with shop markers',
-    caption: 'Map with shop markers'
+    src: '../files/browser-example-mp4-poster.png',
+    alt: 'Browser example poster',
+    caption: 'Browser example poster'
   },
   {
     src: '../files/browser-example.png',

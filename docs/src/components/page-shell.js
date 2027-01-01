@@ -43,7 +43,12 @@ class PageShell extends React.PureComponent {
               overviewHeader: {
                 ...frontMatter.overviewHeader,
                 version: version,
-                image: <img src="/img/documentation-astronaut.png" alt="" />
+                image: (
+                  <img
+                    src={`${constants.BASEURL}/img/documentation-astronaut.png`}
+                    alt=""
+                  />
+                )
               }
             })
           }}

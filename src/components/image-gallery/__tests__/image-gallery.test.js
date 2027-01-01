@@ -65,6 +65,21 @@ describe('image-gallery', () => {
     expect(screen.getByText('3 / 3')).toBeTruthy();
   });
 
+  test('handles arrow keys even when a child stops event propagation', () => {
+    render(<ImageGallery images={images} />);
+
+    fireEvent.click(
+      screen.getByRole('button', { name: 'Open image: First image' })
+    );
+    const dialog = screen.getByRole('dialog');
+    dialog.addEventListener('keydown', (event) => event.stopPropagation());
+    fireEvent.keyDown(dialog, { key: 'ArrowRight' });
+    expect(
+      within(dialog).getByRole('img', { name: 'Second image' })
+    ).toBeTruthy();
+    expect(screen.getByText('2 / 3')).toBeTruthy();
+  });
+
   test('does not render zoom buttons when zoomable is false', () => {
     render(<ImageGallery images={images} zoomable={false} />);
     expect(screen.queryByRole('button')).toBeNull();

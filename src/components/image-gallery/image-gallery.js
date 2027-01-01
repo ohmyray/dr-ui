@@ -40,8 +40,9 @@ export default function ImageGallery({
       }
     }
 
-    window.addEventListener('keydown', handleKeyDown);
-    return () => window.removeEventListener('keydown', handleKeyDown);
+    // Capture on window so modal focus management cannot swallow arrow keys.
+    window.addEventListener('keydown', handleKeyDown, true);
+    return () => window.removeEventListener('keydown', handleKeyDown, true);
   }, [count, isOpen]);
 
   if (!images || images.length === 0) return null;
@@ -147,7 +148,13 @@ export default function ImageGallery({
         >
           <div
             className="dr-ui--image-gallery-modal-content"
-            style={{ position: 'relative', padding: 12, background: '#ffffff' }}
+            style={{
+              position: 'relative',
+              minWidth: 240,
+              minHeight: 180,
+              padding: 12,
+              background: '#ffffff'
+            }}
           >
             <img
               src={activeImage.src}

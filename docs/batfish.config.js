@@ -102,6 +102,11 @@ module.exports = () => {
       clientTransform: (config) => {
         fixRspackRules(config);
         config.resolve = config.resolve || {};
+        config.resolve.alias = {
+          ...(config.resolve.alias || {}),
+          'react-dom/client': require.resolve('react-dom/client'),
+          'react-dom': path.join(__dirname, 'src/react-dom-client-shim.js')
+        };
         config.resolve.fallback = {
           ...(config.resolve.fallback || {}),
           path: require.resolve('path-browserify'),
@@ -112,6 +117,13 @@ module.exports = () => {
           stream: require.resolve('stream-browserify'),
           os: require.resolve('os-browserify/browser.js')
         };
+        const { rspack } = require('@rspack/core');
+        config.plugins = config.plugins || [];
+        config.plugins.push(
+          new rspack.ProvidePlugin({
+            process: require.resolve('process/browser.js')
+          })
+        );
         return config;
       },
       staticTransform: (config) => fixRspackRules(config)
