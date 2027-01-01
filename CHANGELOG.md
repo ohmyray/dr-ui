@@ -3,6 +3,7 @@
 ## Unreleased
 
 - Add DefinitionList, Timeline, Kbd, Quote, ImageGallery, and CodeTabs documentation components.
+- Upgrade @israyyo/batfish to 3.2.0.
 
 ## 6.8.0
 
