@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Add DefinitionList, Timeline, Kbd, Quote, ImageGallery, and CodeTabs documentation components.
+
 ## 6.8.0
 
 - Add Tabs, Accordion, Steps, and Figure documentation components.

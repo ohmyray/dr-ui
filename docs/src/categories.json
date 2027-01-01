@@ -4,6 +4,7 @@
     "DemoIframe",
     "DownloadButton",
     "Feedback",
+    "Kbd",
     "LevelIndicator",
     "MapWrapper",
     "Note",
@@ -20,6 +21,7 @@
     "AndroidLayoutCodeBlock",
     "CodeSnippet",
     "CodeSnippetTitle",
+    "CodeTabs",
     "CodeToggle",
     "ContextlessAndroidActivityToggle",
     "ContextlessIosViewControllerToggle",
@@ -45,7 +47,10 @@
     "Tabs",
     "Accordion",
     "Steps",
-    "Table"
+    "Table",
+    "DefinitionList",
+    "Timeline",
+    "Quote"
   ],
   "Images": [
     "Figure",
@@ -56,6 +61,7 @@
     "GlossaryImage",
     "PlaygroundImage",
     "TroubleshootImage",
-    "ImageCompare"
+    "ImageCompare",
+    "ImageGallery"
   ]
 }
