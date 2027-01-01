@@ -1,4 +1,7 @@
-## Note:  DR-UI is no longer being maintained.
+[English](README.md) | [简体中文](README.zh-CN.md)
+
+## Note: DR-UI is no longer being maintained.
+
 As of April 2024, docs.mapbox.com has migrated to a new infrastructure and dr-ui components have been migrated to [docusaurus-packages](https://github.com/mapbox/docusaurus-packages)
 
 # @mapbox/dr-ui
