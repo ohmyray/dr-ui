@@ -10,6 +10,8 @@ As of April 2024, docs.mapbox.com has migrated to a new infrastructure and dr-ui
 
 Pronounced "Doctor UI". **D**ocumentation **R**eact **UI** components. See [@mapbox/mr-ui](https://github.com/mapbox/mr-ui).
 
+Documentation site: <https://ohmyray.github.io/dr-ui/>
+
 UI components for Mapbox documentation projects.
 
 **This project is for internal Mapbox usage.** The code is open source and we appreciate bug reports; but we will only consider feature requests and pull requests from Mapbox developers.

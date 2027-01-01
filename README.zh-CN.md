@@ -6,6 +6,8 @@
 
 本项目基于 Mapbox 的 [dr-ui](https://github.com/mapbox/dr-ui) 分支维护，适配 React 19 与现代构建工具，并提供完整的组件文档与示例站。
 
+在线文档：<https://ohmyray.github.io/dr-ui/>
+
 ## 安装
 
 **环境要求**

@@ -23,7 +23,7 @@ const addPages = [
 
 module.exports = () => {
   return {
-    origin: 'https://mapbox.github.io',
+    origin: 'https://ohmyray.github.io',
     base: siteBasePath,
     outDir: path.join(__dirname, '_site/'),
     cacheDir: path.join(__dirname, '_site_tmp/'),
